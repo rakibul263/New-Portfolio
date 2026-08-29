@@ -1,13 +1,13 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Md. Rakibul Hasan | Engineering Background & Experience",
+  title: "About Md. Rakibul Hasan (Shuvo) | Full Stack Developer Profile",
   description:
-    "Discover the engineering philosophy, technical proficiencies, professional experience, and academic journey of Md. Rakibul Hasan (Shuvo), Full Stack Engineer.",
+    "Discover the background, technical skills, competitive programming achievements, and professional experience of Md. Rakibul Hasan (Rakibul Hasan Shuvo), Full Stack Developer.",
   openGraph: {
-    title: "About Md. Rakibul Hasan | Full Stack Engineer & Systems Architect",
+    title: "About Md. Rakibul Hasan (Rakibul Hasan Shuvo) | Full Stack Developer",
     description:
-      "Engineering philosophy, 20+ technologies mastery, competitive programming milestones, and verified credentials of Rakibul Shuvo.",
+      "20+ technical proficiencies, 800+ solved problems, verified credentials, and software architecture background of Md. Rakibul Hasan.",
     url: "https://rakibulhasanshuvo.me/about",
   },
   alternates: {
