@@ -193,6 +193,7 @@ export const FloatingMessageNotification: React.FC = () => {
                 )}
                 <button
                   onClick={() => setIsOpen(false)}
+                  aria-label="Close notification panel"
                   className="p-1 text-[#6B655D] dark:text-[#9A9188] hover:text-[#121212] dark:hover:text-[#FAF8F5] cursor-pointer transition-colors"
                 >
                   <X size={15} />
@@ -325,6 +326,7 @@ export const FloatingMessageNotification: React.FC = () => {
                   e.stopPropagation();
                   setLatestToast(null);
                 }}
+                aria-label="Dismiss transmission alert"
                 className="text-white/60 hover:text-white"
               >
                 <X size={12} />

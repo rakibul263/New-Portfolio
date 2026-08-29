@@ -53,7 +53,7 @@ export default function HomePage() {
   return (
     <>
       {/* Dynamic Animated Preloader */}
-      <Preloader minDuration={1600} />
+      <Preloader minDuration={600} />
 
       <main className="relative h-[100dvh] max-h-[100dvh] w-full max-w-full overflow-hidden flex items-center justify-center bg-[#EBE4DE] dark:bg-[#0B0B0C] transition-colors duration-300">
         {/* Background Animated Matrix */}
