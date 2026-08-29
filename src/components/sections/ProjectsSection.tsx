@@ -18,9 +18,8 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onViewMore }) 
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
   const allProjects = data.projects.filter((p) => p.published !== false);
 
-  // On the home page preview, display featured projects
-  const featuredProjects = allProjects.filter((p) => p.featured);
-  const previewProjects = featuredProjects.length > 0 ? featuredProjects : allProjects;
+  // On the home page preview, display only top 2 featured projects
+  const previewProjects = allProjects.slice(0, 2);
 
   return (
     <section id="projects" className="w-full py-4 sm:py-6 select-none">
@@ -32,7 +31,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onViewMore }) 
               03. PORTFOLIO PROJECTS
             </span>
             <span className="px-2 py-0.5 bg-[#B8860B]/10 dark:bg-[#D4AF37]/15 border border-[#B8860B]/30 dark:border-[#D4AF37]/40 text-[9.5px] font-mono font-bold text-[#B8860B] dark:text-[#D4AF37]">
-              FEATURED PREVIEW
+              FEATURED PREVIEW (2 OF {allProjects.length})
             </span>
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#121212] dark:text-[#FAF8F5] tracking-wide mt-1">
@@ -40,15 +39,13 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onViewMore }) 
           </h2>
         </div>
 
-        {onViewMore && (
-          <button
-            onClick={onViewMore}
-            className="mt-3 sm:mt-0 flex items-center space-x-2 text-[12px] sm:text-[13px] font-mono font-bold tracking-wider text-[#121212] dark:text-[#FAF8F5] hover:text-[#B8860B] dark:hover:text-[#D4AF37] transition-colors self-start sm:self-auto cursor-pointer"
-          >
-            <span>EXPLORE ALL ({allProjects.length})</span>
-            <ArrowUpRight size={14} />
-          </button>
-        )}
+        <Link
+          href="/projects"
+          className="mt-3 sm:mt-0 flex items-center space-x-2 text-[12px] sm:text-[13px] font-mono font-bold tracking-wider text-[#121212] dark:text-[#FAF8F5] hover:text-[#B8860B] dark:hover:text-[#D4AF37] transition-colors self-start sm:self-auto cursor-pointer group"
+        >
+          <span>EXPLORE ALL ({allProjects.length})</span>
+          <ArrowUpRight size={14} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+        </Link>
       </div>
 
       {/* Projects Grid (2 Featured Cards) */}
@@ -168,33 +165,34 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onViewMore }) 
       />
 
       {/* Prominent View More Action Footer */}
-      {onViewMore && (
-        <div className="mt-8 pt-4 flex flex-col items-center justify-center text-center">
-          <div className="w-full max-w-[620px] flex items-center justify-center space-x-3 mb-3">
-            <div className="flex-1 flex items-center h-[1px] bg-[#121212]/20 dark:bg-[#FAF8F5]/20">
-              <div className="w-1.5 h-1.5 rounded-full bg-[#121212] dark:bg-[#D4AF37] shrink-0" />
-              <div className="w-full h-[1px] bg-[#121212] dark:bg-[#FAF8F5]/40" />
-            </div>
-
-            <button
-              onClick={onViewMore}
-              className="px-6 sm:px-8 py-3 bg-[#121212] dark:bg-[#FAF8F5] text-[#FAF8F5] dark:text-[#121212] hover:bg-[#2D2A26] dark:hover:bg-[#EAE4DC] transition-all font-mono text-[11.5px] sm:text-[12px] font-bold tracking-[0.2em] uppercase cursor-pointer shadow-md flex items-center space-x-2.5 group"
-            >
-              <span className="text-[#FAF8F5] dark:text-[#121212]">EXPLORE ALL PROJECTS ({allProjects.length})</span>
-              <span className="text-[#FAF8F5] dark:text-[#121212] group-hover:translate-x-1 transition-transform">→</span>
-            </button>
-
-            <div className="flex-1 flex items-center h-[1px] bg-[#121212]/20 dark:bg-[#FAF8F5]/20">
-              <div className="w-full h-[1px] bg-[#121212] dark:bg-[#FAF8F5]/40" />
-              <div className="w-1.5 h-1.5 rounded-full bg-[#121212] dark:bg-[#D4AF37] shrink-0" />
-            </div>
+      <div className="mt-8 pt-4 flex flex-col items-center justify-center text-center">
+        <div className="w-full max-w-[640px] flex items-center justify-center space-x-3 mb-3">
+          <div className="flex-1 flex items-center h-[1px] bg-[#121212]/20 dark:bg-[#FAF8F5]/20">
+            <div className="w-1.5 h-1.5 rounded-full bg-[#121212] dark:bg-[#D4AF37] shrink-0" />
+            <div className="w-full h-[1px] bg-[#121212] dark:bg-[#FAF8F5]/40" />
           </div>
 
-          <p className="text-[11px] font-mono text-[#6B655D] dark:text-[#C5BEB4]">
-            Full-stack platforms • AI workflow systems • High-performance microservices
-          </p>
+          <Link
+            href="/projects"
+            onClick={() => {
+              if (onViewMore) onViewMore();
+            }}
+            className="px-6 sm:px-8 py-3 bg-[#121212] dark:bg-[#FAF8F5] text-[#FAF8F5] dark:text-[#121212] hover:bg-[#2D2A26] dark:hover:bg-[#EAE4DC] hover:shadow-xl transition-all font-mono text-[11.5px] sm:text-[12.5px] font-bold tracking-[0.2em] uppercase cursor-pointer shadow-md flex items-center space-x-2.5 group"
+          >
+            <span className="text-[#FAF8F5] dark:text-[#121212]">VIEW ALL {allProjects.length} PROJECTS IN CATALOG</span>
+            <span className="text-[#FAF8F5] dark:text-[#121212] group-hover:translate-x-1.5 transition-transform text-[14px]">→</span>
+          </Link>
+
+          <div className="flex-1 flex items-center h-[1px] bg-[#121212]/20 dark:bg-[#FAF8F5]/20">
+            <div className="w-full h-[1px] bg-[#121212] dark:bg-[#FAF8F5]/40" />
+            <div className="w-1.5 h-1.5 rounded-full bg-[#121212] dark:bg-[#D4AF37] shrink-0" />
+          </div>
         </div>
-      )}
+
+        <p className="text-[11px] font-mono text-[#6B655D] dark:text-[#C5BEB4]">
+          Full-stack platforms • Cloud logistics • Healthcare booking • E-Commerce • APIs
+        </p>
+      </div>
     </section>
   );
 };
