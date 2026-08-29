@@ -102,13 +102,30 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      data-theme="dark"
+      className={`dark ${geistSans.variable} ${geistMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              try {
+                var t = localStorage.getItem('portfolio_theme');
+                if (t === 'light') {
+                  document.documentElement.classList.remove('dark');
+                  document.documentElement.setAttribute('data-theme', 'light');
+                } else {
+                  document.documentElement.classList.add('dark');
+                  document.documentElement.setAttribute('data-theme', 'dark');
+                }
+              } catch (e) {}
+            `,
+          }}
+        />
         <StructuredData />
       </head>
-      <body className="min-h-full flex flex-col transition-colors duration-300" suppressHydrationWarning>
+      <body className="min-h-full flex flex-col transition-colors duration-300 bg-[#0B0B0C] text-[#FAF8F5]" suppressHydrationWarning>
         <ThemeProvider>
           <PortfolioDataProvider>
             <FloatingMessageNotification />
