@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Mail,
@@ -35,6 +36,9 @@ function formatTimeAgo(isoString: string): string {
 }
 
 export const FloatingMessageNotification: React.FC = () => {
+  const pathname = usePathname();
+  const isAdmin = pathname?.startsWith("/admin") && pathname !== "/admin/login";
+
   const { theme } = useTheme();
   const isDark = theme === "dark";
 
@@ -71,6 +75,8 @@ export const FloatingMessageNotification: React.FC = () => {
   };
 
   useEffect(() => {
+    if (!isAdmin) return;
+
     fetchNotificationStats();
 
     // High-efficiency polling (every 25 seconds when tab is active)
@@ -108,7 +114,7 @@ export const FloatingMessageNotification: React.FC = () => {
       window.removeEventListener("new-message-received", handleNewMessage);
       document.removeEventListener("mousedown", handleClickOutside);
     };
-  }, []);
+  }, [isAdmin]);
 
   // Auto-hide toast after 7 seconds
   useEffect(() => {
@@ -152,6 +158,10 @@ export const FloatingMessageNotification: React.FC = () => {
       // Ignore
     }
   };
+
+  if (!isAdmin) {
+    return null;
+  }
 
   return (
     <div ref={containerRef} className="fixed bottom-5 right-5 z-50 select-none">

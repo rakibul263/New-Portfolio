@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { PortfolioDataProvider } from "@/context/PortfolioDataContext";
 import { ThemeProvider } from "@/context/ThemeContext";
-import { FloatingMessageNotification } from "@/components/FloatingMessageNotification";
 import { StructuredData } from "@/components/StructuredData";
 import "./globals.css";
 
@@ -153,7 +152,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-full flex flex-col transition-colors duration-300 bg-[#0B0B0C] text-[#FAF8F5]" suppressHydrationWarning>
         <ThemeProvider>
           <PortfolioDataProvider>
-            <FloatingMessageNotification />
             {children}
           </PortfolioDataProvider>
         </ThemeProvider>

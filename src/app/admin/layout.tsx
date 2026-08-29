@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ToastProvider } from "@/components/admin/AdminToast";
+import { FloatingMessageNotification } from "@/components/FloatingMessageNotification";
 
 export const metadata: Metadata = {
   title: "Admin Panel // Portfolio Control Center",
@@ -12,5 +13,10 @@ export default function AdminRootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return <ToastProvider>{children}</ToastProvider>;
+  return (
+    <ToastProvider>
+      <FloatingMessageNotification />
+      {children}
+    </ToastProvider>
+  );
 }
