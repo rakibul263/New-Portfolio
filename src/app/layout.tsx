@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     canonical: siteUrl,
   },
   verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || "J8gBEy-o22KCjIh1xpjqAPHYeLF3Bqhy6wtZJbHt550",
   },
   robots: {
     index: true,
