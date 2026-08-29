@@ -1,0 +1,1567 @@
+{
+  "profile": {
+    "name": "MD. Rakibul Hasan ",
+    "professionalTitle": "Full Stack Developer & Systems Engineer",
+    "tagline": "Building digital experiences. Craft. Code. Deploy. Impact.",
+    "aboutDescription": "I'm Rakibul Hasan, a Full Stack Developer passionate about building scalable, efficient, and elegant web applications. I love turning ideas into real-world solutions that solve meaningful problems.",
+    "shortIntro": "Full Stack Developer & Software Engineer focused on backend engineering, scalable web systems, and modern software architecture, with a growing interest in Linux and system design.\n",
+    "profileImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998840/portfolio/hero/Hero_Photo.png",
+    "heroImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
+    "resumeUrl": "/Rakibul_Hasan_CV.pdf",
+    "email": "rakibulhasanshuvo206@gmail.com",
+    "phone": "+880 1700 000000",
+    "location": "Dhaka, Bangladesh",
+    "timezone": "Asia/Dhaka",
+    "availabilityStatus": "available",
+    "availabilityText": "AVAILABLE FOR ENGINEERING ENGAGEMENTS",
+    "philosophyQuote": "I don't just write code — I build solutions that solve real problems.",
+    "signatureText": "Rakibul Hasan"
+  },
+  "hero": {
+    "eyebrow": "BUILDING DIGITAL EXPERIENCES",
+    "headlineLine1": "FULL STACK",
+    "headlineLine2": "DEVELOPER",
+    "subTagline": "CRAFT. CODE. DEPLOY. IMPACT.",
+    "primaryCtaText": "INITIATE TRANSMISSION",
+    "primaryCtaUrl": "#contact",
+    "secondaryCtaText": "DOWNLOAD CV",
+    "secondaryCtaUrl": "/Rakibul_Hasan_CV.pdf",
+    "codeLines": [
+      {
+        "id": "l1",
+        "num": 1,
+        "tokens": [
+          {
+            "text": "const ",
+            "color": "#7B5EA7"
+          },
+          {
+            "text": "architect",
+            "color": "#121212"
+          },
+          {
+            "text": " = {",
+            "color": "#5A5450"
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "num": 2,
+        "tokens": [
+          {
+            "text": "  name",
+            "color": "#121212"
+          },
+          {
+            "text": ": ",
+            "color": "#5A5450"
+          },
+          {
+            "text": "\"Rakibul Shuvo\"",
+            "color": "#2D7A4F"
+          },
+          {
+            "text": ",",
+            "color": "#5A5450"
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "num": 3,
+        "tokens": [
+          {
+            "text": "  core",
+            "color": "#121212"
+          },
+          {
+            "text": ": [",
+            "color": "#5A5450"
+          },
+          {
+            "text": "\"Next.js 15\"",
+            "color": "#2D7A4F"
+          },
+          {
+            "text": ", ",
+            "color": "#5A5450"
+          },
+          {
+            "text": "\"TypeScript\"",
+            "color": "#2D7A4F"
+          },
+          {
+            "text": ", ",
+            "color": "#5A5450"
+          },
+          {
+            "text": "\"Node.js\"",
+            "color": "#2D7A4F"
+          },
+          {
+            "text": "],",
+            "color": "#5A5450"
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "num": 4,
+        "tokens": [
+          {
+            "text": "  stack",
+            "color": "#121212"
+          },
+          {
+            "text": ": [",
+            "color": "#5A5450"
+          },
+          {
+            "text": "\"MERN\"",
+            "color": "#2D7A4F"
+          },
+          {
+            "text": ", ",
+            "color": "#5A5450"
+          },
+          {
+            "text": "\"Tailwind\"",
+            "color": "#2D7A4F"
+          },
+          {
+            "text": ", ",
+            "color": "#5A5450"
+          },
+          {
+            "text": "\"PostgreSQL\"",
+            "color": "#2D7A4F"
+          },
+          {
+            "text": "],",
+            "color": "#5A5450"
+          }
+        ]
+      },
+      {
+        "id": "l5",
+        "num": 5,
+        "tokens": [
+          {
+            "text": "  mission",
+            "color": "#121212"
+          },
+          {
+            "text": ": ",
+            "color": "#5A5450"
+          },
+          {
+            "text": "\"High-Scale & Clean UX\"",
+            "color": "#2D7A4F"
+          },
+          {
+            "text": ",",
+            "color": "#5A5450"
+          }
+        ]
+      },
+      {
+        "id": "l6",
+        "num": 6,
+        "tokens": [
+          {
+            "text": "  status",
+            "color": "#121212"
+          },
+          {
+            "text": ": ",
+            "color": "#5A5450"
+          },
+          {
+            "text": "\"Open to Opportunities\"",
+            "color": "#2D7A4F"
+          }
+        ]
+      },
+      {
+        "id": "l7",
+        "num": 7,
+        "tokens": [
+          {
+            "text": "};",
+            "color": "#5A5450"
+          }
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "id": "m1",
+        "val": "3+ YRS",
+        "label": "EXPERIENCE",
+        "detail": "Full Stack Development"
+      },
+      {
+        "id": "m2",
+        "val": "50+",
+        "label": "APPLICATIONS",
+        "detail": "Deployed & Scaled"
+      },
+      {
+        "id": "m3",
+        "val": "MERN / NEXT",
+        "label": "ARCHITECTURE",
+        "detail": "Clean Code & Atomic UI"
+      },
+      {
+        "id": "m4",
+        "val": "99.9%",
+        "label": "EFFICIENCY",
+        "detail": "Optimized Performance"
+      }
+    ],
+    "capabilities": [
+      {
+        "id": "c1",
+        "num": "01",
+        "tag": "FRONTEND",
+        "label": "WEB APPLICATIONS",
+        "iconName": "Globe"
+      },
+      {
+        "id": "c2",
+        "num": "02",
+        "tag": "UI / UX",
+        "label": "RESPONSIVE INTERFACES",
+        "iconName": "Smartphone"
+      },
+      {
+        "id": "c3",
+        "num": "03",
+        "tag": "DEVOPS",
+        "label": "CLOUD & DEPLOYMENT",
+        "iconName": "Cloud"
+      },
+      {
+        "id": "c4",
+        "num": "04",
+        "tag": "BACKEND",
+        "label": "SECURE REST / GRAPHQL",
+        "iconName": "Shield"
+      },
+      {
+        "id": "c5",
+        "num": "05",
+        "tag": "CORE",
+        "label": "HIGH PERFORMANCE OPT.",
+        "iconName": "Zap"
+      }
+    ],
+    "flowSteps": [
+      {
+        "id": "f1",
+        "type": "frontend",
+        "label": "FRONTEND",
+        "iconName": "Code",
+        "stepNumber": 1
+      },
+      {
+        "id": "f2",
+        "type": "backend",
+        "label": "BACKEND",
+        "iconName": "Server",
+        "stepNumber": 2
+      },
+      {
+        "id": "f3",
+        "type": "database",
+        "label": "DATABASE",
+        "iconName": "Database",
+        "stepNumber": 3
+      },
+      {
+        "id": "f4",
+        "type": "devops",
+        "label": "DEVOPS",
+        "iconName": "Infinity",
+        "stepNumber": 4
+      }
+    ]
+  },
+  "about": {
+    "sectionTitle": "01. ABOUT ME // BIOGRAPHY",
+    "subtitle": "Engineering Scalable Systems & Resilient Web Architecture.",
+    "originHeading": "Architecting Beyond The Interface.",
+    "storyParagraphs": [
+      "I started my software development journey in 2023 with problem solving, building a strong foundation in programming and logical thinking. In 2024, I shifted my focus toward web development and began learning through Programming Hero’s Level 1 & Level 2 programs, Udemy, and continuous hands-on development.",
+      "Today, I’m a Full Stack Developer and a final-year CSE student at Daffodil International University, graduating in December 2026. I work primarily with JavaScript, TypeScript, React, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, and Prisma.",
+      "While building applications, I’ve also been gradually moving deeper into the engineering side of development—exploring backend architecture, System Design, Linux, APIs, databases, authentication, performance, and scalability.",
+      "I’m particularly interested in understanding what happens beyond the UI: how systems communicate, how data flows, how backends are structured, and how applications can evolve from a simple project into a reliable production system."
+    ],
+    "specializations": [
+      {
+        "id": "s1",
+        "title": "Full Stack Development",
+        "iconName": "Code2",
+        "description": "Building robust, scalable, and performant web applications end-to-end."
+      },
+      {
+        "id": "s2",
+        "title": "Database Design",
+        "iconName": "Database",
+        "description": "Designing efficient database schemas and writing optimized queries."
+      },
+      {
+        "id": "s3",
+        "title": "Cloud & DevOps",
+        "iconName": "Cloud",
+        "description": "Deploying applications, CI/CD pipelines, and cloud infrastructure."
+      },
+      {
+        "id": "s4",
+        "title": "Problem Solving",
+        "iconName": "Zap",
+        "description": "Solving real-world problems with clean, efficient, and maintainable code."
+      }
+    ],
+    "statistics": [
+      {
+        "id": "st1",
+        "label": "Professional Experience",
+        "value": "3+ Years"
+      },
+      {
+        "id": "st2",
+        "label": "Completed Projects",
+        "value": "50+"
+      },
+      {
+        "id": "st3",
+        "label": "Problems Solved",
+        "value": "965+"
+      },
+      {
+        "id": "st4",
+        "label": "Client Satisfaction",
+        "value": "100%",
+        "highlight": true
+      }
+    ]
+  },
+  "skillCategories": [
+    {
+      "id": "languages",
+      "title": "Core Languages & CS",
+      "sortOrder": 1,
+      "badgeColorClass": "text-[#B8860B] bg-[#B8860B]/10 border-[#B8860B]/25"
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend Architecture",
+      "sortOrder": 2,
+      "badgeColorClass": "text-[#2563EB] bg-[#2563EB]/10 border-[#2563EB]/25"
+    },
+    {
+      "id": "backend",
+      "title": "Backend & Systems",
+      "sortOrder": 3,
+      "badgeColorClass": "text-[#16A34A] bg-[#16A34A]/10 border-[#16A34A]/25"
+    },
+    {
+      "id": "database_ai",
+      "title": "Databases & AI Tooling",
+      "sortOrder": 4,
+      "badgeColorClass": "text-[#9333EA] bg-[#9333EA]/10 border-[#9333EA]/25"
+    }
+  ],
+  "skills": [
+    {
+      "id": "ts",
+      "name": "TypeScript",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "TypeScript",
+      "sortOrder": 1,
+      "brandColor": "#3178C6",
+      "categoryId": "languages",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "js",
+      "name": "JavaScript (ES6+)",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "JavaScript",
+      "sortOrder": 2,
+      "brandColor": "#F7DF1E",
+      "categoryId": "languages",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "level": "Advanced",
+      "enabled": true,
+      "iconKey": "Cpp",
+      "sortOrder": 3,
+      "brandColor": "#00599C",
+      "categoryId": "languages",
+      "showInMarquee": true,
+      "yearsOfExperience": 2
+    },
+    {
+      "id": "dsa",
+      "name": "DSA (C++)",
+      "level": "Advanced",
+      "enabled": true,
+      "iconKey": "DSA",
+      "sortOrder": 4,
+      "brandColor": "#00599C",
+      "categoryId": "languages",
+      "showInMarquee": true,
+      "yearsOfExperience": 2
+    },
+    {
+      "id": "ps",
+      "name": "Problem Solving",
+      "level": "Competitive",
+      "enabled": true,
+      "iconKey": "ProblemSolving",
+      "sortOrder": 5,
+      "brandColor": "#B8860B",
+      "categoryId": "languages",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "html5",
+      "name": "HTML5 & CSS3",
+      "level": "Proficient",
+      "enabled": true,
+      "iconKey": "HTML5",
+      "sortOrder": 6,
+      "brandColor": "#E34F26",
+      "categoryId": "languages",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "react",
+      "name": "React.js",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "React",
+      "sortOrder": 7,
+      "brandColor": "#61DAFB",
+      "categoryId": "frontend",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js 15 (App Router)",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "Nextjs",
+      "sortOrder": 8,
+      "brandColor": "#000000",
+      "categoryId": "frontend",
+      "showInMarquee": true,
+      "yearsOfExperience": 2
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind CSS",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "Tailwind",
+      "sortOrder": 9,
+      "brandColor": "#38BDF8",
+      "categoryId": "frontend",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "vite",
+      "name": "Vite",
+      "level": "Proficient",
+      "enabled": true,
+      "iconKey": "Vite",
+      "sortOrder": 10,
+      "brandColor": "#41D1FF",
+      "categoryId": "frontend",
+      "showInMarquee": true,
+      "yearsOfExperience": 2
+    },
+    {
+      "id": "responsive",
+      "name": "Responsive & Mobile-First",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "ResponsiveUI",
+      "sortOrder": 11,
+      "brandColor": "#2563EB",
+      "categoryId": "frontend",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "Nodejs",
+      "sortOrder": 12,
+      "brandColor": "#5FA04E",
+      "categoryId": "backend",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "express",
+      "name": "Express.js",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "Expressjs",
+      "sortOrder": 13,
+      "brandColor": "#121212",
+      "categoryId": "backend",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "rest",
+      "name": "RESTful API Design",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "Server",
+      "sortOrder": 14,
+      "brandColor": "#2563EB",
+      "categoryId": "backend",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "auth",
+      "name": "JWT & RBAC Auth",
+      "level": "Advanced",
+      "enabled": true,
+      "iconKey": "ShieldCheck",
+      "sortOrder": 15,
+      "brandColor": "#D63AFF",
+      "categoryId": "backend",
+      "showInMarquee": true,
+      "yearsOfExperience": 2
+    },
+    {
+      "id": "postgres",
+      "name": "PostgreSQL",
+      "level": "Advanced",
+      "enabled": true,
+      "iconKey": "PostgreSQL",
+      "sortOrder": 16,
+      "brandColor": "#4169E1",
+      "categoryId": "database_ai",
+      "showInMarquee": true,
+      "yearsOfExperience": 2
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "level": "Expert",
+      "enabled": true,
+      "iconKey": "MongoDB",
+      "sortOrder": 17,
+      "brandColor": "#47A248",
+      "categoryId": "database_ai",
+      "showInMarquee": true,
+      "yearsOfExperience": 3
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma ORM",
+      "level": "Advanced",
+      "enabled": true,
+      "iconKey": "Prisma",
+      "sortOrder": 18,
+      "brandColor": "#2D3748",
+      "categoryId": "database_ai",
+      "showInMarquee": true,
+      "yearsOfExperience": 2
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase & Firebase",
+      "level": "Advanced",
+      "enabled": true,
+      "iconKey": "Supabase",
+      "sortOrder": 19,
+      "brandColor": "#3ECF8E",
+      "categoryId": "database_ai",
+      "showInMarquee": true,
+      "yearsOfExperience": 2
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI API & LLMs",
+      "level": "Proficient",
+      "enabled": true,
+      "iconKey": "OpenAI",
+      "sortOrder": 20,
+      "brandColor": "#10A37F",
+      "categoryId": "database_ai",
+      "showInMarquee": true,
+      "yearsOfExperience": 1
+    },
+    {
+      "id": "ai_workflow",
+      "name": "AI-Assisted Workflow",
+      "level": "Daily Driver",
+      "enabled": true,
+      "iconKey": "Sparkles",
+      "sortOrder": 21,
+      "brandColor": "#10A37F",
+      "categoryId": "database_ai",
+      "showInMarquee": true,
+      "yearsOfExperience": 2
+    }
+  ],
+  "projects": [
+    {
+      "id": "velora-wear",
+      "slug": "velora-wear",
+      "year": "2026",
+      "stack": [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Express.js",
+        "PostgreSQL",
+        "Prisma ORM",
+        "Tailwind CSS",
+        "Stripe",
+        "NextAuth.js",
+        "Cloudinary",
+        "Groq AI",
+        "TanStack Query",
+        "Framer Motion",
+        "Redis",
+        "Zod",
+        "Swagger"
+      ],
+      "title": "VELORA WEAR — LUXURY FASHION E-COMMERCE",
+      "gallery": [
+        "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035425/portfolio/projects/velora_showcase_banner.jpg",
+        "/velora_banner.png"
+      ],
+      "liveUrl": "https://velora-wear.vercel.app/",
+      "metrics": "Monorepo Architecture • 100% Type-Safe • Stripe Webhooks • AI Stylist",
+      "category": "fullstack",
+      "featured": true,
+      "subtitle": "Enterprise Monorepo Platform with Next.js 15, Stripe, AI Stylist & Prisma",
+      "githubUrl": "https://github.com/rakibul263/VELORA-Wear",
+      "published": true,
+      "sortOrder": 1,
+      "thumbnail": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035425/portfolio/projects/velora_showcase_banner.jpg",
+      "challenges": "• Atomic Payment & Inventory Synchronization: Ensuring accurate stock deduction and order status transitions during concurrent Stripe webhook events using Prisma atomic transactions.\n• Monorepo Build & Dependency Management: Streamlining workspace dependencies, shared configurations, and scripts cleanly across Next.js 15 frontend and Express backend.\n• State Hydration & Dynamic Themes: Avoiding layout shifts and hydration mismatches while syncing dark/light theme preferences and persistent cart/wishlist states.",
+      "highlights": [
+        "Full-Stack Monorepo Architecture: Decoupled Next.js 15 App Router frontend and Express.js REST API with end-to-end TypeScript strict typing.",
+        "Secure Stripe Payment Gateway: Complete checkout flow with Stripe Elements, automated tax/shipping calculations, coupon validation, and webhook verification.",
+        "Multi-Step Order Tracking & Invoices: Real-time status updates (Pending, Confirmed, Shipped, Delivered) with printable PDF invoice generation.",
+        "AI-Powered Styling Assistant: Groq AI integration for intelligent outfit recommendations and interactive product styling help.",
+        "Comprehensive Admin Dashboard: Centralized CMS for inventory management, promotional banners, coupons, blog posts, and sales tracking.",
+        "Authentication & Role-Based Access: NextAuth.js v5 supporting Google OAuth and secure email/password credentials with bcrypt encryption.",
+        "Cloud Media Management: Optimized high-resolution image uploads, resizing, and delivery via Cloudinary CDN.",
+        "Interactive Swagger API Docs: Complete OpenAPI 3.0 specification available at /api/docs for backend API testing."
+      ],
+      "description": "A modern luxury fashion e-commerce platform built with Next.js 15, TypeScript, PostgreSQL, and Express. Features Stripe payments, real-time order tracking, AI fashion stylist, Cloudinary CDN, and an intuitive admin management dashboard.",
+      "longDescription": "VELORA Wear is an enterprise-grade luxury fashion e-commerce platform designed to deliver an exceptional digital shopping experience with high performance, strict type safety, and modern design aesthetics. Architected as a PNPM Monorepo, the platform decouples a high-performance Next.js 15 App Router client frontend from a resilient Node.js / Express TypeScript REST API backend. It incorporates end-to-end data validation, atomic database transactions with Prisma ORM on PostgreSQL, secure Stripe payment lifecycles, and Cloudinary media optimization.\n\n### Key Highlights:\n- **Client Experience**: Modern luxury UI with smooth Framer Motion animations, responsive catalog navigation, intelligent product filtering, instant cart/wishlist management, and automated invoice downloading.\n- **AI-Powered Assistance**: Integrated Groq AI as a virtual fashion stylist to provide tailored outfit and product recommendations.\n- **Admin Management Suite**: Full administrative control over products, categories, dynamic banners, coupon engines, order status timelines, and blog posts.\n- **Production-Ready Engineering**: Structured JSON logging with Pino, OpenAPI 3.0 (Swagger) interactive API documentation, security headers with Helmet, and NextAuth v5 session authentication.",
+      "futureImprovements": "• Real-Time WebSocket Notifications: Integrate Socket.io for instantaneous push notifications on order status changes and admin alerts.\n• AI Virtual Try-On: Implement generative AI to allow customers to visualize clothes and accessories virtually before purchase.\n• Elasticsearch Product Filtering: Enhance catalog search with faceted filtering, multi-attribute indexing, and typo-tolerant search suggestions.\n• Multi-Currency & Internationalization (i18n): Add multi-language support and automatic geo-currency conversion for international shoppers."
+    },
+    {
+      "id": "rentnest-api",
+      "slug": "rentnest-api",
+      "year": "2026",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "Prisma ORM",
+        "PostgreSQL",
+        "Prisma Postgres",
+        "JWT",
+        "Bcrypt.js",
+        "Stripe",
+        "Express Validator",
+        "REST API",
+        "Vercel"
+      ],
+      "title": "RENTNEST — RENTAL MARKETPLACE API",
+      "gallery": [
+        "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035164/portfolio/projects/rentnest_showcase_banner.jpg",
+        "/rentnest_banner.png"
+      ],
+      "liveUrl": "https://rentnest-api.vercel.app/",
+      "metrics": "100% Type-Safe • Stripe Webhooks • Role-Based RBAC (3 Roles)",
+      "category": "backend",
+      "featured": true,
+      "subtitle": "Modular REST Backend with Role-Based Access, Stripe & Prisma",
+      "githubUrl": "https://github.com/rakibul263/RentNest",
+      "published": true,
+      "sortOrder": 2,
+      "thumbnail": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035164/portfolio/projects/rentnest_showcase_banner.jpg",
+      "challenges": "1. Creating efficient multi-parameter filtering, full-text searching, and cursor/offset pagination across extensive property datasets without performance bottlenecks.\n2. Implementing secure, granular role-based authorization (Tenant, Landlord, Admin) across deeply nested resource endpoints while maintaining clean middleware segregation.",
+      "highlights": [
+        "Secure JWT Authentication & Role-Based Access Control (Admin, Landlord, Tenant)",
+        "Property Listing Management & Search with Advanced Filtering & Pagination",
+        "End-to-End Rental Request Workflow with Landlord Approval & Rejection System",
+        "Stripe Payment Gateway Integration for Automated Rental Transactions",
+        "Relational Database Modeling with Prisma ORM and PostgreSQL",
+        "Standardized API Responses and Centralized Error Handling Middleware"
+      ],
+      "description": "A full-featured Rental Property Marketplace REST API built with TypeScript, Express.js, Prisma, PostgreSQL, JWT, and Stripe. Supports role-based authentication, property listings, rental requests, Stripe payments, reviews, and admin controls.",
+      "longDescription": "RentNest is a production-ready Rental Property Marketplace Backend API that allows tenants to discover rental properties, landlords to manage listings, and administrators to oversee the platform. The project follows a clean modular architecture using TypeScript, Express.js, Prisma ORM, and PostgreSQL. It includes secure JWT authentication, role-based authorization, Stripe payment integration, property reviews, advanced filtering, pagination, centralized error handling, and standardized API responses.\n\nThe platform supports three user roles:\n• Tenant: Browse and search properties, submit rental requests, complete payments using Stripe, leave property reviews, and view rental history.\n• Landlord: Create, update and delete property listings, view rental requests, approve or reject rental applications, and manage property availability.\n• Admin: Manage users, ban or unban users, manage property categories, and monitor all properties and rental requests.\n\nThis project demonstrates scalable REST API development, robust authentication & authorization, payment gateway integration, relational database modeling with Prisma, and clean backend architecture suitable for real-world production applications.",
+      "futureImprovements": "• Email verification and secure password reset workflows.\n• Real-time WebSocket notifications for rental request approvals and updates.\n• Wishlist and favorite properties functionality for registered tenants.\n• In-app real-time chat system between tenants and landlords.\n• Multi-container Docker compose setup with automated CI/CD deployment pipelines."
+    },
+    {
+      "id": "pouchai-delivery",
+      "slug": "pouchai-delivery",
+      "year": "2025",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "JWT",
+        "Tailwind CSS",
+        "DaisyUI",
+        "TanStack Query",
+        "Axios",
+        "Cloudinary",
+        "Firebase Hosting"
+      ],
+      "title": "POUCHAI — PARCEL DELIVERY & LOGISTICS",
+      "gallery": [
+        "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035563/portfolio/projects/pouchai_showcase_banner.jpg",
+        "/pouchai_banner.png"
+      ],
+      "liveUrl": "https://pouchai-e8860.web.app/",
+      "metrics": "Multi-Role RBAC • OTP Delivery Verification • Real-Time Tracking",
+      "category": "fullstack",
+      "featured": true,
+      "subtitle": "Full-Stack Logistics System with Multi-Role Portals & OTP Verification",
+      "githubUrl": "https://github.com/rakibul263/Pouchai/tree/main",
+      "published": true,
+      "sortOrder": 3,
+      "thumbnail": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035563/portfolio/projects/pouchai_showcase_banner.jpg",
+      "challenges": "• Implementing a robust, multi-tenant role-based access control (RBAC) system across Customer, Rider, and Admin views with secure route protection.\n• Designing an efficient algorithmic rider assignment workflow and real-time state machine for delivery status transitions.",
+      "highlights": [
+        "Role-Based Authentication & Portals for Customers, Riders, and Admins",
+        "Online Parcel Booking with Automated Distance & Weight-Based Pricing Calculation",
+        "Real-Time Parcel Milestone Tracking & Lifecycle Status Visualization",
+        "OTP-Based Parcel Delivery Confirmation for High Security and Anti-Fraud",
+        "Admin Operations Control Center for Dispatch Management and Rider Assignment",
+        "Rider Portal for Order Fulfillment, Status Updates, and Route Management",
+        "RESTful API Architecture with MongoDB & Mongoose Schema Validation",
+        "Responsive Multi-Device UI Optimized for Mobile, Tablet, and Desktop"
+      ],
+      "description": "A modern full-stack parcel delivery management system designed to simplify logistics workflows with role-based dashboards, automated pricing calculation, real-time parcel tracking, and secure OTP delivery confirmation.",
+      "longDescription": "Pouchai is a comprehensive full-stack parcel delivery management platform designed to simplify the complete logistics lifecycle. The platform seamlessly connects senders, riders, and administrators with tailored role-based portals.\n\n### Platform Architecture & Roles:\n• **Customers**: Book parcels with instant automated cost calculations based on weight and type, track live delivery status, manage order histories, and submit reviews.\n• **Riders**: Dedicated rider portal to view assigned parcel deliveries, update milestone progress, navigate routes, and complete deliveries with secure OTP verification.\n• **Administrators**: Centralized operational control center to manage user accounts, assign riders to pending shipments, track system-wide logistics, and configure nationwide pricing models.\n\nThe system includes automated parcel cost estimation, nationwide coverage mapping, cloud image uploads via Cloudinary, and robust JWT authenticated RESTful APIs built on Node.js, Express, and MongoDB.",
+      "futureImprovements": "• Integration of multi-provider online payment gateways (SSLCommerz, Stripe) for automated parcel checkouts.\n• Automated generation of printable shipping barcodes, QR codes, and downloadable PDF invoices.\n• Advanced administrative logistics analytics, heatmaps, and performance reporting dashboards."
+    },
+    {
+      "id": "dr-moshfiq-portfolio",
+      "slug": "dr-moshfiq-portfolio",
+      "year": "2025",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "JWT",
+        "Tailwind CSS",
+        "DaisyUI",
+        "React Router",
+        "Axios",
+        "Cloudinary",
+        "Firebase"
+      ],
+      "title": "DR. MOSHFIQ — ACUPUNCTURE & APPOINTMENTS",
+      "gallery": [
+        "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035839/portfolio/projects/drmoshfiq_showcase_banner.jpg",
+        "/drmoshfiq_banner.png"
+      ],
+      "liveUrl": "https://www.drmoshfiqacupuncture.com/",
+      "metrics": "Online Booking • Admin CMS • JWT Auth • Cloudinary Media",
+      "category": "fullstack",
+      "featured": true,
+      "subtitle": "Full-Stack Medical Portfolio & Patient Booking Platform with Admin CMS",
+      "githubUrl": "https://github.com/rakibul263",
+      "published": true,
+      "sortOrder": 4,
+      "thumbnail": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035839/portfolio/projects/drmoshfiq_showcase_banner.jpg",
+      "challenges": "• Designing a scalable, maintainable folder structure for both React frontend and Express/TypeScript backend.\n• Implementing secure JWT authentication with protected routes for the administrative CMS.\n• Managing patient appointment scheduling, calendar slot availability, and CRUD operations efficiently without double-booking conflicts.",
+      "highlights": [
+        "Modern responsive doctor portfolio with professional healthcare UI",
+        "Online patient appointment booking with time slot selection & confirmation",
+        "Secure JWT-based authentication and role-protected administrative dashboard",
+        "Admin control center to manage appointment schedules, patient records, and blog posts",
+        "Doctor profile, services catalog, qualifications, chamber details, and contact info",
+        "Scalable RESTful API with MongoDB and Mongoose schema validation",
+        "Cloudinary media optimization for clinic photos, treatments, and doctor profile",
+        "Responsive layout optimized for desktop, tablet, and mobile devices"
+      ],
+      "description": "A modern full-stack doctor portfolio and appointment management system featuring doctor information, services, patient appointment booking, authentication, admin dashboard, and responsive design built with React, Node.js, Express, MongoDB, and TypeScript.",
+      "longDescription": "Dr. Moshfiq is a modern full-stack doctor portfolio and appointment management system designed to provide patients with an easy way to explore doctor information and book appointments online. The platform includes a professional doctor profile, detailed services, appointment booking functionality, authentication system, and an admin dashboard for managing appointments and website content.\n\nThe application focuses on clean UI, responsive design, secure backend APIs, and efficient data management. It is built using a modern MERN stack architecture with TypeScript, making the project scalable, maintainable, and production-ready.",
+      "futureImprovements": "• Online payment gateway integration (SSLCommerz, bKash, Stripe) for advance booking deposits.\n• Real-time video consultation & telehealth integration for remote patient sessions.\n• Patient digital medical history and prescription records archive.\n• Advanced administrative analytics dashboard for appointment volume, patient retention, and revenue tracking."
+    },
+    {
+      "id": "mealdesk-restaurant",
+      "slug": "mealdesk-restaurant",
+      "year": "2025",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "JWT",
+        "Tailwind CSS",
+        "Firebase Auth",
+        "Axios",
+        "Vercel"
+      ],
+      "title": "MEALDESK — RESTAURANT & FOOD ORDERING",
+      "gallery": [
+        "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035986/portfolio/projects/mealdesk_showcase_banner.jpg",
+        "/mealdesk_banner.png"
+      ],
+      "liveUrl": "https://mealdesk-amber.vercel.app/",
+      "metrics": "Real-Time Menu • Cart Management • Food Filtering • Admin CMS",
+      "category": "fullstack",
+      "featured": true,
+      "subtitle": "Full-Stack Restaurant Management, Food Ordering & Menu Discovery Platform",
+      "githubUrl": "https://github.com/rakibul263/MealDesk",
+      "published": true,
+      "sortOrder": 5,
+      "thumbnail": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788035986/portfolio/projects/mealdesk_showcase_banner.jpg",
+      "challenges": "• Managing dynamic food inventory, real-time item availability, and order status workflows efficiently.\n• Creating responsive, appetizing dark-mode UI with high performance across multi-device viewports.",
+      "highlights": [
+        "Modern responsive restaurant website with intuitive appetizing user interface",
+        "Interactive food catalog with dynamic search, category filter, and calorie/price details",
+        "Seamless customer food ordering with instant cart calculation and order history",
+        "Admin dashboard to manage menu items, categories, customer orders, and restaurant info",
+        "Secure user authentication and protected customer profiles with Firebase",
+        "Scalable RESTful API backend built with Express.js and MongoDB database",
+        "Responsive design optimized across mobile phones, tablets, and desktop displays"
+      ],
+      "description": "A full-stack restaurant and food ordering management system featuring menu management, online food ordering, authentication, admin dashboard, order tracking, and responsive design built with React, Node.js, Express, MongoDB, and TypeScript.",
+      "longDescription": "MealDesk is a modern full-stack restaurant and food ordering management system designed to streamline restaurant operations and enhance the customer ordering experience. Customers can browse menus, view food details, place orders, and track their order status through an intuitive interface. Administrators can manage food items, categories, customer orders, and restaurant information from a centralized dashboard. The application focuses on responsive design, secure authentication, scalable backend architecture, and efficient order management using modern MERN stack technologies.",
+      "futureImprovements": "• Integrate online payment gateways such as Stripe, SSLCommerz, or bKash.\n• Introduce customer reviews and food ratings with photo attachments.\n• Real-time delivery driver tracking with GPS and live map updates.\n• Kitchen Order Ticket (KOT) automated printer integration."
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "company": "Independent Software Consultant",
+      "location": "Remote",
+      "position": "Full Stack Engineer & Software Architect",
+      "published": true,
+      "sortOrder": 1,
+      "startDate": "2023-01",
+      "description": "Building production-grade web applications, microservices, and design systems for clients worldwide.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Tailwind CSS"
+      ],
+      "employmentType": "Freelance",
+      "currentlyWorking": true,
+      "responsibilities": [
+        "Architecting full-stack web applications using Next.js 15, TypeScript, Node.js, and PostgreSQL",
+        "Designing responsive frontend interfaces with sub-second page loads and 100% Lighthouse scores",
+        "Implementing secure REST APIs, role-based authorization, and real-time WebSocket communication"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "degree": "B.Sc. in Computer Science & Engineering",
+      "period": "2023 - 2026",
+      "endYear": "2026",
+      "published": true,
+      "sortOrder": 1,
+      "startYear": "2023",
+      "department": "CSE",
+      "description": "Currently Pursuing • Focus on Software Engineering & Problem Solving",
+      "institution": "Daffodil International University (DIU)",
+      "currentlyStudying": true
+    },
+    {
+      "id": "edu-2",
+      "degree": "Higher Secondary Certificate (HSC)",
+      "period": "2020 - 2022",
+      "endYear": "2022",
+      "published": true,
+      "resultGpa": "GPA: 5.00",
+      "sortOrder": 2,
+      "startYear": "2020",
+      "department": "Science",
+      "description": "Science curriculum with focus on Mathematics and Physics",
+      "institution": "Cantonment Public School & College, Rangpur",
+      "currentlyStudying": false
+    },
+    {
+      "id": "edu-3",
+      "degree": "Secondary School Certificate (SSC)",
+      "period": "2018 - 2019",
+      "endYear": "2019",
+      "published": true,
+      "resultGpa": "GPA: 5.00",
+      "sortOrder": 3,
+      "startYear": "2018",
+      "department": "Science",
+      "description": "Graduated with highest grade in Science",
+      "institution": "Komarpur Chowmatha High School, Gaibandha",
+      "currentlyStudying": false
+    },
+    {
+      "id": "edu-4",
+      "degree": "Junior School Certificate (JSC)",
+      "period": "2017",
+      "endYear": "2017",
+      "published": true,
+      "resultGpa": "GPA: 5.00",
+      "sortOrder": 4,
+      "startYear": "2017",
+      "department": "General",
+      "description": "Outstanding academic performance",
+      "institution": "Komarpur Chowmatha High School, Gaibandha",
+      "currentlyStudying": false
+    }
+  ],
+  "certifications": [
+    {
+      "id": "udemy-git",
+      "date": "9 Jun, 2025 • 4 Total Hours",
+      "badge": "UDEMY CERTIFIED",
+      "image": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998859/portfolio/certificates/udemy-git-github.png",
+      "title": "Master Git and Github - Beginner to Expert",
+      "issuer": "Anisul Islam",
+      "skills": [
+        "Git",
+        "GitHub",
+        "Version Control",
+        "Branching",
+        "Collaboration",
+        "4 Hours"
+      ],
+      "platform": "Udemy",
+      "published": true,
+      "recipient": "Md Rakibul Hasan",
+      "sortOrder": 1,
+      "badgeClass": "text-[#A435F0] bg-[#A435F0]/10 border-[#A435F0]/25",
+      "description": "Version control mastery with Git, branching strategies, merge conflict resolution, pull requests, collaboration, and GitHub workflows.",
+      "credentialId": "UC-fcb4dc84-c3e2-4116-9a91-1e1df10d72d6",
+      "credentialUrl": "https://www.udemy.com/certificate/UC-fcb4dc84-c3e2-4116-9a91-1e1df10d72d6/"
+    },
+    {
+      "id": "aws-cloud",
+      "date": "25 Apr, 2025 • 20 Course Hours",
+      "badge": "AWS ACADEMY GRADUATE",
+      "image": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998848/portfolio/certificates/aws-cloud-foundations.png",
+      "title": "AWS Academy Graduate - Cloud Foundations",
+      "issuer": "AWS Academy",
+      "skills": [
+        "AWS",
+        "Cloud Foundations",
+        "EC2",
+        "S3",
+        "IAM",
+        "Cloud Architecture",
+        "20 Hours"
+      ],
+      "platform": "Credly / AWS",
+      "published": true,
+      "recipient": "Md. Rakibul Hasan",
+      "sortOrder": 2,
+      "badgeClass": "text-[#FF9900] bg-[#FF9900]/10 border-[#FF9900]/25",
+      "description": "Fundamental understanding of AWS cloud concepts, core AWS services, security, architecture, pricing, and cloud infrastructure support.",
+      "credentialId": "bc1078df-dfb8-4d5e-a4f5-a6b12a029970",
+      "credentialUrl": "https://www.credly.com/go/TDOCHmic"
+    },
+    {
+      "id": "ibm-java",
+      "date": "6 Jul, 2025",
+      "badge": "IBM // COURSERA",
+      "image": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998857/portfolio/certificates/ibm-java-beginners.png",
+      "title": "Java Programming for Beginners",
+      "issuer": "IBM & IBM Skills Network",
+      "skills": [
+        "Java",
+        "OOP",
+        "Data Types",
+        "Control Flow",
+        "Methods",
+        "IBM Skills"
+      ],
+      "platform": "Coursera",
+      "published": true,
+      "recipient": "Md Rakibul Hasan",
+      "sortOrder": 3,
+      "badgeClass": "text-[#052FAD] bg-[#052FAD]/10 border-[#052FAD]/25",
+      "description": "Core Java programming principles covering syntax, object-oriented concepts, methods, control structures, and application development foundations.",
+      "credentialId": "78BLKXE9VC41",
+      "credentialUrl": "https://www.coursera.org/account/accomplishments/verify/78BLKXE9VC41"
+    },
+    {
+      "id": "coursera-cpp",
+      "date": "16 Jun, 2025",
+      "badge": "UNIVERSITY OF LONDON // COURSERA",
+      "image": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998855/portfolio/certificates/coursera-oop-cpp.png",
+      "title": "Introduction to Object-Oriented Programming in C++",
+      "issuer": "University of London & Goldsmiths",
+      "skills": [
+        "C++",
+        "OOP",
+        "Classes & Objects",
+        "Polymorphism",
+        "Memory Management",
+        "Data Structures"
+      ],
+      "platform": "Coursera",
+      "published": true,
+      "recipient": "Md Rakibul Hasan",
+      "sortOrder": 4,
+      "badgeClass": "text-[#0056D2] bg-[#0056D2]/10 border-[#0056D2]/25",
+      "description": "Foundational mastery of Object-Oriented Programming in C++, covering classes, encapsulation, polymorphism, inheritance, templates, and memory management.",
+      "credentialId": "2TBY20QB96GY",
+      "credentialUrl": "https://www.coursera.org/account/accomplishments/verify/2TBY20QB96GY"
+    },
+    {
+      "id": "hackerrank-sql",
+      "date": "10 Jan, 2026",
+      "badge": "HACKERRANK CERTIFIED",
+      "image": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998856/portfolio/certificates/hackerrank-sql-intermediate.png",
+      "title": "SQL (Intermediate)",
+      "issuer": "HackerRank",
+      "skills": [
+        "Complex SQL",
+        "Multi-table Joins",
+        "Subqueries",
+        "Aggregations",
+        "Query Optimization",
+        "Schema Indexing"
+      ],
+      "platform": "HackerRank",
+      "published": true,
+      "recipient": "Md Rakibul Hasan",
+      "sortOrder": 5,
+      "badgeClass": "text-[#059669] bg-[#2EC866]/10 border-[#2EC866]/30",
+      "description": "Demonstrates proficiency in complex database querying, multi-table joins, subqueries, group aggregations, window functions, and query optimization on relational databases.",
+      "credentialId": "AF86EAA6E69D",
+      "credentialUrl": "https://www.hackerrank.com/certificates/af86eaa6e69d"
+    }
+  ],
+  "codingProfiles": [
+    {
+      "id": "cf-1",
+      "url": "https://codeforces.com/profile/EmptyStack",
+      "rank": "Newbie",
+      "handle": "EmptyStack",
+      "rating": "931 (max: 931)",
+      "solved": 210,
+      "contests": 6,
+      "iconType": "codeforces",
+      "platform": "Codeforces",
+      "published": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "cf-2",
+      "url": "https://codeforces.com/profile/inert_argon",
+      "rank": "Newbie",
+      "handle": "inert_argon",
+      "rating": "851 (max: 918)",
+      "solved": 190,
+      "contests": 8,
+      "iconType": "codeforces",
+      "platform": "Codeforces",
+      "published": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "cc-1",
+      "url": "https://www.codechef.com/users/empty_stack",
+      "rank": "1★",
+      "handle": "empty_stack",
+      "rating": "1156 (max: 1156)",
+      "solved": 154,
+      "contests": 13,
+      "iconType": "codechef",
+      "platform": "CodeChef",
+      "published": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "cc-2",
+      "url": "https://www.codechef.com/users/inert_argon",
+      "rank": "1★",
+      "handle": "inert_argon",
+      "rating": "1280 (max: 1280)",
+      "solved": 58,
+      "contests": 20,
+      "iconType": "codechef",
+      "platform": "CodeChef",
+      "published": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "vjudge",
+      "url": "https://vjudge.net/user/inert_argon",
+      "rank": "Archive",
+      "handle": "inert_argon",
+      "rating": "Online Judge Archive",
+      "solved": 174,
+      "contests": 0,
+      "iconType": "vjudge",
+      "platform": "VJudge",
+      "published": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "beecrowd",
+      "url": "https://judge.beecrowd.com/en/profile/780978",
+      "rank": "Judge",
+      "handle": "ID: 780978",
+      "rating": "URI Online Judge",
+      "solved": 145,
+      "contests": 0,
+      "iconType": "beecrowd",
+      "platform": "Beecrowd",
+      "published": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "leetcode",
+      "url": "https://leetcode.com/u/inert_argon/",
+      "rank": "Active",
+      "handle": "inert_argon",
+      "rating": "Data Structures & Algorithms",
+      "solved": 23,
+      "contests": 0,
+      "iconType": "leetcode",
+      "platform": "LeetCode",
+      "published": true,
+      "sortOrder": 7
+    },
+    {
+      "id": "toph",
+      "url": "https://toph.co/u/rakibul_263",
+      "rank": "Solver",
+      "handle": "rakibul_263",
+      "rating": "National Contest Arena",
+      "solved": 11,
+      "contests": 0,
+      "iconType": "toph",
+      "platform": "Toph",
+      "published": true,
+      "sortOrder": 8
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Alex Vance",
+      "role": "CTO",
+      "text": "Rakibul delivered an exceptional SaaS platform with incredible performance and clean, maintainable architecture. Highly recommended.",
+      "rating": 5,
+      "company": "Nexus Labs",
+      "published": true,
+      "sortOrder": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "develop",
+      "num": "01",
+      "code": "DEV",
+      "title": "DEVELOP",
+      "cardTilt": "-rotate-[0.8deg]",
+      "iconName": "Code",
+      "published": true,
+      "sortOrder": 1,
+      "tapeAngle": "-rotate-1",
+      "description": "Building responsive and interactive web applications."
+    },
+    {
+      "id": "integrate",
+      "num": "02",
+      "code": "INT",
+      "title": "INTEGRATE",
+      "cardTilt": "rotate-[0.9deg]",
+      "iconName": "Share2",
+      "published": true,
+      "sortOrder": 2,
+      "tapeAngle": "rotate-2",
+      "description": "Integrating third-party services and building powerful APIs."
+    },
+    {
+      "id": "optimize",
+      "num": "03",
+      "code": "OPT",
+      "title": "OPTIMIZE",
+      "cardTilt": "-rotate-[0.7deg]",
+      "iconName": "Zap",
+      "published": true,
+      "sortOrder": 3,
+      "tapeAngle": "-rotate-2",
+      "description": "Writing clean, efficient and scalable code for performance."
+    },
+    {
+      "id": "deploy",
+      "num": "04",
+      "code": "DEP",
+      "title": "DEPLOY",
+      "cardTilt": "rotate-[1deg]",
+      "iconName": "Cloud",
+      "published": true,
+      "sortOrder": 4,
+      "tapeAngle": "rotate-1",
+      "description": "Deploying applications to the cloud with CI/CD pipelines."
+    }
+  ],
+  "blogs": [],
+  "messages": [
+    {
+      "id": "msg-1788034889527-uq3m6",
+      "name": "Raha",
+      "email": "raha@gmail.com",
+      "isRead": true,
+      "message": "Hlw Shuvo",
+      "subject": "Web Application",
+      "createdAt": "2026-08-29T20:21:29.527Z",
+      "isArchived": false
+    }
+  ],
+  "socials": [
+    {
+      "id": "soc-github",
+      "href": "https://github.com/rakibul263",
+      "label": "GitHub",
+      "handle": "@rakibul263",
+      "enabled": true,
+      "iconKey": "github",
+      "sortOrder": 1
+    },
+    {
+      "id": "soc-linkedin",
+      "href": "https://linkedin.com/in/rakibul-shuvo",
+      "label": "LinkedIn",
+      "handle": "in/rakibul-shuvo",
+      "enabled": true,
+      "iconKey": "linkedin",
+      "sortOrder": 2
+    },
+    {
+      "id": "soc-instagram",
+      "href": "https://www.instagram.com/_rakibul_hasan_shuvo_/",
+      "label": "Instagram",
+      "handle": "@_rakibul_hasan_shuvo_",
+      "enabled": true,
+      "iconKey": "instagram",
+      "sortOrder": 3
+    },
+    {
+      "id": "soc-email",
+      "href": "mailto:rakibulhasanshuvo206@gmail.com",
+      "label": "Email Dispatch",
+      "handle": "rakibulhasanshuvo206",
+      "enabled": true,
+      "iconKey": "email",
+      "sortOrder": 4
+    }
+  ],
+  "navigation": [
+    {
+      "id": "nav-home",
+      "label": "01. HOME",
+      "enabled": true,
+      "sectionId": "home",
+      "sortOrder": 1
+    },
+    {
+      "id": "nav-about",
+      "label": "02. ABOUT",
+      "enabled": true,
+      "sectionId": "about",
+      "sortOrder": 2
+    },
+    {
+      "id": "nav-projects",
+      "label": "03. PROJECTS",
+      "enabled": true,
+      "sectionId": "projects",
+      "sortOrder": 3
+    },
+    {
+      "id": "nav-contact",
+      "label": "04. CONTACT",
+      "enabled": true,
+      "sectionId": "contact",
+      "sortOrder": 4
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-hero",
+      "name": "Hero Section",
+      "enabled": true,
+      "sectionId": "hero-top",
+      "sortOrder": 1
+    },
+    {
+      "id": "sec-pillars",
+      "name": "Core Pillars / Services",
+      "enabled": true,
+      "sectionId": "pillars",
+      "sortOrder": 2
+    },
+    {
+      "id": "sec-marquee",
+      "name": "Tech Skills Velocity Marquee",
+      "enabled": true,
+      "sectionId": "skills-marquee",
+      "sortOrder": 3
+    },
+    {
+      "id": "sec-github",
+      "name": "GitHub Live Telemetry",
+      "enabled": true,
+      "sectionId": "github-activity",
+      "sortOrder": 4
+    },
+    {
+      "id": "sec-projects",
+      "name": "Featured Projects Preview",
+      "enabled": true,
+      "sectionId": "projects-preview",
+      "sortOrder": 5
+    },
+    {
+      "id": "sec-footer",
+      "name": "Footer Transmission CTA",
+      "enabled": true,
+      "sectionId": "footer-cta",
+      "sortOrder": 6
+    }
+  ],
+  "seo": {
+    "siteTitle": "Rakibul Shuvo — Full Stack Developer & Systems Engineer",
+    "metaDescription": "Building digital experiences. Craft. Code. Deploy. Impact. Portfolio of Rakibul Shuvo, Full Stack Developer specializing in scalable web applications, Next.js, TypeScript, Node.js, and PostgreSQL.",
+    "keywords": [
+      "Rakibul Shuvo",
+      "Rakibul Hasan",
+      "Full Stack Developer",
+      "Next.js Developer",
+      "TypeScript",
+      "React",
+      "Portfolio",
+      "Software Engineer",
+      "Backend Developer"
+    ],
+    "author": "Rakibul Shuvo",
+    "ogTitle": "Rakibul Shuvo — Full Stack Developer",
+    "ogDescription": "Architecting high-scale digital experiences, modern SaaS platforms, and distributed systems.",
+    "ogImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
+    "twitterCard": "summary_large_image",
+    "canonicalUrl": "https://rakibul-shuvo.dev",
+    "faviconUrl": "/favicon.ico"
+  },
+  "media": [
+    {
+      "id": "media-1788037091306-mif4",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788037090/portfolio/media/pouchai_banner_1788037087261.jpg",
+      "size": 693390,
+      "filename": "pouchai_banner_1788037087261.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T20:58:11.306Z",
+      "originalName": "pouchai_banner.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-jzmp",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998843/portfolio/hero/Hero_Section_Photo_Solid.png",
+      "size": 0,
+      "filename": "Hero_Section_Photo_Solid.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "Hero_Section_Photo_Solid.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-2jvg",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998844/portfolio/hero/Hero_Section_Photo_Transparent.png",
+      "size": 0,
+      "filename": "Hero_Section_Photo_Transparent.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "Hero_Section_Photo_Transparent.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-ys94",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998846/portfolio/hero/Hero_BG.png",
+      "size": 0,
+      "filename": "Hero_BG.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "Hero_BG.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-0ypr",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998847/portfolio/branding/favicon.png",
+      "size": 0,
+      "filename": "favicon.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "favicon.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-87jw",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998848/portfolio/certificates/aws-cloud-foundations.png",
+      "size": 0,
+      "filename": "aws-cloud-foundations.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "aws-cloud-foundations.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-1cr5",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998849/portfolio/certificates/cert_backend.jpg",
+      "size": 0,
+      "filename": "cert_backend.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_backend.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-m8as",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998850/portfolio/certificates/cert_dsa.jpg",
+      "size": 0,
+      "filename": "cert_dsa.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_dsa.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-kui8",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998851/portfolio/certificates/cert_fullstack.jpg",
+      "size": 0,
+      "filename": "cert_fullstack.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_fullstack.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-vtia",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998853/portfolio/certificates/cert_honor.jpg",
+      "size": 0,
+      "filename": "cert_honor.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_honor.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-ypxn",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998854/portfolio/certificates/cert_react.jpg",
+      "size": 0,
+      "filename": "cert_react.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_react.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-xu9b",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998855/portfolio/certificates/coursera-oop-cpp.png",
+      "size": 0,
+      "filename": "coursera-oop-cpp.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "coursera-oop-cpp.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-rs4p",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998856/portfolio/certificates/hackerrank-sql-intermediate.png",
+      "size": 0,
+      "filename": "hackerrank-sql-intermediate.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "hackerrank-sql-intermediate.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-xs8o",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998857/portfolio/certificates/ibm-java-beginners.png",
+      "size": 0,
+      "filename": "ibm-java-beginners.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "ibm-java-beginners.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-km9b",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998858/portfolio/certificates/udemy-c-programming.png",
+      "size": 0,
+      "filename": "udemy-c-programming.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "udemy-c-programming.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-qwnx",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998859/portfolio/certificates/udemy-git-github.png",
+      "size": 0,
+      "filename": "udemy-git-github.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "udemy-git-github.png"
+    },
+    {
+      "id": "med-1",
+      "url": "/Hero_Photo.png",
+      "size": 3126833,
+      "filename": "Hero_Photo.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-25T18:18:05.751Z",
+      "originalName": "Hero_Photo.png"
+    },
+    {
+      "id": "med-2",
+      "url": "/Hero_Section_Photo.png",
+      "size": 557763,
+      "filename": "Hero_Section_Photo.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-25T18:18:05.751Z",
+      "originalName": "Hero_Section_Photo.png"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Rakibul Hasan",
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-08-25T18:18:05.751Z",
+      "passwordHash": "$2b$10$8hPAezOJ0ZJFS7chSShxFuMa/hMAsznwTOFctmDrZrAE0PZkEo93G"
+    }
+  ],
+  "lastUpdated": "2026-08-29T20:58:11.309Z"
+}
