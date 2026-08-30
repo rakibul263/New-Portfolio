@@ -1058,8 +1058,8 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
     {
       id: "soc-linkedin",
       label: "LinkedIn",
-      handle: "in/rakibul-shuvo",
-      href: "https://linkedin.com/in/rakibul-shuvo",
+      handle: "in/rakibul263",
+      href: "https://www.linkedin.com/in/rakibul263/",
       iconKey: "linkedin",
       enabled: true,
       sortOrder: 2,

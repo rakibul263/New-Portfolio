@@ -217,7 +217,7 @@ export const FooterCTA: React.FC<FooterCTAProps> = ({
                 href = "https://github.com/rakibul263";
               } else if (k.includes("linkedin")) {
                 icon = <LinkedInIcon size={14} className="text-[#0A66C2] dark:text-[#70B5F9]" />;
-                href = "https://linkedin.com/in/rakibul-shuvo";
+                href = "https://www.linkedin.com/in/rakibul263/";
               } else if (k.includes("instagram")) {
                 icon = <InstagramIcon size={14} className="text-[#E4405F]" />;
                 href = "https://www.instagram.com/_rakibul_hasan_shuvo_/";

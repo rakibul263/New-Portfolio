@@ -32,7 +32,7 @@ export function StructuredData() {
     image: "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998843/portfolio/hero/Hero_Section_Photo_Solid.png",
     sameAs: [
       "https://github.com/rakibul263",
-      "https://www.linkedin.com/in/rakibul263",
+      "https://www.linkedin.com/in/rakibul263/",
       "https://x.com/rakibul263",
       "https://facebook.com/rakibul263",
       "https://wa.me/8801521711716",

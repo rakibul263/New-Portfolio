@@ -216,7 +216,7 @@ export default function SocialsAdminPage() {
                   onChange={(e) =>
                     setEditingSocial({ ...editingSocial, handle: e.target.value })
                   }
-                  placeholder="e.g. @rakibul263 or in/rakibul-shuvo"
+                  placeholder="e.g. @rakibul263 or in/rakibul263"
                 />
               </FormField>
 

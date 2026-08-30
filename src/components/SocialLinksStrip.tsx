@@ -119,7 +119,7 @@ export const SocialLinksStrip: React.FC<{
     if (k.includes("whatsapp")) return s.href || "https://wa.me/8801521711716";
     if (k.includes("telegram")) return s.href || "https://t.me/+8801521711716";
     if (k.includes("github")) return "https://github.com/rakibul263";
-    if (k.includes("linkedin")) return "https://linkedin.com/in/rakibul-shuvo";
+    if (k.includes("linkedin")) return "https://www.linkedin.com/in/rakibul263/";
     if (k.includes("instagram")) return "https://www.instagram.com/_rakibul_hasan_shuvo_/";
     if (k.includes("email") || k.includes("mail")) return "mailto:rakibulhasanshuvo206@gmail.com";
     return s.href || "#";
@@ -129,7 +129,7 @@ export const SocialLinksStrip: React.FC<{
     ? socials.filter((s) => s.enabled !== false)
     : [
         { id: "soc-github", label: "GitHub", handle: "@rakibul263", href: "https://github.com/rakibul263", iconKey: "github" },
-        { id: "soc-linkedin", label: "LinkedIn", handle: "in/rakibul-shuvo", href: "https://linkedin.com/in/rakibul-shuvo", iconKey: "linkedin" },
+        { id: "soc-linkedin", label: "LinkedIn", handle: "in/rakibul263", href: "https://www.linkedin.com/in/rakibul263/", iconKey: "linkedin" },
         { id: "soc-instagram", label: "Instagram", handle: "@_rakibul_hasan_shuvo_", href: "https://www.instagram.com/_rakibul_hasan_shuvo_/", iconKey: "instagram" },
         { id: "soc-whatsapp", label: "WhatsApp", handle: "+8801521711716", href: "https://wa.me/8801521711716", iconKey: "whatsapp" },
         { id: "soc-telegram", label: "Telegram", handle: "+8801521711716", href: "https://t.me/+8801521711716", iconKey: "telegram" },
