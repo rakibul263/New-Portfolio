@@ -210,9 +210,11 @@ export const BlogDetailPageView: React.FC<BlogDetailPageViewProps> = ({
           <div className="space-y-4">
             {/* Badges and metadata */}
             <div className="flex items-center gap-2 flex-wrap text-[10.5px] font-mono">
-              <span className="px-2.5 py-0.5 bg-[#121212] dark:bg-[#FAF8F5] text-[#FAF8F5] dark:text-[#121212] font-bold uppercase tracking-[0.16em] rounded-xs">
-                {blog.category || "ENGINEERING"}
-              </span>
+              {blog.category && (
+                <span className="px-2.5 py-0.5 bg-[#121212] dark:bg-[#FAF8F5] text-[#FAF8F5] dark:text-[#121212] font-bold uppercase tracking-[0.16em] rounded-xs">
+                  {blog.category}
+                </span>
+              )}
 
               {blog.featured && (
                 <span className="px-2 py-0.5 bg-[#B8860B]/10 dark:bg-[#D4AF37]/15 border border-[#B8860B]/30 dark:border-[#D4AF37]/40 text-[#B8860B] dark:text-[#D4AF37] font-bold uppercase tracking-wider flex items-center gap-1 rounded-xs">
@@ -426,12 +428,14 @@ export const BlogDetailPageView: React.FC<BlogDetailPageViewProps> = ({
             </div>
 
             <div className="space-y-2 font-mono text-[11px]">
-              <div className="flex items-center justify-between">
-                <span className="text-[#6B655D] dark:text-[#9A9188]">CATEGORY:</span>
-                <span className="font-bold text-[#121212] dark:text-[#FAF8F5] uppercase">
-                  {blog.category}
-                </span>
-              </div>
+              {blog.category && (
+                <div className="flex items-center justify-between">
+                  <span className="text-[#6B655D] dark:text-[#9A9188]">CATEGORY:</span>
+                  <span className="font-bold text-[#121212] dark:text-[#FAF8F5] uppercase">
+                    {blog.category}
+                  </span>
+                </div>
+              )}
               <div className="flex items-center justify-between">
                 <span className="text-[#6B655D] dark:text-[#9A9188]">WORD COUNT:</span>
                 <span className="font-bold text-[#121212] dark:text-[#FAF8F5]">

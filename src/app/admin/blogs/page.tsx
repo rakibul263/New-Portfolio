@@ -67,7 +67,7 @@ export default function BlogsAdminPage() {
 
   const fetchBlogs = async () => {
     try {
-      const res = await fetch("/api/admin/blogs");
+      const res = await fetch("/api/admin/blogs", { cache: "no-store" });
       if (res.ok) {
         const data = await res.json();
         setBlogs(data.blogs || []);
@@ -98,8 +98,8 @@ export default function BlogsAdminPage() {
       coverImage: "",
       excerpt: "",
       content: `### Introduction\n\nWrite your technical insights here...\n\n> [!NOTE]\n> Key architectural takeaway or summary point.\n\n### Implementation Details\n\n\`\`\`typescript\n// Write code snippet here\nconst server = createServer();\n\`\`\`\n\n### Conclusion\n\nWrap up your key thoughts.`,
-      tags: ["Engineering", "TypeScript", "Architecture"],
-      category: "Architecture",
+      tags: [],
+      category: "",
       author: "MD. Rakibul Hasan",
       publishedAt: new Date().toISOString(),
       published: true,
@@ -298,7 +298,7 @@ export default function BlogsAdminPage() {
       header: "CATEGORY",
       render: (item) => (
         <span className="px-2 py-0.5 bg-[#F5F0EE] dark:bg-[#1C1C1F] border border-[#121212]/15 dark:border-[#383530] text-[10px] font-mono font-bold uppercase text-[#121212] dark:text-[#FAF8F5] rounded-xs">
-          {item.category || "ENGINEERING"}
+          {item.category || "—"}
         </span>
       ),
     },
@@ -408,13 +408,13 @@ export default function BlogsAdminPage() {
 
               {/* Category */}
               <div className="sm:col-span-4">
-                <FormField label="Category">
+                <FormField label="Category (Optional)">
                   <TextInput
-                    value={editingBlog.category || "Architecture"}
+                    value={editingBlog.category || ""}
                     onChange={(e) =>
                       setEditingBlog({ ...editingBlog, category: e.target.value })
                     }
-                    placeholder="e.g. Architecture, Frontend, Database, AI"
+                    placeholder="e.g. Architecture, Frontend, DevOps, AI (or leave empty)"
                   />
                 </FormField>
               </div>

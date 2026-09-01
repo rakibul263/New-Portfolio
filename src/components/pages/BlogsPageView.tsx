@@ -43,7 +43,7 @@ export const BlogsPageView: React.FC<BlogsPageViewProps> = ({
   const categories = useMemo(() => {
     const cats = new Set<string>();
     allBlogs.forEach((b) => {
-      if (b.category) cats.add(b.category);
+      if (b.category && b.category.trim()) cats.add(b.category.trim());
     });
     return ["ALL", ...Array.from(cats)];
   }, [allBlogs]);
@@ -60,7 +60,7 @@ export const BlogsPageView: React.FC<BlogsPageViewProps> = ({
   const filteredBlogs = useMemo(() => {
     return allBlogs.filter((blog) => {
       // Category match
-      if (selectedCategory !== "ALL" && blog.category !== selectedCategory) {
+      if (selectedCategory !== "ALL" && (blog.category || "").trim() !== selectedCategory) {
         return false;
       }
       // Tag match
@@ -81,16 +81,10 @@ export const BlogsPageView: React.FC<BlogsPageViewProps> = ({
     });
   }, [allBlogs, selectedCategory, selectedTag, searchQuery]);
 
-  // Spotlight Article: First featured article or first filtered article
+  // Spotlight Article: First explicitly featured article (if any)
   const spotlightArticle = useMemo(() => {
-    return filteredBlogs.find((b) => b.featured) || filteredBlogs[0];
+    return filteredBlogs.find((b) => b.featured) || null;
   }, [filteredBlogs]);
-
-  // Remaining articles excluding the spotlight
-  const gridArticles = useMemo(() => {
-    if (!spotlightArticle) return [];
-    return filteredBlogs.filter((b) => b.id !== spotlightArticle.id);
-  }, [filteredBlogs, spotlightArticle]);
 
   const handleResetFilters = () => {
     setSearchQuery("");
@@ -253,9 +247,11 @@ export const BlogsPageView: React.FC<BlogsPageViewProps> = ({
               {/* Text Information */}
               <div className={`${spotlightArticle.coverImage ? "lg:col-span-7" : "lg:col-span-12"} space-y-4`}>
                 <div className="flex items-center gap-2 flex-wrap text-[10.5px] font-mono">
-                  <span className="px-2.5 py-0.5 bg-[#121212] dark:bg-[#FAF8F5] text-[#FAF8F5] dark:text-[#121212] font-bold uppercase tracking-wider rounded-xs">
-                    {spotlightArticle.category}
-                  </span>
+                  {spotlightArticle.category && (
+                    <span className="px-2.5 py-0.5 bg-[#121212] dark:bg-[#FAF8F5] text-[#FAF8F5] dark:text-[#121212] font-bold uppercase tracking-wider rounded-xs">
+                      {spotlightArticle.category}
+                    </span>
+                  )}
                   <span className="text-[#6B655D] dark:text-[#9A9188] flex items-center gap-1">
                     <Calendar size={12} />
                     <span>
@@ -331,10 +327,7 @@ export const BlogsPageView: React.FC<BlogsPageViewProps> = ({
         {/* When articles are found */}
         {filteredBlogs.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {(searchQuery || selectedCategory !== "ALL" || selectedTag
-              ? filteredBlogs
-              : gridArticles
-            ).map((blog, idx) => (
+            {filteredBlogs.map((blog, idx) => (
               <BlogCard key={blog.id || blog.slug} blog={blog} priority={idx < 3} />
             ))}
           </div>

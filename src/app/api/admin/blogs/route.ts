@@ -1,14 +1,32 @@
 import { NextRequest, NextResponse } from "next/server";
 import { authenticateAdminRequest } from "@/lib/auth/session";
-import { getDb, updateDb } from "@/lib/db";
+import { getDb, getDbAsync, updateDbAsync } from "@/lib/db";
 import { BlogPostItem } from "@/types/cms";
+
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
 
 export async function GET(req: NextRequest) {
   const auth = await authenticateAdminRequest(req);
   if (!auth.authorized) return auth.response!;
 
-  const db = getDb();
-  return NextResponse.json({ blogs: db.blogs });
+  let db;
+  try {
+    db = await getDbAsync();
+  } catch {
+    db = getDb();
+  }
+
+  return NextResponse.json(
+    { blogs: db.blogs },
+    {
+      headers: {
+        "Cache-Control": "no-store, no-cache, must-revalidate, proxy-revalidate",
+        "Pragma": "no-cache",
+        "Expires": "0",
+      },
+    }
+  );
 }
 
 export async function POST(req: NextRequest) {
@@ -37,8 +55,8 @@ export async function POST(req: NextRequest) {
       excerpt: body.excerpt || "",
       content: body.content,
       tags: body.tags || [],
-      category: body.category || "Engineering",
-      author: body.author || "Rakibul Hasan",
+      category: body.category ? body.category.trim() : "",
+      author: body.author || "MD. Rakibul Hasan",
       publishedAt: body.publishedAt || new Date().toISOString(),
       published: body.published !== false,
       featured: body.featured || false,
@@ -46,9 +64,17 @@ export async function POST(req: NextRequest) {
       seoDescription: body.seoDescription || body.excerpt || "",
     };
 
-    const updated = updateDb("blogs", (current) => [newBlog, ...current]);
+    const updated = await updateDbAsync("blogs", (current) => [newBlog, ...current]);
 
-    return NextResponse.json({ success: true, blogs: updated, item: newBlog }, { status: 201 });
+    return NextResponse.json(
+      { success: true, blogs: updated, item: newBlog },
+      {
+        status: 201,
+        headers: {
+          "Cache-Control": "no-store, no-cache, must-revalidate",
+        },
+      }
+    );
   } catch (error: any) {
     return NextResponse.json({ error: error.message || "Failed to create blog post" }, { status: 500 });
   }
@@ -66,11 +92,26 @@ export async function PUT(req: NextRequest) {
       return NextResponse.json({ error: "Blog ID is required." }, { status: 400 });
     }
 
-    const updated = updateDb("blogs", (current) =>
-      current.map((b) => (b.id === item.id ? { ...b, ...item } : b))
+    const updated = await updateDbAsync("blogs", (current) =>
+      current.map((b) =>
+        b.id === item.id
+          ? {
+              ...b,
+              ...item,
+              category: item.category !== undefined ? (item.category ? item.category.trim() : "") : b.category,
+            }
+          : b
+      )
     );
 
-    return NextResponse.json({ success: true, blogs: updated });
+    return NextResponse.json(
+      { success: true, blogs: updated },
+      {
+        headers: {
+          "Cache-Control": "no-store, no-cache, must-revalidate",
+        },
+      }
+    );
   } catch (error: any) {
     return NextResponse.json({ error: error.message || "Failed to update blog post" }, { status: 500 });
   }
@@ -88,9 +129,16 @@ export async function DELETE(req: NextRequest) {
       return NextResponse.json({ error: "Blog ID is required." }, { status: 400 });
     }
 
-    const updated = updateDb("blogs", (current) => current.filter((b) => b.id !== id));
+    const updated = await updateDbAsync("blogs", (current) => current.filter((b) => b.id !== id));
 
-    return NextResponse.json({ success: true, blogs: updated });
+    return NextResponse.json(
+      { success: true, blogs: updated },
+      {
+        headers: {
+          "Cache-Control": "no-store, no-cache, must-revalidate",
+        },
+      }
+    );
   } catch (error: any) {
     return NextResponse.json({ error: error.message || "Failed to delete blog post" }, { status: 500 });
   }

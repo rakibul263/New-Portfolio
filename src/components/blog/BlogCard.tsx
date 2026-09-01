@@ -69,9 +69,11 @@ export const BlogCard: React.FC<BlogCardProps> = ({ blog, priority = false }) =>
         <div className="p-5 sm:p-6 space-y-3.5">
           {/* Metadata Row */}
           <div className="flex items-center justify-between gap-2 flex-wrap text-[10px] font-mono">
-            <span className="px-2 py-0.5 bg-[#EBE4DE] dark:bg-[#252528] text-[#121212] dark:text-[#FAF8F5] font-bold uppercase tracking-wider border border-[#121212]/10 dark:border-[#383530] rounded-xs">
-              {blog.category || "ENGINEERING"}
-            </span>
+            {blog.category && (
+              <span className="px-2 py-0.5 bg-[#EBE4DE] dark:bg-[#252528] text-[#121212] dark:text-[#FAF8F5] font-bold uppercase tracking-wider border border-[#121212]/10 dark:border-[#383530] rounded-xs">
+                {blog.category}
+              </span>
+            )}
 
             <div className="flex items-center gap-3 text-[#6B655D] dark:text-[#9A9188]">
               <span className="flex items-center gap-1">

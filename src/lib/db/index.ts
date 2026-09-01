@@ -65,7 +65,7 @@ function mergeNavigation(savedNav?: any[]): any[] {
  */
 function mergeWithDefaults(saved: Partial<CMSDatabase>): CMSDatabase {
   const mergedNav = mergeNavigation(saved.navigation);
-  const mergedBlogs = saved.blogs && saved.blogs.length > 0 ? saved.blogs : INITIAL_CMS_DATA.blogs;
+  const mergedBlogs = Array.isArray(saved.blogs) ? saved.blogs : INITIAL_CMS_DATA.blogs;
 
   return {
     ...INITIAL_CMS_DATA,
@@ -238,7 +238,7 @@ export async function saveDbAsync(data: CMSDatabase): Promise<void> {
 }
 
 /**
- * Helper to update a specific section of the database.
+ * Helper to update a specific section of the database synchronously.
  */
 export function updateDb<K extends keyof CMSDatabase>(
   section: K,
@@ -248,5 +248,24 @@ export function updateDb<K extends keyof CMSDatabase>(
   const updatedValue = updater(db[section]);
   db[section] = updatedValue;
   saveDb(db);
+  return updatedValue;
+}
+
+/**
+ * Helper to update a specific section of the database asynchronously with guaranteed Postgres sync.
+ */
+export async function updateDbAsync<K extends keyof CMSDatabase>(
+  section: K,
+  updater: (current: CMSDatabase[K]) => CMSDatabase[K]
+): Promise<CMSDatabase[K]> {
+  let db: CMSDatabase;
+  try {
+    db = await getDbAsync();
+  } catch {
+    db = getDb();
+  }
+  const updatedValue = updater(db[section]);
+  db[section] = updatedValue;
+  await saveDbAsync(db);
   return updatedValue;
 }

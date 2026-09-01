@@ -1,31 +1,54 @@
 {
-  "profile": {
-    "name": "MD. Rakibul Hasan ",
-    "professionalTitle": "Full Stack Developer & Systems Engineer",
-    "tagline": "Building digital experiences. Craft. Code. Deploy. Impact.",
-    "aboutDescription": "I'm Rakibul Hasan, a Full Stack Developer passionate about building scalable, efficient, and elegant web applications. I love turning ideas into real-world solutions that solve meaningful problems.",
-    "shortIntro": "Full Stack Developer & Software Engineer focused on backend engineering, scalable web systems, and modern software architecture, with a growing interest in Linux and system design.\n",
-    "profileImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998840/portfolio/hero/Hero_Photo.png",
-    "heroImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
-    "resumeUrl": "/Rakibul_Hasan_CV.pdf",
-    "email": "rakibulhasanshuvo206@gmail.com",
-    "phone": "+880 1700 000000",
-    "location": "Dhaka, Bangladesh",
-    "timezone": "Asia/Dhaka",
-    "availabilityStatus": "available",
-    "availabilityText": "AVAILABLE FOR ENGINEERING ENGAGEMENTS",
-    "philosophyQuote": "I don't just write code — I build solutions that solve real problems.",
-    "signatureText": "Rakibul Hasan"
+  "seo": {
+    "author": "Rakibul Shuvo",
+    "ogImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
+    "ogTitle": "Rakibul Shuvo — Full Stack Developer",
+    "keywords": [
+      "Rakibul Shuvo",
+      "Rakibul Hasan",
+      "Full Stack Developer",
+      "Next.js Developer",
+      "TypeScript",
+      "React",
+      "Portfolio",
+      "Software Engineer",
+      "Backend Developer"
+    ],
+    "siteTitle": "Rakibul Shuvo — Full Stack Developer & Systems Engineer",
+    "faviconUrl": "/favicon.ico",
+    "twitterCard": "summary_large_image",
+    "canonicalUrl": "https://rakibul-shuvo.dev",
+    "ogDescription": "Architecting high-scale digital experiences, modern SaaS platforms, and distributed systems.",
+    "metaDescription": "Building digital experiences. Craft. Code. Deploy. Impact. Portfolio of Rakibul Shuvo, Full Stack Developer specializing in scalable web applications, Next.js, TypeScript, Node.js, and PostgreSQL."
   },
   "hero": {
     "eyebrow": "BUILDING DIGITAL EXPERIENCES",
-    "headlineLine1": "FULL STACK",
-    "headlineLine2": "DEVELOPER",
-    "subTagline": "CRAFT. CODE. DEPLOY. IMPACT.",
-    "primaryCtaText": "INITIATE TRANSMISSION",
-    "primaryCtaUrl": "#contact",
-    "secondaryCtaText": "DOWNLOAD CV",
-    "secondaryCtaUrl": "/Rakibul_Hasan_CV.pdf",
+    "metrics": [
+      {
+        "id": "m1",
+        "val": "3+ YRS",
+        "label": "EXPERIENCE",
+        "detail": "Full Stack Development"
+      },
+      {
+        "id": "m2",
+        "val": "50+",
+        "label": "APPLICATIONS",
+        "detail": "Deployed & Scaled"
+      },
+      {
+        "id": "m3",
+        "val": "MERN / NEXT",
+        "label": "ARCHITECTURE",
+        "detail": "Clean Code & Atomic UI"
+      },
+      {
+        "id": "m4",
+        "val": "99.9%",
+        "label": "EFFICIENCY",
+        "detail": "Optimized Performance"
+      }
+    ],
     "codeLines": [
       {
         "id": "l1",
@@ -194,32 +217,37 @@
         ]
       }
     ],
-    "metrics": [
+    "flowSteps": [
       {
-        "id": "m1",
-        "val": "3+ YRS",
-        "label": "EXPERIENCE",
-        "detail": "Full Stack Development"
+        "id": "f1",
+        "type": "frontend",
+        "label": "FRONTEND",
+        "iconName": "Code",
+        "stepNumber": 1
       },
       {
-        "id": "m2",
-        "val": "50+",
-        "label": "APPLICATIONS",
-        "detail": "Deployed & Scaled"
+        "id": "f2",
+        "type": "backend",
+        "label": "BACKEND",
+        "iconName": "Server",
+        "stepNumber": 2
       },
       {
-        "id": "m3",
-        "val": "MERN / NEXT",
-        "label": "ARCHITECTURE",
-        "detail": "Clean Code & Atomic UI"
+        "id": "f3",
+        "type": "database",
+        "label": "DATABASE",
+        "iconName": "Database",
+        "stepNumber": 3
       },
       {
-        "id": "m4",
-        "val": "99.9%",
-        "label": "EFFICIENCY",
-        "detail": "Optimized Performance"
+        "id": "f4",
+        "type": "devops",
+        "label": "DEVOPS",
+        "iconName": "Infinity",
+        "stepNumber": 4
       }
     ],
+    "subTagline": "CRAFT. CODE. DEPLOY. IMPACT.",
     "capabilities": [
       {
         "id": "c1",
@@ -257,47 +285,40 @@
         "iconName": "Zap"
       }
     ],
-    "flowSteps": [
-      {
-        "id": "f1",
-        "type": "frontend",
-        "label": "FRONTEND",
-        "iconName": "Code",
-        "stepNumber": 1
-      },
-      {
-        "id": "f2",
-        "type": "backend",
-        "label": "BACKEND",
-        "iconName": "Server",
-        "stepNumber": 2
-      },
-      {
-        "id": "f3",
-        "type": "database",
-        "label": "DATABASE",
-        "iconName": "Database",
-        "stepNumber": 3
-      },
-      {
-        "id": "f4",
-        "type": "devops",
-        "label": "DEVOPS",
-        "iconName": "Infinity",
-        "stepNumber": 4
-      }
-    ]
+    "headlineLine1": "FULL STACK",
+    "headlineLine2": "DEVELOPER",
+    "primaryCtaUrl": "#contact",
+    "primaryCtaText": "INITIATE TRANSMISSION",
+    "secondaryCtaUrl": "/Rakibul_Hasan_CV.pdf",
+    "secondaryCtaText": "DOWNLOAD CV"
   },
   "about": {
-    "sectionTitle": "01. ABOUT ME // BIOGRAPHY",
     "subtitle": "Engineering Scalable Systems & Resilient Web Architecture.",
-    "originHeading": "Architecting Beyond The Interface.",
-    "storyParagraphs": [
-      "I started my software development journey in 2023 with problem solving, building a strong foundation in programming and logical thinking. In 2024, I shifted my focus toward web development and began learning through Programming Hero’s Level 1 & Level 2 programs, Udemy, and continuous hands-on development.",
-      "Today, I’m a Full Stack Developer and a final-year CSE student at Daffodil International University, graduating in December 2026. I work primarily with JavaScript, TypeScript, React, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, and Prisma.",
-      "While building applications, I’ve also been gradually moving deeper into the engineering side of development—exploring backend architecture, System Design, Linux, APIs, databases, authentication, performance, and scalability.",
-      "I’m particularly interested in understanding what happens beyond the UI: how systems communicate, how data flows, how backends are structured, and how applications can evolve from a simple project into a reliable production system."
+    "statistics": [
+      {
+        "id": "st1",
+        "label": "Professional Experience",
+        "value": "3+ Years"
+      },
+      {
+        "id": "st2",
+        "label": "Completed Projects",
+        "value": "50+"
+      },
+      {
+        "id": "st3",
+        "label": "Problems Solved",
+        "value": "965+"
+      },
+      {
+        "id": "st4",
+        "label": "Client Satisfaction",
+        "value": "100%",
+        "highlight": true
+      }
     ],
+    "sectionTitle": "01. ABOUT ME // BIOGRAPHY",
+    "originHeading": "Architecting Beyond The Interface.",
     "specializations": [
       {
         "id": "s1",
@@ -324,54 +345,255 @@
         "description": "Solving real-world problems with clean, efficient, and maintainable code."
       }
     ],
-    "statistics": [
-      {
-        "id": "st1",
-        "label": "Professional Experience",
-        "value": "3+ Years"
-      },
-      {
-        "id": "st2",
-        "label": "Completed Projects",
-        "value": "50+"
-      },
-      {
-        "id": "st3",
-        "label": "Problems Solved",
-        "value": "965+"
-      },
-      {
-        "id": "st4",
-        "label": "Client Satisfaction",
-        "value": "100%",
-        "highlight": true
-      }
+    "storyParagraphs": [
+      "I started my software development journey in 2023 with problem solving, building a strong foundation in programming and logical thinking. In 2024, I shifted my focus toward web development and began learning through Programming Hero’s Level 1 & Level 2 programs, Udemy, and continuous hands-on development.",
+      "Today, I’m a Full Stack Developer and a final-year CSE student at Daffodil International University, graduating in December 2026. I work primarily with JavaScript, TypeScript, React, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, and Prisma.",
+      "While building applications, I’ve also been gradually moving deeper into the engineering side of development—exploring backend architecture, System Design, Linux, APIs, databases, authentication, performance, and scalability.",
+      "I’m particularly interested in understanding what happens beyond the UI: how systems communicate, how data flows, how backends are structured, and how applications can evolve from a simple project into a reliable production system."
     ]
   },
-  "skillCategories": [
+  "blogs": [
     {
-      "id": "languages",
-      "title": "Core Languages & CS",
-      "sortOrder": 1,
-      "badgeColorClass": "text-[#B8860B] bg-[#B8860B]/10 border-[#B8860B]/25"
+      "id": "blog-1788289614378",
+      "slug": "container-vm",
+      "tags": [
+        "Container vs Virtual Machine",
+        "Docker Container",
+        "Virtual Machine vs Container",
+        "Docker Engine",
+        "Linux Namespaces",
+        "Linux cgroups",
+        "Containerization",
+        "Virtualization",
+        "DevOps"
+      ],
+      "title": "কন্টেইনার (Container) বনাম ভার্চুয়াল মেশিন (VM): আসল পার্থক্য কোথায়?",
+      "author": "MD. Rakibul Hasan",
+      "content": "**কন্টেইনার (Container) বনাম ভার্চুয়াল মেশিন (VM): আপনি কি এদের পেছনের আসল পার্থক্য জানেন?**\n\nDevOps এবং সফটওয়্যার ডেভেলপমেন্ট জগতে পা দিলেই যে দুটি শব্দ আমাদের সামনে সবচেয়ে বেশি আসে, তা হলো ভার্চুয়াল মেশিন (VM) এবং কন্টেইনার। কিন্তু এদের কাজের পদ্ধতি এবং আর্কিটেকচারাল পার্থক্য কি আমাদের কাছে পুরোপুরি পরিষ্কার? চলুন একদম সহজ ভাষায় প্রযুক্তিগত বিষয়টি বুঝে নেওয়া যাক:\n\n**১. ভার্চুয়াল মেশিন (VM) কীভাবে কাজ করে?**\n\n- ফিজিক্যাল কম্পিউটারের হার্ডওয়্যার (CPU, RAM, Storage) ভার্চুয়ালাইজ করে লজিক্যালি আলাদা আলাদা মেশিন তৈরি করতে একটি হাইপারভাইজর (Hypervisor) ব্যবহার করা হয়।\n- প্রতিটি ভার্চুয়াল মেশিনের নিজস্ব আলাদা অপারেটিং সিস্টেম (Guest OS) এবং নিজস্ব আলাদা কার্নেল (Kernel) থাকে।\n- এরা হোস্ট অপারেটিং সিস্টেমের কার্নেলকে কোনোভাবেই শেয়ার বা রিইউজ করে না।\n\n**২. কন্টেইনার (Container) কীভাবে ভিন্ন?**\n\n- কন্টেইনারের নিজস্ব কোনো আলাদা কার্নেল বা গেস্ট অপারেটিং সিস্টেম থাকে না।\n- এটি সরাসরি হোস্ট মেশিনের অপারেটিং সিস্টেমের **কার্নেলকে শেয়ার করে** কাজ করে।\n\n**৩. ডকার ইঞ্জিন (Docker Engine) এবং এর ম্যাজিক:**\n\n- ডকারের সবচেয়ে গুরুত্বপূর্ণ অংশ হলো **ডকার ইঞ্জিন**।\n- এটি মূলত লিনাক্স কার্নেলের দুটি অসাধারণ ফিচার নেম স্পেস (Namespaces) এবং কন্ট্রোল গ্রুপ (cgroups) ব্যবহার করে সম্পূর্ণ আলাদা জগত বা আইসোলেশন তৈরি করে।\n- **নেম স্পেস (Namespaces):** কন্টেইনারের ভেতর এমন একটি পরিবেশ তৈরি করে, যাতে কন্টেইনারের মনে হয় তার নিজস্ব প্রসেস, স্টোরেজ ও নেটওয়ার্ক রয়েছে।\n- **কন্ট্রোল গ্রুপ (cgroups):** এটি নির্ধারণ বা লিমিট করে দেয় যে একটি কন্টেইনার হোস্টের কতটুকু র‍্যাম, সিপিইউ বা মেমোরি ব্যবহার করতে পারবে।\n\n**৪. অপারেটিং সিস্টেম ভেদে ডকারের কাজ করার পদ্ধতি:**\n\n- **লিনাক্স (Linux Host):** আপনার কম্পিউটারে লিনাক্স ওএস থাকলে ডকার ইঞ্জিন সরাসরি এর কার্নেল, নেম স্পেস এবং সি গ্রুপ ব্যবহার করে কন্টেইনার তৈরি করে। ফলে এখানে অতিরিক্ত কোনো ভার্চুয়াল মেশিনের প্রয়োজন হয় না।\n- **উইন্ডোজ বা ম্যাক (Windows/macOS Host):** যেহেতু উইন্ডোজ বা ম্যাক ওএস-এ নেটিভভাবে লিনাক্সের মতো নেম স্পেস বা সি গ্রুপ থাকে না, তাই ডকার সেখানে সরাসরি কাজ করতে পারে না।\n- এই সমস্যার সমাধানের জন্য সেখানে ডকার ডেস্কটপ (Docker Desktop) ইনস্টল করতে হয়, যা ব্যাকগ্রাউন্ডে অত্যন্ত দ্রুত একটি লাইটওয়েট ভার্চুয়াল মেশিন (VM) তৈরি করে এবং তার ভেতর একটি মিনি লিনাক্স ওএস ও লিনাক্স কার্নেল রান করায়।\n- এরপর ডকার ইঞ্জিন সেই ভার্চুয়াল লিনাক্স কার্নেলের সাহায্য নিয়ে কন্টেইনারগুলো তৈরি করে। এই পুরো প্রক্রিয়াটি এত দ্রুত ঘটে যে ব্যবহারকারী হিসেবে আমরা টেরই পাই না।",
+      "excerpt": "যদি আপনার সাইটে Architecture category আগে থেকেই থাকে, সেটিও ব্যবহার করতে পারেন। তবে এই পোস্টের জন্য DevOps & Cloud বেশি relevant।",
+      "category": "DevOps & Cloud",
+      "featured": false,
+      "seoTitle": "কন্টেইনার (Container) বনাম ভার্চুয়াল মেশিন (VM): আসল পার্থক্য কোথায়?",
+      "published": true,
+      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788289467/portfolio/media/ChatGPT_Image_Sep_2__2026__12_37_31_AM_1788289467422.png",
+      "publishedAt": "2026-09-01T19:03:51.796Z",
+      "seoDescription": "যদি আপনার সাইটে Architecture category আগে থেকেই থাকে, সেটিও ব্যবহার করতে পারেন। তবে এই পোস্টের জন্য DevOps & Cloud বেশি relevant।"
     },
     {
-      "id": "frontend",
-      "title": "Frontend Architecture",
-      "sortOrder": 2,
-      "badgeColorClass": "text-[#2563EB] bg-[#2563EB]/10 border-[#2563EB]/25"
+      "id": "blog-1788287373623",
+      "slug": "docker--container",
+      "tags": [
+        "Docker",
+        "Containers",
+        "Linux",
+        "Namespaces",
+        "Cgroups",
+        "DevOps",
+        "Containerization"
+      ],
+      "title": "🐳 Docker-এর ভেতরের আসল রহস্য: Container কীভাবে কাজ করে?",
+      "author": "MD. Rakibul Hasan",
+      "content": "🚀 **কনটেইনার (Container) আসলে কী? সহজ ভাষায় নেমস্পেস এবং সিগ্রুপস (Cgroups) এর গল্প!**\n\nআমাদের মধ্যে অনেকেই ডকার (Docker) ব্যবহার করি, কিন্তু কনটেইনারের ভেতরের মূল মেকানিজম বা লিনাক্স আইসোলেশন (Linux Isolation) ঠিক কীভাবে কাজ করে, তা কি আমরা গভীরভাবে জানি? চলুন লিনাক্স কার্নেলের দুটি জাদুকরী ফিচার - নেমস্পেস (Namespaces) এবং সিগ্রুপস (Cgroups) এর মাধ্যমে অত্যন্ত সহজ ভাষায় কনটেইনারের আসল রহস্য বুঝে নেওয়া যাক।\n\n🐸 **কুয়ার ব্যাঙ এবং কনটেইনারের দর্শন:**\nসহজ কথায়, একটি কনটেইনার হলো একটি \"কুয়ার ব্যাঙ\" এর মতো। কুয়ার ভেতরে থাকা ব্যাঙটি যেমন মনে করে এই কুয়োটাই তার পুরো পৃথিবী এবং এর বাইরে আর কোনো কিছুর অস্তিত্ব নেই, কনটেইনারের ভেতরে থাকা প্রসেসগুলোর অনুভূতিও ঠিক তেমনই হয়! তারা বাইরের বা অন্য কোনো কনটেইনারের ফাইল, নেটওয়ার্ক বা প্রসেস দেখতে পারে না এবং তাদের মনে হয় তারাই একমাত্র এই কম্পিউটারে রান হচ্ছে।\n\nএই চমৎকার আলাদা জগৎ তৈরি করার পেছনে কাজ করে লিনাক্সের দুটি মূল ভিত্তি:\n\n১. 🌐 **নেমস্পেস (Namespaces) - \"আমি কী দেখব?\"**\nনেমস্পেস নির্ধারণ করে একটি নির্দিষ্ট প্রসেস তার সিস্টেমে কী কী দেখতে পাবে। এটি প্রসেস আইডি (PID), নেটওয়ার্ক, ফাইল সিস্টেম, হোস্টনেম ইত্যাদিকে সম্পূর্ণ আলাদা বা আইসোলেট করে ফেলে। যেমন: একই কম্পিউটারে Spotify এবং NodeJS রান করার জন্য যদি গো (Go) এর দুটি ভিন্ন ভার্সন (1.16 এবং 1.25) প্রয়োজন হয়, তবে নেমস্পেসের কারণে তারা আলাদা ফাইল সিস্টেমে নিজেদের নির্দিষ্ট ভার্সন দেখতে পাবে এবং কোনো রকম কনফ্লিক্ট বা ঝামেলা ছাড়াই চলতে পারবে।\n\n২. ⚙️ **সিগ্রুপস (Cgroups / Control Groups) - \"আমি কতটুকু ব্যবহার করব?\"**\nনেমস্পেস যদি ঠিক করে আপনি \"কী দেখতে পাবেন\", তবে সিগ্রুপস বা কন্ট্রোল গ্রুপস নির্ধারণ করে আপনি সেই জিনিসগুলোর কতটুকু ব্যবহার করতে পারবেন বা আপনার রিসোর্সের লিমিট কতটুকু। সিগ্রুপস ব্যবহার করে প্রতিটি কনটেইনারের জন্য র‍্যাম (RAM), সিপিইউ (CPU), হার্ডডিস্ক এবং নেটওয়ার্ক ব্যান্ডউইথের লিমিট সেট করা হয়। যেমন: একটি নির্দিষ্ট প্রসেসের জন্য র‍্যাম সর্বোচ্চ ৫০০ এমবি এবং সিপিইউ ১ কোর নির্ধারণ করে দেওয়া যায়।\n\n🧠 **কার্নেল শেয়ারিং ও কুয়ার ব্যাঙের আসল রূপ:**\nসবচেয়ে মজার বিষয় হলো, আলাদা আলাদা জগৎ বা কনটেইনার তৈরি হলেও তারা সবাই কিন্তু ব্যাকগ্রাউন্ডে হোস্ট মেশিনের একটিমাত্র শেয়ার্ড লিনাক্স কার্নেল (Shared Linux Kernel) ব্যবহার করে।  কার্নেলই সিদ্ধান্ত নেয় কোন কনটেইনারের প্রসেসটি তাকে রিকোয়েস্ট করছে এবং সেই অনুযায়ী রিসোর্স ও অ্যাক্সেস হ্যান্ডেল করে।\n\n📸 **কনটেইনার বনাম ইমেজ (Image):**\nচলমান বা অ্যাক্টিভ কনটেইনারটি হলো একটি জীবন্ত ভার্চুয়াল সিস্টেম, যেখানে প্রসেস রান হচ্ছে, সিপিইউ কাজ করছে এবং ফাইল তৈরি হচ্ছে। আর কনটেইনার ইমেজ (Image) হলো সেই চলমান কনটেইনারটির একটি নির্দিষ্ট সময়ের নিখুঁত স্থিরচিত্র বা স্ন্যাপশট! যেমন: লাফ দেওয়ার সময় তোলা একটি ছবি যেমন স্থির থাকে, তেমনি ইমেজও সম্পূর্ণ স্থির বা স্টপড থাকে। এই একটি স্থির ইমেজ থেকে পরবর্তীতে আপনি চাইলে হাজার হাজার হুবহু নতুন কনটেইনার তৈরি করতে পারবেন!",
+      "excerpt": "Docker ব্যবহার করলেও কি কখনো ভেবে দেখেছেন, একটি Container আসলে কীভাবে নিজেকে আলাদা একটি জগৎ হিসেবে তৈরি করে? 🐳 এই আর্টিকেলে সহজ ভাষায় জানুন Linux-এর Namespaces ও Cgroups কীভাবে Process Isolation এবং Resource Management করে, কীভাবে একাধিক Container একই Linux Kernel শেয়ার করে এবং Container ও Image-এর মধ্যে আসল পার্থক্য কোথায়।\n",
+      "category": "Docker & Containers",
+      "featured": true,
+      "seoTitle": "🐳 Docker-এর ভেতরের আসল রহস্য: Container কীভাবে কাজ করে?",
+      "published": true,
+      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788287073/portfolio/media/ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
+      "publishedAt": "2026-09-01T18:23:54.853Z",
+      "seoDescription": "Docker ব্যবহার করলেও কি কখনো ভেবে দেখেছেন, একটি Container আসলে কীভাবে নিজেকে আলাদা একটি জগৎ হিসেবে তৈরি করে? 🐳 এই আর্টিকেলে সহজ ভাষায় জানুন Linux-এর Namespaces ও Cgroups কীভাবে Process Isolation এবং Resource Management করে, কীভাবে একাধিক Container একই Linux Kernel শেয়ার করে এবং Container ও Image-এর মধ্যে আসল পার্থক্য কোথায়।\n"
+    }
+  ],
+  "media": [
+    {
+      "id": "media-1788289468275-llng",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788289467/portfolio/media/ChatGPT_Image_Sep_2__2026__12_37_31_AM_1788289467422.png",
+      "size": 1680950,
+      "filename": "ChatGPT_Image_Sep_2__2026__12_37_31_AM_1788289467422.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-09-01T19:04:28.275Z",
+      "originalName": "ChatGPT Image Sep 2, 2026, 12_37_31 AM.png"
     },
     {
-      "id": "backend",
-      "title": "Backend & Systems",
-      "sortOrder": 3,
-      "badgeColorClass": "text-[#16A34A] bg-[#16A34A]/10 border-[#16A34A]/25"
+      "id": "media-1788287074204-h7yh",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788287073/portfolio/media/ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
+      "size": 2114278,
+      "filename": "ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-09-01T18:24:34.204Z",
+      "originalName": "ChatGPT Image Sep 2, 2026, 12_23_49 AM.png"
     },
     {
-      "id": "database_ai",
-      "title": "Databases & AI Tooling",
-      "sortOrder": 4,
-      "badgeColorClass": "text-[#9333EA] bg-[#9333EA]/10 border-[#9333EA]/25"
+      "id": "media-1788037091306-mif4",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788037090/portfolio/media/pouchai_banner_1788037087261.jpg",
+      "size": 693390,
+      "filename": "pouchai_banner_1788037087261.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T20:58:11.306Z",
+      "originalName": "pouchai_banner.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-jzmp",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998843/portfolio/hero/Hero_Section_Photo_Solid.png",
+      "size": 0,
+      "filename": "Hero_Section_Photo_Solid.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "Hero_Section_Photo_Solid.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-2jvg",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998844/portfolio/hero/Hero_Section_Photo_Transparent.png",
+      "size": 0,
+      "filename": "Hero_Section_Photo_Transparent.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "Hero_Section_Photo_Transparent.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-ys94",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998846/portfolio/hero/Hero_BG.png",
+      "size": 0,
+      "filename": "Hero_BG.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "Hero_BG.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-0ypr",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998847/portfolio/branding/favicon.png",
+      "size": 0,
+      "filename": "favicon.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "favicon.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-87jw",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998848/portfolio/certificates/aws-cloud-foundations.png",
+      "size": 0,
+      "filename": "aws-cloud-foundations.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "aws-cloud-foundations.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-1cr5",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998849/portfolio/certificates/cert_backend.jpg",
+      "size": 0,
+      "filename": "cert_backend.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_backend.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-m8as",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998850/portfolio/certificates/cert_dsa.jpg",
+      "size": 0,
+      "filename": "cert_dsa.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_dsa.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-kui8",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998851/portfolio/certificates/cert_fullstack.jpg",
+      "size": 0,
+      "filename": "cert_fullstack.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_fullstack.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-vtia",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998853/portfolio/certificates/cert_honor.jpg",
+      "size": 0,
+      "filename": "cert_honor.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_honor.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-ypxn",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998854/portfolio/certificates/cert_react.jpg",
+      "size": 0,
+      "filename": "cert_react.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_react.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-xu9b",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998855/portfolio/certificates/coursera-oop-cpp.png",
+      "size": 0,
+      "filename": "coursera-oop-cpp.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "coursera-oop-cpp.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-rs4p",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998856/portfolio/certificates/hackerrank-sql-intermediate.png",
+      "size": 0,
+      "filename": "hackerrank-sql-intermediate.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "hackerrank-sql-intermediate.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-xs8o",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998857/portfolio/certificates/ibm-java-beginners.png",
+      "size": 0,
+      "filename": "ibm-java-beginners.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "ibm-java-beginners.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-km9b",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998858/portfolio/certificates/udemy-c-programming.png",
+      "size": 0,
+      "filename": "udemy-c-programming.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "udemy-c-programming.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-qwnx",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998859/portfolio/certificates/udemy-git-github.png",
+      "size": 0,
+      "filename": "udemy-git-github.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "udemy-git-github.png"
+    },
+    {
+      "id": "med-1",
+      "url": "/Hero_Photo.png",
+      "size": 3126833,
+      "filename": "Hero_Photo.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-25T18:18:05.751Z",
+      "originalName": "Hero_Photo.png"
+    },
+    {
+      "id": "med-2",
+      "url": "/Hero_Section_Photo.png",
+      "size": 557763,
+      "filename": "Hero_Section_Photo.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-25T18:18:05.751Z",
+      "originalName": "Hero_Section_Photo.png"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Rakibul Hasan",
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-08-25T18:18:05.751Z",
+      "passwordHash": "$2b$10$8hPAezOJ0ZJFS7chSShxFuMa/hMAsznwTOFctmDrZrAE0PZkEo93G"
     }
   ],
   "skills": [
@@ -628,6 +850,74 @@
       "yearsOfExperience": 2
     }
   ],
+  "profile": {
+    "name": "MD. Rakibul Hasan ",
+    "email": "rakibulhasanshuvo206@gmail.com",
+    "phone": "+880 1700 000000",
+    "tagline": "Building digital experiences. Craft. Code. Deploy. Impact.",
+    "location": "Dhaka, Bangladesh",
+    "timezone": "Asia/Dhaka",
+    "heroImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
+    "resumeUrl": "/Rakibul_Hasan_CV.pdf",
+    "shortIntro": "Full Stack Developer & Software Engineer focused on backend engineering, scalable web systems, and modern software architecture, with a growing interest in Linux and system design.\n",
+    "profileImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998840/portfolio/hero/Hero_Photo.png",
+    "signatureText": "Rakibul Hasan",
+    "philosophyQuote": "I don't just write code — I build solutions that solve real problems.",
+    "aboutDescription": "I'm Rakibul Hasan, a Full Stack Developer passionate about building scalable, efficient, and elegant web applications. I love turning ideas into real-world solutions that solve meaningful problems.",
+    "availabilityText": "AVAILABLE FOR ENGINEERING ENGAGEMENTS",
+    "professionalTitle": "Full Stack Developer & Systems Engineer",
+    "availabilityStatus": "available"
+  },
+  "socials": [
+    {
+      "id": "soc-github",
+      "href": "https://github.com/rakibul263",
+      "label": "GitHub",
+      "handle": "@rakibul263",
+      "enabled": true,
+      "iconKey": "github",
+      "sortOrder": 1
+    },
+    {
+      "id": "soc-linkedin",
+      "href": "https://linkedin.com/in/rakibul-shuvo",
+      "label": "LinkedIn",
+      "handle": "in/rakibul-shuvo",
+      "enabled": true,
+      "iconKey": "linkedin",
+      "sortOrder": 2
+    },
+    {
+      "id": "soc-instagram",
+      "href": "https://www.instagram.com/_rakibul_hasan_shuvo_/",
+      "label": "Instagram",
+      "handle": "@_rakibul_hasan_shuvo_",
+      "enabled": true,
+      "iconKey": "instagram",
+      "sortOrder": 3
+    },
+    {
+      "id": "soc-email",
+      "href": "mailto:rakibulhasanshuvo206@gmail.com",
+      "label": "Email Dispatch",
+      "handle": "rakibulhasanshuvo206",
+      "enabled": true,
+      "iconKey": "email",
+      "sortOrder": 4
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1788034889527-uq3m6",
+      "name": "Raha",
+      "email": "raha@gmail.com",
+      "isRead": true,
+      "message": "Hlw Shuvo",
+      "subject": "Web Application",
+      "createdAt": "2026-08-29T20:21:29.527Z",
+      "isArchived": false
+    }
+  ],
   "projects": [
     {
       "id": "velora-wear",
@@ -867,31 +1157,98 @@
       "futureImprovements": "• Integrate online payment gateways such as Stripe, SSLCommerz, or bKash.\n• Introduce customer reviews and food ratings with photo attachments.\n• Real-time delivery driver tracking with GPS and live map updates.\n• Kitchen Order Ticket (KOT) automated printer integration."
     }
   ],
-  "experience": [
+  "sections": [
     {
-      "id": "exp-1",
-      "company": "Independent Software Consultant",
-      "location": "Remote",
-      "position": "Full Stack Engineer & Software Architect",
+      "id": "sec-hero",
+      "name": "Hero Section",
+      "enabled": true,
+      "sectionId": "hero-top",
+      "sortOrder": 1
+    },
+    {
+      "id": "sec-pillars",
+      "name": "Core Pillars / Services",
+      "enabled": true,
+      "sectionId": "pillars",
+      "sortOrder": 2
+    },
+    {
+      "id": "sec-marquee",
+      "name": "Tech Skills Velocity Marquee",
+      "enabled": true,
+      "sectionId": "skills-marquee",
+      "sortOrder": 3
+    },
+    {
+      "id": "sec-github",
+      "name": "GitHub Live Telemetry",
+      "enabled": true,
+      "sectionId": "github-activity",
+      "sortOrder": 4
+    },
+    {
+      "id": "sec-projects",
+      "name": "Featured Projects Preview",
+      "enabled": true,
+      "sectionId": "projects-preview",
+      "sortOrder": 5
+    },
+    {
+      "id": "sec-footer",
+      "name": "Footer Transmission CTA",
+      "enabled": true,
+      "sectionId": "footer-cta",
+      "sortOrder": 6
+    }
+  ],
+  "services": [
+    {
+      "id": "develop",
+      "num": "01",
+      "code": "DEV",
+      "title": "DEVELOP",
+      "cardTilt": "-rotate-[0.8deg]",
+      "iconName": "Code",
       "published": true,
       "sortOrder": 1,
-      "startDate": "2023-01",
-      "description": "Building production-grade web applications, microservices, and design systems for clients worldwide.",
-      "technologies": [
-        "Next.js",
-        "TypeScript",
-        "React",
-        "Node.js",
-        "PostgreSQL",
-        "Tailwind CSS"
-      ],
-      "employmentType": "Freelance",
-      "currentlyWorking": true,
-      "responsibilities": [
-        "Architecting full-stack web applications using Next.js 15, TypeScript, Node.js, and PostgreSQL",
-        "Designing responsive frontend interfaces with sub-second page loads and 100% Lighthouse scores",
-        "Implementing secure REST APIs, role-based authorization, and real-time WebSocket communication"
-      ]
+      "tapeAngle": "-rotate-1",
+      "description": "Building responsive and interactive web applications."
+    },
+    {
+      "id": "integrate",
+      "num": "02",
+      "code": "INT",
+      "title": "INTEGRATE",
+      "cardTilt": "rotate-[0.9deg]",
+      "iconName": "Share2",
+      "published": true,
+      "sortOrder": 2,
+      "tapeAngle": "rotate-2",
+      "description": "Integrating third-party services and building powerful APIs."
+    },
+    {
+      "id": "optimize",
+      "num": "03",
+      "code": "OPT",
+      "title": "OPTIMIZE",
+      "cardTilt": "-rotate-[0.7deg]",
+      "iconName": "Zap",
+      "published": true,
+      "sortOrder": 3,
+      "tapeAngle": "-rotate-2",
+      "description": "Writing clean, efficient and scalable code for performance."
+    },
+    {
+      "id": "deploy",
+      "num": "04",
+      "code": "DEP",
+      "title": "DEPLOY",
+      "cardTilt": "rotate-[1deg]",
+      "iconName": "Cloud",
+      "published": true,
+      "sortOrder": 4,
+      "tapeAngle": "rotate-1",
+      "description": "Deploying applications to the cloud with CI/CD pipelines."
     }
   ],
   "education": [
@@ -949,6 +1306,83 @@
       "description": "Outstanding academic performance",
       "institution": "Komarpur Chowmatha High School, Gaibandha",
       "currentlyStudying": false
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "company": "Independent Software Consultant",
+      "location": "Remote",
+      "position": "Full Stack Engineer & Software Architect",
+      "published": true,
+      "sortOrder": 1,
+      "startDate": "2023-01",
+      "description": "Building production-grade web applications, microservices, and design systems for clients worldwide.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Tailwind CSS"
+      ],
+      "employmentType": "Freelance",
+      "currentlyWorking": true,
+      "responsibilities": [
+        "Architecting full-stack web applications using Next.js 15, TypeScript, Node.js, and PostgreSQL",
+        "Designing responsive frontend interfaces with sub-second page loads and 100% Lighthouse scores",
+        "Implementing secure REST APIs, role-based authorization, and real-time WebSocket communication"
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "id": "nav-home",
+      "label": "01. HOME",
+      "enabled": true,
+      "sectionId": "home",
+      "sortOrder": 1
+    },
+    {
+      "id": "nav-about",
+      "label": "02. ABOUT",
+      "enabled": true,
+      "sectionId": "about",
+      "sortOrder": 2
+    },
+    {
+      "id": "nav-projects",
+      "label": "03. PROJECTS",
+      "enabled": true,
+      "sectionId": "projects",
+      "sortOrder": 3
+    },
+    {
+      "id": "nav-blogs",
+      "label": "04. ARTICLES",
+      "enabled": true,
+      "sectionId": "blogs",
+      "sortOrder": 4
+    },
+    {
+      "id": "nav-contact",
+      "label": "05. CONTACT",
+      "enabled": true,
+      "sectionId": "contact",
+      "sortOrder": 5
+    }
+  ],
+  "lastUpdated": "2026-09-01T19:06:54.378Z",
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Alex Vance",
+      "role": "CTO",
+      "text": "Rakibul delivered an exceptional SaaS platform with incredible performance and clean, maintainable architecture. Highly recommended.",
+      "rating": 5,
+      "company": "Nexus Labs",
+      "published": true,
+      "sortOrder": 1
     }
   ],
   "certifications": [
@@ -1180,429 +1614,30 @@
       "sortOrder": 8
     }
   ],
-  "testimonials": [
+  "skillCategories": [
     {
-      "id": "test-1",
-      "name": "Alex Vance",
-      "role": "CTO",
-      "text": "Rakibul delivered an exceptional SaaS platform with incredible performance and clean, maintainable architecture. Highly recommended.",
-      "rating": 5,
-      "company": "Nexus Labs",
-      "published": true,
-      "sortOrder": 1
-    }
-  ],
-  "services": [
-    {
-      "id": "develop",
-      "num": "01",
-      "code": "DEV",
-      "title": "DEVELOP",
-      "cardTilt": "-rotate-[0.8deg]",
-      "iconName": "Code",
-      "published": true,
+      "id": "languages",
+      "title": "Core Languages & CS",
       "sortOrder": 1,
-      "tapeAngle": "-rotate-1",
-      "description": "Building responsive and interactive web applications."
+      "badgeColorClass": "text-[#B8860B] bg-[#B8860B]/10 border-[#B8860B]/25"
     },
     {
-      "id": "integrate",
-      "num": "02",
-      "code": "INT",
-      "title": "INTEGRATE",
-      "cardTilt": "rotate-[0.9deg]",
-      "iconName": "Share2",
-      "published": true,
+      "id": "frontend",
+      "title": "Frontend Architecture",
       "sortOrder": 2,
-      "tapeAngle": "rotate-2",
-      "description": "Integrating third-party services and building powerful APIs."
+      "badgeColorClass": "text-[#2563EB] bg-[#2563EB]/10 border-[#2563EB]/25"
     },
     {
-      "id": "optimize",
-      "num": "03",
-      "code": "OPT",
-      "title": "OPTIMIZE",
-      "cardTilt": "-rotate-[0.7deg]",
-      "iconName": "Zap",
-      "published": true,
+      "id": "backend",
+      "title": "Backend & Systems",
       "sortOrder": 3,
-      "tapeAngle": "-rotate-2",
-      "description": "Writing clean, efficient and scalable code for performance."
+      "badgeColorClass": "text-[#16A34A] bg-[#16A34A]/10 border-[#16A34A]/25"
     },
     {
-      "id": "deploy",
-      "num": "04",
-      "code": "DEP",
-      "title": "DEPLOY",
-      "cardTilt": "rotate-[1deg]",
-      "iconName": "Cloud",
-      "published": true,
+      "id": "database_ai",
+      "title": "Databases & AI Tooling",
       "sortOrder": 4,
-      "tapeAngle": "rotate-1",
-      "description": "Deploying applications to the cloud with CI/CD pipelines."
+      "badgeColorClass": "text-[#9333EA] bg-[#9333EA]/10 border-[#9333EA]/25"
     }
-  ],
-  "blogs": [
-    {
-      "id": "blog-1788287373623",
-      "slug": "docker--container",
-      "tags": [
-        "Docker",
-        "Containers",
-        "Linux",
-        "Namespaces",
-        "Cgroups",
-        "DevOps",
-        "Containerization"
-      ],
-      "title": "🐳 Docker-এর ভেতরের আসল রহস্য: Container কীভাবে কাজ করে?",
-      "author": "MD. Rakibul Hasan",
-      "content": "🚀 **কনটেইনার (Container) আসলে কী? সহজ ভাষায় নেমস্পেস এবং সিগ্রুপস (Cgroups) এর গল্প!**\n\nআমাদের মধ্যে অনেকেই ডকার (Docker) ব্যবহার করি, কিন্তু কনটেইনারের ভেতরের মূল মেকানিজম বা লিনাক্স আইসোলেশন (Linux Isolation) ঠিক কীভাবে কাজ করে, তা কি আমরা গভীরভাবে জানি? চলুন লিনাক্স কার্নেলের দুটি জাদুকরী ফিচার - নেমস্পেস (Namespaces) এবং সিগ্রুপস (Cgroups) এর মাধ্যমে অত্যন্ত সহজ ভাষায় কনটেইনারের আসল রহস্য বুঝে নেওয়া যাক।\n\n🐸 **কুয়ার ব্যাঙ এবং কনটেইনারের দর্শন:**\nসহজ কথায়, একটি কনটেইনার হলো একটি \"কুয়ার ব্যাঙ\" এর মতো। কুয়ার ভেতরে থাকা ব্যাঙটি যেমন মনে করে এই কুয়োটাই তার পুরো পৃথিবী এবং এর বাইরে আর কোনো কিছুর অস্তিত্ব নেই, কনটেইনারের ভেতরে থাকা প্রসেসগুলোর অনুভূতিও ঠিক তেমনই হয়! তারা বাইরের বা অন্য কোনো কনটেইনারের ফাইল, নেটওয়ার্ক বা প্রসেস দেখতে পারে না এবং তাদের মনে হয় তারাই একমাত্র এই কম্পিউটারে রান হচ্ছে।\n\nএই চমৎকার আলাদা জগৎ তৈরি করার পেছনে কাজ করে লিনাক্সের দুটি মূল ভিত্তি:\n\n১. 🌐 **নেমস্পেস (Namespaces) - \"আমি কী দেখব?\"**\nনেমস্পেস নির্ধারণ করে একটি নির্দিষ্ট প্রসেস তার সিস্টেমে কী কী দেখতে পাবে। এটি প্রসেস আইডি (PID), নেটওয়ার্ক, ফাইল সিস্টেম, হোস্টনেম ইত্যাদিকে সম্পূর্ণ আলাদা বা আইসোলেট করে ফেলে। যেমন: একই কম্পিউটারে Spotify এবং NodeJS রান করার জন্য যদি গো (Go) এর দুটি ভিন্ন ভার্সন (1.16 এবং 1.25) প্রয়োজন হয়, তবে নেমস্পেসের কারণে তারা আলাদা ফাইল সিস্টেমে নিজেদের নির্দিষ্ট ভার্সন দেখতে পাবে এবং কোনো রকম কনফ্লিক্ট বা ঝামেলা ছাড়াই চলতে পারবে।\n\n২. ⚙️ **সিগ্রুপস (Cgroups / Control Groups) - \"আমি কতটুকু ব্যবহার করব?\"**\nনেমস্পেস যদি ঠিক করে আপনি \"কী দেখতে পাবেন\", তবে সিগ্রুপস বা কন্ট্রোল গ্রুপস নির্ধারণ করে আপনি সেই জিনিসগুলোর কতটুকু ব্যবহার করতে পারবেন বা আপনার রিসোর্সের লিমিট কতটুকু। সিগ্রুপস ব্যবহার করে প্রতিটি কনটেইনারের জন্য র‍্যাম (RAM), সিপিইউ (CPU), হার্ডডিস্ক এবং নেটওয়ার্ক ব্যান্ডউইথের লিমিট সেট করা হয়। যেমন: একটি নির্দিষ্ট প্রসেসের জন্য র‍্যাম সর্বোচ্চ ৫০০ এমবি এবং সিপিইউ ১ কোর নির্ধারণ করে দেওয়া যায়।\n\n🧠 **কার্নেল শেয়ারিং ও কুয়ার ব্যাঙের আসল রূপ:**\nসবচেয়ে মজার বিষয় হলো, আলাদা আলাদা জগৎ বা কনটেইনার তৈরি হলেও তারা সবাই কিন্তু ব্যাকগ্রাউন্ডে হোস্ট মেশিনের একটিমাত্র শেয়ার্ড লিনাক্স কার্নেল (Shared Linux Kernel) ব্যবহার করে।  কার্নেলই সিদ্ধান্ত নেয় কোন কনটেইনারের প্রসেসটি তাকে রিকোয়েস্ট করছে এবং সেই অনুযায়ী রিসোর্স ও অ্যাক্সেস হ্যান্ডেল করে।\n\n📸 **কনটেইনার বনাম ইমেজ (Image):**\nচলমান বা অ্যাক্টিভ কনটেইনারটি হলো একটি জীবন্ত ভার্চুয়াল সিস্টেম, যেখানে প্রসেস রান হচ্ছে, সিপিইউ কাজ করছে এবং ফাইল তৈরি হচ্ছে। আর কনটেইনার ইমেজ (Image) হলো সেই চলমান কনটেইনারটির একটি নির্দিষ্ট সময়ের নিখুঁত স্থিরচিত্র বা স্ন্যাপশট! যেমন: লাফ দেওয়ার সময় তোলা একটি ছবি যেমন স্থির থাকে, তেমনি ইমেজও সম্পূর্ণ স্থির বা স্টপড থাকে। এই একটি স্থির ইমেজ থেকে পরবর্তীতে আপনি চাইলে হাজার হাজার হুবহু নতুন কনটেইনার তৈরি করতে পারবেন!",
-      "excerpt": "Docker ব্যবহার করলেও কি কখনো ভেবে দেখেছেন, একটি Container আসলে কীভাবে নিজেকে আলাদা একটি জগৎ হিসেবে তৈরি করে? 🐳 এই আর্টিকেলে সহজ ভাষায় জানুন Linux-এর Namespaces ও Cgroups কীভাবে Process Isolation এবং Resource Management করে, কীভাবে একাধিক Container একই Linux Kernel শেয়ার করে এবং Container ও Image-এর মধ্যে আসল পার্থক্য কোথায়।\n",
-      "category": "Docker & Containers",
-      "featured": true,
-      "seoTitle": "🐳 Docker-এর ভেতরের আসল রহস্য: Container কীভাবে কাজ করে?",
-      "published": true,
-      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788287073/portfolio/media/ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
-      "publishedAt": "2026-09-01T18:23:54.853Z",
-      "seoDescription": "Docker ব্যবহার করলেও কি কখনো ভেবে দেখেছেন, একটি Container আসলে কীভাবে নিজেকে আলাদা একটি জগৎ হিসেবে তৈরি করে? 🐳 এই আর্টিকেলে সহজ ভাষায় জানুন Linux-এর Namespaces ও Cgroups কীভাবে Process Isolation এবং Resource Management করে, কীভাবে একাধিক Container একই Linux Kernel শেয়ার করে এবং Container ও Image-এর মধ্যে আসল পার্থক্য কোথায়।\n"
-    }
-  ],
-  "messages": [
-    {
-      "id": "msg-1788034889527-uq3m6",
-      "name": "Raha",
-      "email": "raha@gmail.com",
-      "isRead": true,
-      "message": "Hlw Shuvo",
-      "subject": "Web Application",
-      "createdAt": "2026-08-29T20:21:29.527Z",
-      "isArchived": false
-    }
-  ],
-  "socials": [
-    {
-      "id": "soc-github",
-      "href": "https://github.com/rakibul263",
-      "label": "GitHub",
-      "handle": "@rakibul263",
-      "enabled": true,
-      "iconKey": "github",
-      "sortOrder": 1
-    },
-    {
-      "id": "soc-linkedin",
-      "href": "https://linkedin.com/in/rakibul-shuvo",
-      "label": "LinkedIn",
-      "handle": "in/rakibul-shuvo",
-      "enabled": true,
-      "iconKey": "linkedin",
-      "sortOrder": 2
-    },
-    {
-      "id": "soc-instagram",
-      "href": "https://www.instagram.com/_rakibul_hasan_shuvo_/",
-      "label": "Instagram",
-      "handle": "@_rakibul_hasan_shuvo_",
-      "enabled": true,
-      "iconKey": "instagram",
-      "sortOrder": 3
-    },
-    {
-      "id": "soc-email",
-      "href": "mailto:rakibulhasanshuvo206@gmail.com",
-      "label": "Email Dispatch",
-      "handle": "rakibulhasanshuvo206",
-      "enabled": true,
-      "iconKey": "email",
-      "sortOrder": 4
-    }
-  ],
-  "navigation": [
-    {
-      "id": "nav-home",
-      "label": "01. HOME",
-      "enabled": true,
-      "sectionId": "home",
-      "sortOrder": 1
-    },
-    {
-      "id": "nav-about",
-      "label": "02. ABOUT",
-      "enabled": true,
-      "sectionId": "about",
-      "sortOrder": 2
-    },
-    {
-      "id": "nav-projects",
-      "label": "03. PROJECTS",
-      "enabled": true,
-      "sectionId": "projects",
-      "sortOrder": 3
-    },
-    {
-      "id": "nav-blogs",
-      "label": "04. ARTICLES",
-      "enabled": true,
-      "sectionId": "blogs",
-      "sortOrder": 4
-    },
-    {
-      "id": "nav-contact",
-      "label": "05. CONTACT",
-      "enabled": true,
-      "sectionId": "contact",
-      "sortOrder": 5
-    }
-  ],
-  "sections": [
-    {
-      "id": "sec-hero",
-      "name": "Hero Section",
-      "enabled": true,
-      "sectionId": "hero-top",
-      "sortOrder": 1
-    },
-    {
-      "id": "sec-pillars",
-      "name": "Core Pillars / Services",
-      "enabled": true,
-      "sectionId": "pillars",
-      "sortOrder": 2
-    },
-    {
-      "id": "sec-marquee",
-      "name": "Tech Skills Velocity Marquee",
-      "enabled": true,
-      "sectionId": "skills-marquee",
-      "sortOrder": 3
-    },
-    {
-      "id": "sec-github",
-      "name": "GitHub Live Telemetry",
-      "enabled": true,
-      "sectionId": "github-activity",
-      "sortOrder": 4
-    },
-    {
-      "id": "sec-projects",
-      "name": "Featured Projects Preview",
-      "enabled": true,
-      "sectionId": "projects-preview",
-      "sortOrder": 5
-    },
-    {
-      "id": "sec-footer",
-      "name": "Footer Transmission CTA",
-      "enabled": true,
-      "sectionId": "footer-cta",
-      "sortOrder": 6
-    }
-  ],
-  "seo": {
-    "siteTitle": "Rakibul Shuvo — Full Stack Developer & Systems Engineer",
-    "metaDescription": "Building digital experiences. Craft. Code. Deploy. Impact. Portfolio of Rakibul Shuvo, Full Stack Developer specializing in scalable web applications, Next.js, TypeScript, Node.js, and PostgreSQL.",
-    "keywords": [
-      "Rakibul Shuvo",
-      "Rakibul Hasan",
-      "Full Stack Developer",
-      "Next.js Developer",
-      "TypeScript",
-      "React",
-      "Portfolio",
-      "Software Engineer",
-      "Backend Developer"
-    ],
-    "author": "Rakibul Shuvo",
-    "ogTitle": "Rakibul Shuvo — Full Stack Developer",
-    "ogDescription": "Architecting high-scale digital experiences, modern SaaS platforms, and distributed systems.",
-    "ogImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
-    "twitterCard": "summary_large_image",
-    "canonicalUrl": "https://rakibul-shuvo.dev",
-    "faviconUrl": "/favicon.ico"
-  },
-  "media": [
-    {
-      "id": "media-1788287074204-h7yh",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788287073/portfolio/media/ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
-      "size": 2114278,
-      "filename": "ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-09-01T18:24:34.204Z",
-      "originalName": "ChatGPT Image Sep 2, 2026, 12_23_49 AM.png"
-    },
-    {
-      "id": "media-1788037091306-mif4",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788037090/portfolio/media/pouchai_banner_1788037087261.jpg",
-      "size": 693390,
-      "filename": "pouchai_banner_1788037087261.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T20:58:11.306Z",
-      "originalName": "pouchai_banner.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-jzmp",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998843/portfolio/hero/Hero_Section_Photo_Solid.png",
-      "size": 0,
-      "filename": "Hero_Section_Photo_Solid.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "Hero_Section_Photo_Solid.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-2jvg",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998844/portfolio/hero/Hero_Section_Photo_Transparent.png",
-      "size": 0,
-      "filename": "Hero_Section_Photo_Transparent.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "Hero_Section_Photo_Transparent.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-ys94",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998846/portfolio/hero/Hero_BG.png",
-      "size": 0,
-      "filename": "Hero_BG.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "Hero_BG.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-0ypr",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998847/portfolio/branding/favicon.png",
-      "size": 0,
-      "filename": "favicon.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "favicon.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-87jw",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998848/portfolio/certificates/aws-cloud-foundations.png",
-      "size": 0,
-      "filename": "aws-cloud-foundations.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "aws-cloud-foundations.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-1cr5",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998849/portfolio/certificates/cert_backend.jpg",
-      "size": 0,
-      "filename": "cert_backend.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_backend.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-m8as",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998850/portfolio/certificates/cert_dsa.jpg",
-      "size": 0,
-      "filename": "cert_dsa.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_dsa.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-kui8",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998851/portfolio/certificates/cert_fullstack.jpg",
-      "size": 0,
-      "filename": "cert_fullstack.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_fullstack.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-vtia",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998853/portfolio/certificates/cert_honor.jpg",
-      "size": 0,
-      "filename": "cert_honor.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_honor.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-ypxn",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998854/portfolio/certificates/cert_react.jpg",
-      "size": 0,
-      "filename": "cert_react.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_react.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-xu9b",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998855/portfolio/certificates/coursera-oop-cpp.png",
-      "size": 0,
-      "filename": "coursera-oop-cpp.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "coursera-oop-cpp.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-rs4p",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998856/portfolio/certificates/hackerrank-sql-intermediate.png",
-      "size": 0,
-      "filename": "hackerrank-sql-intermediate.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "hackerrank-sql-intermediate.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-xs8o",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998857/portfolio/certificates/ibm-java-beginners.png",
-      "size": 0,
-      "filename": "ibm-java-beginners.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "ibm-java-beginners.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-km9b",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998858/portfolio/certificates/udemy-c-programming.png",
-      "size": 0,
-      "filename": "udemy-c-programming.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "udemy-c-programming.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-qwnx",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998859/portfolio/certificates/udemy-git-github.png",
-      "size": 0,
-      "filename": "udemy-git-github.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "udemy-git-github.png"
-    },
-    {
-      "id": "med-1",
-      "url": "/Hero_Photo.png",
-      "size": 3126833,
-      "filename": "Hero_Photo.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-25T18:18:05.751Z",
-      "originalName": "Hero_Photo.png"
-    },
-    {
-      "id": "med-2",
-      "url": "/Hero_Section_Photo.png",
-      "size": 557763,
-      "filename": "Hero_Section_Photo.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-25T18:18:05.751Z",
-      "originalName": "Hero_Section_Photo.png"
-    }
-  ],
-  "users": [
-    {
-      "id": "user-admin",
-      "name": "Rakibul Hasan",
-      "role": "admin",
-      "username": "admin",
-      "createdAt": "2026-08-25T18:18:05.751Z",
-      "passwordHash": "$2b$10$8hPAezOJ0ZJFS7chSShxFuMa/hMAsznwTOFctmDrZrAE0PZkEo93G"
-    }
-  ],
-  "lastUpdated": "2026-09-01T18:29:46.263Z"
+  ]
 }
