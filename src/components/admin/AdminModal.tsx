@@ -13,7 +13,7 @@ interface AdminModalProps {
   badge?: string;
   children: React.ReactNode;
   footer?: React.ReactNode;
-  maxWidth?: "sm" | "md" | "lg" | "xl" | "2xl" | "3xl" | "4xl";
+  maxWidth?: "sm" | "md" | "lg" | "xl" | "2xl" | "3xl" | "4xl" | "5xl" | "6xl" | "full";
 }
 
 export const AdminModal: React.FC<AdminModalProps> = ({
@@ -48,6 +48,9 @@ export const AdminModal: React.FC<AdminModalProps> = ({
     "2xl": "max-w-2xl",
     "3xl": "max-w-3xl",
     "4xl": "max-w-4xl",
+    "5xl": "max-w-5xl",
+    "6xl": "max-w-6xl",
+    full: "max-w-[95vw] w-[95vw]",
   }[maxWidth];
 
   if (!isOpen) return null;

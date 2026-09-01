@@ -24,6 +24,8 @@ export default function ProjectsPage() {
       router.push("/");
     } else if (sectionId === "about") {
       router.push("/about");
+    } else if (sectionId === "blogs" || sectionId === "blog" || sectionId === "articles") {
+      router.push("/blogs");
     } else if (sectionId === "contact") {
       setContactModalOpen(true);
     } else {

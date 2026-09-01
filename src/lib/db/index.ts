@@ -18,9 +18,55 @@ function ensureDbDirectory() {
 }
 
 /**
+ * Ensure navigation items always include essential site routes (like articles/blogs)
+ */
+function mergeNavigation(savedNav?: any[]): any[] {
+  if (!savedNav || savedNav.length === 0) {
+    return INITIAL_CMS_DATA.navigation;
+  }
+
+  const hasBlogs = savedNav.some(
+    (n) => n.sectionId === "blogs" || n.sectionId === "blog" || n.id === "nav-blogs"
+  );
+
+  if (!hasBlogs) {
+    const updated = [...savedNav];
+    const contactIdx = updated.findIndex((n) => n.sectionId === "contact");
+    const blogsItem = {
+      id: "nav-blogs",
+      label: "04. ARTICLES",
+      sectionId: "blogs",
+      sortOrder: 4,
+      enabled: true,
+    };
+
+    if (contactIdx !== -1) {
+      updated.splice(contactIdx, 0, blogsItem);
+    } else {
+      updated.push(blogsItem);
+    }
+
+    return updated.map((item, idx) => {
+      const numStr = String(idx + 1).padStart(2, "0");
+      const cleanLabel = (item.label || "").replace(/^\d+\.\s*/, "").trim();
+      return {
+        ...item,
+        sortOrder: idx + 1,
+        label: `${numStr}. ${cleanLabel.toUpperCase()}`,
+      };
+    });
+  }
+
+  return savedNav;
+}
+
+/**
  * Deep merge utility to ensure all keys from initial data exist in loaded database
  */
 function mergeWithDefaults(saved: Partial<CMSDatabase>): CMSDatabase {
+  const mergedNav = mergeNavigation(saved.navigation);
+  const mergedBlogs = saved.blogs && saved.blogs.length > 0 ? saved.blogs : INITIAL_CMS_DATA.blogs;
+
   return {
     ...INITIAL_CMS_DATA,
     ...saved,
@@ -48,10 +94,10 @@ function mergeWithDefaults(saved: Partial<CMSDatabase>): CMSDatabase {
     codingProfiles: saved.codingProfiles || INITIAL_CMS_DATA.codingProfiles,
     testimonials: saved.testimonials || INITIAL_CMS_DATA.testimonials,
     services: saved.services || INITIAL_CMS_DATA.services,
-    blogs: saved.blogs || INITIAL_CMS_DATA.blogs,
+    blogs: mergedBlogs,
     messages: saved.messages || INITIAL_CMS_DATA.messages,
     socials: saved.socials || INITIAL_CMS_DATA.socials,
-    navigation: saved.navigation || INITIAL_CMS_DATA.navigation,
+    navigation: mergedNav,
     sections: saved.sections || INITIAL_CMS_DATA.sections,
     seo: { ...INITIAL_CMS_DATA.seo, ...(saved.seo || {}) },
     media: saved.media || INITIAL_CMS_DATA.media,

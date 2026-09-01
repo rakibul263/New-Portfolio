@@ -5,11 +5,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://rakibulhasanshuvo.me";
 
   let projects: any[] = [];
+  let blogs: any[] = [];
   try {
     const db = getDb();
     projects = db.projects || [];
+    blogs = db.blogs || [];
   } catch {
     projects = [];
+    blogs = [];
   }
 
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -31,6 +34,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "daily",
       priority: 0.9,
     },
+    {
+      url: `${baseUrl}/blogs`,
+      lastModified: new Date(),
+      changeFrequency: "daily",
+      priority: 0.9,
+    },
   ];
 
   const projectRoutes: MetadataRoute.Sitemap = projects
@@ -42,5 +51,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.8,
     }));
 
-  return [...staticRoutes, ...projectRoutes];
+  const blogRoutes: MetadataRoute.Sitemap = blogs
+    .filter((b) => b.published !== false)
+    .map((b) => ({
+      url: `${baseUrl}/blogs/${b.slug || b.id}`,
+      lastModified: new Date(b.publishedAt || Date.now()),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    }));
+
+  return [...staticRoutes, ...projectRoutes, ...blogRoutes];
 }

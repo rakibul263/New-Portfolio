@@ -13,6 +13,7 @@ import { RightColumn } from "@/components/RightColumn";
 import { PillarsSection } from "@/components/PillarsSection";
 import { TechSkillsMarquee } from "@/components/sections/TechSkillsMarquee";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
+import { BlogArticlesSection } from "@/components/sections/BlogArticlesSection";
 import { GitHubActivitySection } from "@/components/sections/GitHubActivitySection";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { FooterCTA } from "@/components/FooterCTA";
@@ -35,6 +36,8 @@ export default function HomePage() {
       router.push("/about");
     } else if (sectionId === "projects") {
       router.push("/projects");
+    } else if (sectionId === "blogs" || sectionId === "blog" || sectionId === "articles") {
+      router.push("/blogs");
     } else if (sectionId === "contact") {
       const contactEl = document.getElementById("contact");
       if (contactEl) {
@@ -104,17 +107,22 @@ export default function HomePage() {
             <ProjectsSection onViewMore={() => router.push("/projects")} />
           </ScrollReveal>
 
-          {/* ── 4. Live GitHub Activity & Heatmap ─────────── */}
+          {/* ── 4. Technical Blog Articles Preview ─────────── */}
+          <ScrollReveal delay={0.05} distance={35}>
+            <BlogArticlesSection />
+          </ScrollReveal>
+
+          {/* ── 5. Live GitHub Activity & Heatmap ─────────── */}
           <ScrollReveal delay={0.05} distance={35}>
             <GitHubActivitySection username="rakibul263" />
           </ScrollReveal>
 
-          {/* ── 5. Direct Transmission Contact Section ─────── */}
+          {/* ── 6. Direct Transmission Contact Section ─────── */}
           <ScrollReveal delay={0.05} distance={35}>
             <ContactSection />
           </ScrollReveal>
 
-          {/* ── 6. Architectural Footer CTA ─────────────────── */}
+          {/* ── 7. Architectural Footer CTA ─────────────────── */}
           <ScrollReveal delay={0.05} distance={25}>
             <FooterCTA
               onOpenContact={() => setContactModalOpen(true)}

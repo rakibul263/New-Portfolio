@@ -1043,7 +1043,379 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       published: true,
     },
   ],
-  blogs: [],
+  blogs: [
+    {
+      id: "blog-1",
+      title: "Architecting Resilient Distributed Systems in Node.js & PostgreSQL",
+      slug: "architecting-resilient-distributed-systems-nodejs-postgresql",
+      coverImage: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1200&auto=format&fit=crop",
+      excerpt: "A deep dive into constructing fault-tolerant, high-throughput backend services using event-driven choreography, idempotent consumers, and atomic database isolation levels.",
+      content: `### Executive Summary
+
+Modern enterprise architectures demand systems that survive node failures, network partitions, and sudden traffic surges without compromising data integrity or availability. When designing distributed backend applications using **Node.js** and **PostgreSQL**, relying purely on synchronous REST calls quickly introduces cascading failures and tight coupling.
+
+In this deep architectural breakdown, we explore how to construct resilient, decoupled systems by combining **Event-Driven Messaging**, **Idempotent Consumers**, and **Atomic Database Isolation Levels**.
+
+---
+
+### Core Architectural Pillars
+
+1. **Decoupled Asynchronous Messaging**: Offload non-critical side effects to message brokers (RabbitMQ / Kafka / Redis Streams).
+2. **The Outbox Pattern**: Guarantee reliable message dispatching without distributed 2-Phase Commit (2PC) bottlenecks.
+3. **Idempotency by Design**: Protect against duplicated deliveries using unique deterministic idempotency keys.
+4. **Strict Concurrency Control**: Leverage PostgreSQL row-level locks and isolation levels to prevent race conditions.
+
+> [!NOTE]
+> Synchronous HTTP request-reply patterns across multiple services turn individual component failures into system-wide outages. Asynchronous message queues buffer load and isolate points of failure.
+
+---
+
+### Implementing the Transactional Outbox Pattern
+
+To ensure atomic state changes and reliable message publishing, never save an entity in PostgreSQL and publish an event to a broker in two independent network steps. If the broker is unreachable, your database commits but downstream services never know.
+
+Instead, persist the event to an \`outbox_events\` table inside the **same database transaction**:
+
+\`\`\`typescript
+import { PrismaClient } from "@prisma/client";
+
+const prisma = new PrismaClient();
+
+export async function processOrderCheckout(orderPayload: {
+  userId: string;
+  items: Array<{ productId: string; quantity: number; unitPrice: number }>;
+  totalAmount: number;
+}) {
+  return await prisma.$transaction(async (tx) => {
+    // 1. Create the persistent order
+    const order = await tx.order.create({
+      data: {
+        userId: orderPayload.userId,
+        totalAmount: orderPayload.totalAmount,
+        status: "PENDING_PAYMENT",
+        items: {
+          createMany: {
+            data: orderPayload.items,
+          },
+        },
+      },
+    });
+
+    // 2. Atomically write the outbox event within the SAME transaction
+    await tx.outboxEvent.create({
+      data: {
+        aggregateType: "ORDER",
+        aggregateId: order.id,
+        eventType: "OrderCreated",
+        payload: {
+          orderId: order.id,
+          userId: order.userId,
+          totalAmount: order.totalAmount,
+          createdAt: order.createdAt,
+        },
+        status: "UNPROCESSED",
+      },
+    });
+
+    return order;
+  });
+}
+\`\`\`
+
+---
+
+### Handling Concurrency with PostgreSQL Row Locking
+
+When multiple concurrent requests attempt to decrement stock or adjust a user balance, naive \`SELECT\` followed by \`UPDATE\` will cause classic lost update anomalies.
+
+\`\`\`sql
+-- Safe Stock Deduction with Explicit Row Locking
+BEGIN TRANSACTION ISOLATION LEVEL READ COMMITTED;
+
+SELECT id, stock_quantity 
+FROM products 
+WHERE id = 'prod-9482' 
+FOR UPDATE;
+
+-- Guaranteed serial execution on this specific row
+UPDATE products 
+SET stock_quantity = stock_quantity - 1 
+WHERE id = 'prod-9482' AND stock_quantity >= 1;
+
+COMMIT;
+\`\`\`
+
+> [!TIP]
+> Use \`SELECT ... FOR UPDATE SKIP LOCKED\` when implementing worker pools consuming jobs directly from PostgreSQL. This prevents workers from blocking each other on locked rows.
+
+---
+
+### Comparative Architecture Matrix
+
+| Strategy | Throughput | Consistency | Complexity | Failure Resilience |
+| :--- | :--- | :--- | :--- | :--- |
+| **Synchronous REST Chaining** | Medium | Low | Low | Poor (Cascading) |
+| **Transactional Outbox + Worker** | High | Strong (Eventual) | Medium | Exceptional |
+| **Distributed 2PC Saga** | Low | Strict ACID | High | Moderate |
+| **Event Sourcing with CQRS** | Extreme | Strong (Eventual) | High | Maximum |
+
+---
+
+### Key Takeaways & Best Practices
+
+- Always enforce idempotency at the consumer layer using database unique constraints.
+- Implement structured health probes (\`/health/live\` vs \`/health/ready\`) for Kubernetes orchestrators.
+- Set conservative timeouts and circuit breakers for all outbound external integrations.`,
+      tags: ["System Design", "Node.js", "PostgreSQL", "Microservices", "Redis", "Distributed Systems"],
+      category: "Architecture",
+      author: "MD. Rakibul Hasan",
+      publishedAt: "2026-08-15T10:00:00.000Z",
+      published: true,
+      featured: true,
+      seoTitle: "Architecting Resilient Distributed Systems in Node.js & PostgreSQL",
+      seoDescription: "A deep dive into constructing fault-tolerant, high-throughput backend services using event-driven choreography, idempotent consumers, and atomic database isolation levels.",
+    },
+    {
+      id: "blog-2",
+      title: "Mastering Full-Stack Performance: Next.js 15 App Router & Server Components",
+      slug: "mastering-fullstack-performance-nextjs-15-server-components",
+      coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200&auto=format&fit=crop",
+      excerpt: "Exploring modern React Server Components patterns, streaming server-side rendering, granular caching strategies, and zero-bundle hydration architectures.",
+      content: `### Introduction: The Paradigm Shift in React
+
+With the maturation of Next.js App Router and React Server Components (RSC), the traditional mental model of client-heavy single-page applications has been completely reimagined. Instead of shipping megabytes of JavaScript to the browser and executing hydration waterfalls, React now renders computationally heavy components directly on the edge or server.
+
+In this guide, we dive into production-grade optimization patterns for Next.js applications that achieve instantaneous Time to First Byte (TTFB) and perfect Core Web Vitals.
+
+---
+
+### 1. Server vs. Client Component Boundaries
+
+The foundational rule of high-performance App Router development is **pushing client component directives to the leaves of your component tree**.
+
+\`\`\`typescript
+// src/app/dashboard/page.tsx - SERVER COMPONENT (Zero client JS bundle)
+import { Suspense } from "react";
+import { MetricsTelemetry } from "@/components/dashboard/MetricsTelemetry";
+import { RealtimeChart } from "@/components/dashboard/RealtimeChart"; // Client leaf
+import { MetricsSkeleton } from "@/components/dashboard/MetricsSkeleton";
+
+export const dynamic = "force-dynamic";
+
+export default async function DashboardPage() {
+  // Fetch data directly on the server without API endpoint roundtrips
+  const telemetryData = await fetchServerTelemetry();
+
+  return (
+    <main className="max-w-7xl mx-auto p-6 space-y-8">
+      <header className="border-b border-border pb-4">
+        <h1 className="text-3xl font-serif font-bold">System Telemetry Matrix</h1>
+        <p className="text-muted-foreground font-mono text-sm">Real-time Node Telemetry</p>
+      </header>
+
+      {/* Stream heavy components with Suspense */}
+      <Suspense fallback={<MetricsSkeleton />}>
+        <MetricsTelemetry initialData={telemetryData} />
+      </Suspense>
+
+      {/* Interactive client boundary for charts */}
+      <RealtimeChart sensorId="primary-cluster" />
+    </main>
+  );
+}
+\`\`\`
+
+> [!IMPORTANT]
+> Never import server-only libraries (e.g. database clients, cryptographic secrets, file system utilities) inside files marked with \`'use client'\`. Use explicit server actions or server component parent wrappers.
+
+---
+
+### 2. Streaming SSR with React Suspense
+
+Streaming allows Next.js to immediately send the static layout HTML to the browser while concurrently resolving asynchronous database queries on the server. The user sees the page skeleton in under **100ms**, with dynamic chunks slotting in progressively.
+
+\`\`\`tsx
+// Instant visual feedback with streaming boundaries
+<Suspense fallback={<VintageProjectCardSkeleton />}>
+  <AsyncProjectShowcase category="fullstack" />
+</Suspense>
+\`\`\`
+
+---
+
+### 3. Granular Caching & On-Demand Revalidation
+
+Next.js provides multi-tiered caching mechanisms:
+
+- **Request Memoization**: Automatically dedupes identical \`fetch\` requests within a single render pass.
+- **Data Cache**: Persists data across server requests and deployments.
+- **Full Route Cache**: Automatically caches static HTML on the server.
+
+\`\`\`typescript
+// Revalidate cached CMS data only when content is modified
+export async function getPortfolioProjects() {
+  const res = await fetch("https://api.internal/cms/projects", {
+    next: { tags: ["portfolio-projects"], revalidate: 3600 },
+  });
+  return res.json();
+}
+\`\`\`
+
+> [!TIP]
+> When updating content via your Admin Panel, call \`revalidateTag('portfolio-projects')\` or \`revalidatePath('/projects')\` inside a Server Action to invalidate the cache instantly without a full rebuild.
+
+---
+
+### Summary Checklist for 100/100 Lighthouse Score
+
+1. Keep top-level route layouts as Pure Server Components.
+2. Use Next.js \`<Image />\` with proper \`sizes\` and AVIF/WebP formats.
+3. Defer non-critical scripts with \`next/script\` strategy \`lazyOnload\`.
+4. Replace heavy icons libraries with selective SVG components or tree-shakeable icons.`,
+      tags: ["Next.js 15", "React 19", "TypeScript", "Performance", "Web Architecture"],
+      category: "Frontend",
+      author: "MD. Rakibul Hasan",
+      publishedAt: "2026-08-20T14:30:00.000Z",
+      published: true,
+      featured: true,
+      seoTitle: "Mastering Full-Stack Performance: Next.js 15 App Router & Server Components",
+      seoDescription: "Exploring modern React Server Components patterns, streaming server-side rendering, granular caching strategies, and zero-bundle hydration architectures.",
+    },
+    {
+      id: "blog-3",
+      title: "Atomic Concurrency & Database Isolation with Prisma ORM on PostgreSQL",
+      slug: "atomic-concurrency-database-isolation-prisma-postgresql",
+      coverImage: "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?q=80&w=1200&auto=format&fit=crop",
+      excerpt: "Preventing race conditions, deadlocks, and write skews in multi-user concurrent applications using interactive transactions, optimistic locking, and advisory locks.",
+      content: `### The Challenge of Concurrent Database Mutations
+
+In high-concurrency web applications, such as e-commerce inventories, flash sales, seat reservations, or financial ledgers, multiple users often attempt to read and modify the same database records simultaneously. 
+
+Without appropriate isolation guarantees, applications suffer from:
+- **Dirty Reads**: Reading uncommitted mutations from another transaction.
+- **Non-Repeatable Reads**: Re-reading a row within the same transaction and finding changed data.
+- **Phantom Reads**: Queries returning newly inserted rows that match a search range.
+- **Write Skew & Lost Updates**: Overwriting concurrent mutations without awareness.
+
+---
+
+### Understanding PostgreSQL Isolation Levels
+
+PostgreSQL supports three distinct transaction isolation levels:
+
+| Isolation Level | Dirty Read | Non-Repeatable Read | Phantom Read | Serialization Anomaly |
+| :--- | :--- | :--- | :--- | :--- |
+| **Read Committed** (Default) | Prevented | Allowed | Allowed | Allowed |
+| **Repeatable Read** | Prevented | Prevented | Prevented | Allowed |
+| **Serializable** | Prevented | Prevented | Prevented | Prevented |
+
+---
+
+### Implementing Optimistic Concurrency with Version Numbers
+
+Optimistic concurrency control is ideal for read-heavy systems where collisions are rare but catastrophic if unhandled. Each row maintains an incrementing \`version\` integer.
+
+\`\`\`typescript
+import { PrismaClient } from "@prisma/client";
+
+const prisma = new PrismaClient();
+
+export async function transferFundsSafely(
+  accountId: string,
+  amount: number,
+  expectedVersion: number
+) {
+  // Update only if version matches the state we read
+  const result = await prisma.account.updateMany({
+    where: {
+      id: accountId,
+      version: expectedVersion,
+      balance: { gte: amount },
+    },
+    data: {
+      balance: { decrement: amount },
+      version: { increment: 1 },
+    },
+  });
+
+  if (result.count === 0) {
+    throw new Error("CONCURRENCY_CONFLICT: Account state was modified by another transaction.");
+  }
+
+  return { success: true };
+}
+\`\`\`
+
+> [!TIP]
+> Optimistic locking avoids expensive database lock contention and deadlocks. If a conflict occurs, simply catch the exception and retry the operation with exponential backoff.
+
+---
+
+### Interactive Transactions with Strict Isolation in Prisma
+
+Prisma ORM provides first-class support for interactive transactions with custom isolation levels:
+
+\`\`\`typescript
+import { Prisma } from "@prisma/client";
+
+export async function executeAtomicTransfer(fromId: string, toId: string, amount: number) {
+  return await prisma.$transaction(
+    async (tx) => {
+      // 1. Deduct from sender
+      const sender = await tx.wallet.update({
+        where: { id: fromId },
+        data: { balance: { decrement: amount } },
+      });
+
+      if (sender.balance < 0) {
+        throw new Error("INSUFFICIENT_FUNDS");
+      }
+
+      // 2. Credit to receiver
+      const receiver = await tx.wallet.update({
+        where: { id: toId },
+        data: { balance: { increment: amount } },
+      });
+
+      // 3. Create audit transaction log
+      const auditLog = await tx.auditLog.create({
+        data: {
+          fromWalletId: fromId,
+          toWalletId: toId,
+          amount,
+          status: "COMPLETED",
+        },
+      });
+
+      return { sender, receiver, auditLog };
+    },
+    {
+      isolationLevel: Prisma.TransactionIsolationLevel.Serializable,
+      maxWait: 5000, // 5s timeout waiting for a connection
+      timeout: 10000, // 10s transaction run limit
+    }
+  );
+}
+\`\`\`
+
+> [!WARNING]
+> \`Serializable\` isolation eliminates all concurrency anomalies, but transactions may fail with serialization errors (SQLSTATE 40001). You MUST wrap calls in a retry loop when using Serializable mode.
+
+---
+
+### Conclusion
+
+Designing for concurrency from Day 1 ensures that your application scales predictably without silent data corruption. Combine optimistic locking for user-facing mutations and interactive serializable transactions for critical ledger operations.`,
+      tags: ["PostgreSQL", "Prisma", "Concurrency", "ACID", "Backend"],
+      category: "Database",
+      author: "MD. Rakibul Hasan",
+      publishedAt: "2026-08-28T09:15:00.000Z",
+      published: true,
+      featured: false,
+      seoTitle: "Atomic Concurrency & Database Isolation with Prisma ORM on PostgreSQL",
+      seoDescription: "Preventing race conditions, deadlocks, and write skews in multi-user concurrent applications using interactive transactions, optimistic locking, and advisory locks.",
+    },
+  ],
   messages: [],
   socials: [
     {
@@ -1105,7 +1477,8 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
     { id: "nav-home", label: "01. HOME", sectionId: "home", sortOrder: 1, enabled: true },
     { id: "nav-about", label: "02. ABOUT", sectionId: "about", sortOrder: 2, enabled: true },
     { id: "nav-projects", label: "03. PROJECTS", sectionId: "projects", sortOrder: 3, enabled: true },
-    { id: "nav-contact", label: "04. CONTACT", sectionId: "contact", sortOrder: 4, enabled: true },
+    { id: "nav-blogs", label: "04. ARTICLES", sectionId: "blogs", sortOrder: 4, enabled: true },
+    { id: "nav-contact", label: "05. CONTACT", sectionId: "contact", sortOrder: 5, enabled: true },
   ],
   sections: [
     { id: "sec-hero", sectionId: "hero-top", name: "Hero Section", enabled: true, sortOrder: 1 },
