@@ -1,54 +1,31 @@
 {
-  "seo": {
-    "author": "Rakibul Shuvo",
-    "ogImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
-    "ogTitle": "Rakibul Shuvo — Full Stack Developer",
-    "keywords": [
-      "Rakibul Shuvo",
-      "Rakibul Hasan",
-      "Full Stack Developer",
-      "Next.js Developer",
-      "TypeScript",
-      "React",
-      "Portfolio",
-      "Software Engineer",
-      "Backend Developer"
-    ],
-    "siteTitle": "Rakibul Shuvo — Full Stack Developer & Systems Engineer",
-    "faviconUrl": "/favicon.ico",
-    "twitterCard": "summary_large_image",
-    "canonicalUrl": "https://rakibul-shuvo.dev",
-    "ogDescription": "Architecting high-scale digital experiences, modern SaaS platforms, and distributed systems.",
-    "metaDescription": "Building digital experiences. Craft. Code. Deploy. Impact. Portfolio of Rakibul Shuvo, Full Stack Developer specializing in scalable web applications, Next.js, TypeScript, Node.js, and PostgreSQL."
+  "profile": {
+    "name": "MD. Rakibul Hasan ",
+    "professionalTitle": "Full Stack Developer & Systems Engineer",
+    "tagline": "Building digital experiences. Craft. Code. Deploy. Impact.",
+    "aboutDescription": "I'm Rakibul Hasan, a Full Stack Developer passionate about building scalable, efficient, and elegant web applications. I love turning ideas into real-world solutions that solve meaningful problems.",
+    "shortIntro": "Full Stack Developer & Software Engineer focused on backend engineering, scalable web systems, and modern software architecture, with a growing interest in Linux and system design.\n",
+    "profileImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998840/portfolio/hero/Hero_Photo.png",
+    "heroImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
+    "resumeUrl": "/Rakibul_Hasan_CV.pdf",
+    "email": "rakibulhasanshuvo206@gmail.com",
+    "phone": "+880 1700 000000",
+    "location": "Dhaka, Bangladesh",
+    "timezone": "Asia/Dhaka",
+    "availabilityStatus": "available",
+    "availabilityText": "AVAILABLE FOR ENGINEERING ENGAGEMENTS",
+    "philosophyQuote": "I don't just write code — I build solutions that solve real problems.",
+    "signatureText": "Rakibul Hasan"
   },
   "hero": {
     "eyebrow": "BUILDING DIGITAL EXPERIENCES",
-    "metrics": [
-      {
-        "id": "m1",
-        "val": "3+ YRS",
-        "label": "EXPERIENCE",
-        "detail": "Full Stack Development"
-      },
-      {
-        "id": "m2",
-        "val": "50+",
-        "label": "APPLICATIONS",
-        "detail": "Deployed & Scaled"
-      },
-      {
-        "id": "m3",
-        "val": "MERN / NEXT",
-        "label": "ARCHITECTURE",
-        "detail": "Clean Code & Atomic UI"
-      },
-      {
-        "id": "m4",
-        "val": "99.9%",
-        "label": "EFFICIENCY",
-        "detail": "Optimized Performance"
-      }
-    ],
+    "headlineLine1": "FULL STACK",
+    "headlineLine2": "DEVELOPER",
+    "subTagline": "CRAFT. CODE. DEPLOY. IMPACT.",
+    "primaryCtaText": "INITIATE TRANSMISSION",
+    "primaryCtaUrl": "#contact",
+    "secondaryCtaText": "DOWNLOAD CV",
+    "secondaryCtaUrl": "/Rakibul_Hasan_CV.pdf",
     "codeLines": [
       {
         "id": "l1",
@@ -217,37 +194,32 @@
         ]
       }
     ],
-    "flowSteps": [
+    "metrics": [
       {
-        "id": "f1",
-        "type": "frontend",
-        "label": "FRONTEND",
-        "iconName": "Code",
-        "stepNumber": 1
+        "id": "m1",
+        "val": "3+ YRS",
+        "label": "EXPERIENCE",
+        "detail": "Full Stack Development"
       },
       {
-        "id": "f2",
-        "type": "backend",
-        "label": "BACKEND",
-        "iconName": "Server",
-        "stepNumber": 2
+        "id": "m2",
+        "val": "50+",
+        "label": "APPLICATIONS",
+        "detail": "Deployed & Scaled"
       },
       {
-        "id": "f3",
-        "type": "database",
-        "label": "DATABASE",
-        "iconName": "Database",
-        "stepNumber": 3
+        "id": "m3",
+        "val": "MERN / NEXT",
+        "label": "ARCHITECTURE",
+        "detail": "Clean Code & Atomic UI"
       },
       {
-        "id": "f4",
-        "type": "devops",
-        "label": "DEVOPS",
-        "iconName": "Infinity",
-        "stepNumber": 4
+        "id": "m4",
+        "val": "99.9%",
+        "label": "EFFICIENCY",
+        "detail": "Optimized Performance"
       }
     ],
-    "subTagline": "CRAFT. CODE. DEPLOY. IMPACT.",
     "capabilities": [
       {
         "id": "c1",
@@ -285,40 +257,47 @@
         "iconName": "Zap"
       }
     ],
-    "headlineLine1": "FULL STACK",
-    "headlineLine2": "DEVELOPER",
-    "primaryCtaUrl": "#contact",
-    "primaryCtaText": "INITIATE TRANSMISSION",
-    "secondaryCtaUrl": "/Rakibul_Hasan_CV.pdf",
-    "secondaryCtaText": "DOWNLOAD CV"
+    "flowSteps": [
+      {
+        "id": "f1",
+        "type": "frontend",
+        "label": "FRONTEND",
+        "iconName": "Code",
+        "stepNumber": 1
+      },
+      {
+        "id": "f2",
+        "type": "backend",
+        "label": "BACKEND",
+        "iconName": "Server",
+        "stepNumber": 2
+      },
+      {
+        "id": "f3",
+        "type": "database",
+        "label": "DATABASE",
+        "iconName": "Database",
+        "stepNumber": 3
+      },
+      {
+        "id": "f4",
+        "type": "devops",
+        "label": "DEVOPS",
+        "iconName": "Infinity",
+        "stepNumber": 4
+      }
+    ]
   },
   "about": {
-    "subtitle": "Engineering Scalable Systems & Resilient Web Architecture.",
-    "statistics": [
-      {
-        "id": "st1",
-        "label": "Professional Experience",
-        "value": "3+ Years"
-      },
-      {
-        "id": "st2",
-        "label": "Completed Projects",
-        "value": "50+"
-      },
-      {
-        "id": "st3",
-        "label": "Problems Solved",
-        "value": "965+"
-      },
-      {
-        "id": "st4",
-        "label": "Client Satisfaction",
-        "value": "100%",
-        "highlight": true
-      }
-    ],
     "sectionTitle": "01. ABOUT ME // BIOGRAPHY",
+    "subtitle": "Engineering Scalable Systems & Resilient Web Architecture.",
     "originHeading": "Architecting Beyond The Interface.",
+    "storyParagraphs": [
+      "I started my software development journey in 2023 with problem solving, building a strong foundation in programming and logical thinking. In 2024, I shifted my focus toward web development and began learning through Programming Hero’s Level 1 & Level 2 programs, Udemy, and continuous hands-on development.",
+      "Today, I’m a Full Stack Developer and a final-year CSE student at Daffodil International University, graduating in December 2026. I work primarily with JavaScript, TypeScript, React, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, and Prisma.",
+      "While building applications, I’ve also been gradually moving deeper into the engineering side of development—exploring backend architecture, System Design, Linux, APIs, databases, authentication, performance, and scalability.",
+      "I’m particularly interested in understanding what happens beyond the UI: how systems communicate, how data flows, how backends are structured, and how applications can evolve from a simple project into a reliable production system."
+    ],
     "specializations": [
       {
         "id": "s1",
@@ -345,255 +324,54 @@
         "description": "Solving real-world problems with clean, efficient, and maintainable code."
       }
     ],
-    "storyParagraphs": [
-      "I started my software development journey in 2023 with problem solving, building a strong foundation in programming and logical thinking. In 2024, I shifted my focus toward web development and began learning through Programming Hero’s Level 1 & Level 2 programs, Udemy, and continuous hands-on development.",
-      "Today, I’m a Full Stack Developer and a final-year CSE student at Daffodil International University, graduating in December 2026. I work primarily with JavaScript, TypeScript, React, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, and Prisma.",
-      "While building applications, I’ve also been gradually moving deeper into the engineering side of development—exploring backend architecture, System Design, Linux, APIs, databases, authentication, performance, and scalability.",
-      "I’m particularly interested in understanding what happens beyond the UI: how systems communicate, how data flows, how backends are structured, and how applications can evolve from a simple project into a reliable production system."
+    "statistics": [
+      {
+        "id": "st1",
+        "label": "Professional Experience",
+        "value": "3+ Years"
+      },
+      {
+        "id": "st2",
+        "label": "Completed Projects",
+        "value": "50+"
+      },
+      {
+        "id": "st3",
+        "label": "Problems Solved",
+        "value": "965+"
+      },
+      {
+        "id": "st4",
+        "label": "Client Satisfaction",
+        "value": "100%",
+        "highlight": true
+      }
     ]
   },
-  "blogs": [
+  "skillCategories": [
     {
-      "id": "blog-1788289614378",
-      "slug": "container-vm",
-      "tags": [
-        "Container vs Virtual Machine",
-        "Docker Container",
-        "Virtual Machine vs Container",
-        "Docker Engine",
-        "Linux Namespaces",
-        "Linux cgroups",
-        "Containerization",
-        "Virtualization",
-        "DevOps"
-      ],
-      "title": "কন্টেইনার (Container) বনাম ভার্চুয়াল মেশিন (VM): আসল পার্থক্য কোথায়?",
-      "author": "MD. Rakibul Hasan",
-      "content": "**কন্টেইনার (Container) বনাম ভার্চুয়াল মেশিন (VM): আপনি কি এদের পেছনের আসল পার্থক্য জানেন?**\n\nDevOps এবং সফটওয়্যার ডেভেলপমেন্ট জগতে পা দিলেই যে দুটি শব্দ আমাদের সামনে সবচেয়ে বেশি আসে, তা হলো ভার্চুয়াল মেশিন (VM) এবং কন্টেইনার। কিন্তু এদের কাজের পদ্ধতি এবং আর্কিটেকচারাল পার্থক্য কি আমাদের কাছে পুরোপুরি পরিষ্কার? চলুন একদম সহজ ভাষায় প্রযুক্তিগত বিষয়টি বুঝে নেওয়া যাক:\n\n**১. ভার্চুয়াল মেশিন (VM) কীভাবে কাজ করে?**\n\n- ফিজিক্যাল কম্পিউটারের হার্ডওয়্যার (CPU, RAM, Storage) ভার্চুয়ালাইজ করে লজিক্যালি আলাদা আলাদা মেশিন তৈরি করতে একটি হাইপারভাইজর (Hypervisor) ব্যবহার করা হয়।\n- প্রতিটি ভার্চুয়াল মেশিনের নিজস্ব আলাদা অপারেটিং সিস্টেম (Guest OS) এবং নিজস্ব আলাদা কার্নেল (Kernel) থাকে।\n- এরা হোস্ট অপারেটিং সিস্টেমের কার্নেলকে কোনোভাবেই শেয়ার বা রিইউজ করে না।\n\n**২. কন্টেইনার (Container) কীভাবে ভিন্ন?**\n\n- কন্টেইনারের নিজস্ব কোনো আলাদা কার্নেল বা গেস্ট অপারেটিং সিস্টেম থাকে না।\n- এটি সরাসরি হোস্ট মেশিনের অপারেটিং সিস্টেমের **কার্নেলকে শেয়ার করে** কাজ করে।\n\n**৩. ডকার ইঞ্জিন (Docker Engine) এবং এর ম্যাজিক:**\n\n- ডকারের সবচেয়ে গুরুত্বপূর্ণ অংশ হলো **ডকার ইঞ্জিন**।\n- এটি মূলত লিনাক্স কার্নেলের দুটি অসাধারণ ফিচার নেম স্পেস (Namespaces) এবং কন্ট্রোল গ্রুপ (cgroups) ব্যবহার করে সম্পূর্ণ আলাদা জগত বা আইসোলেশন তৈরি করে।\n- **নেম স্পেস (Namespaces):** কন্টেইনারের ভেতর এমন একটি পরিবেশ তৈরি করে, যাতে কন্টেইনারের মনে হয় তার নিজস্ব প্রসেস, স্টোরেজ ও নেটওয়ার্ক রয়েছে।\n- **কন্ট্রোল গ্রুপ (cgroups):** এটি নির্ধারণ বা লিমিট করে দেয় যে একটি কন্টেইনার হোস্টের কতটুকু র‍্যাম, সিপিইউ বা মেমোরি ব্যবহার করতে পারবে।\n\n**৪. অপারেটিং সিস্টেম ভেদে ডকারের কাজ করার পদ্ধতি:**\n\n- **লিনাক্স (Linux Host):** আপনার কম্পিউটারে লিনাক্স ওএস থাকলে ডকার ইঞ্জিন সরাসরি এর কার্নেল, নেম স্পেস এবং সি গ্রুপ ব্যবহার করে কন্টেইনার তৈরি করে। ফলে এখানে অতিরিক্ত কোনো ভার্চুয়াল মেশিনের প্রয়োজন হয় না।\n- **উইন্ডোজ বা ম্যাক (Windows/macOS Host):** যেহেতু উইন্ডোজ বা ম্যাক ওএস-এ নেটিভভাবে লিনাক্সের মতো নেম স্পেস বা সি গ্রুপ থাকে না, তাই ডকার সেখানে সরাসরি কাজ করতে পারে না।\n- এই সমস্যার সমাধানের জন্য সেখানে ডকার ডেস্কটপ (Docker Desktop) ইনস্টল করতে হয়, যা ব্যাকগ্রাউন্ডে অত্যন্ত দ্রুত একটি লাইটওয়েট ভার্চুয়াল মেশিন (VM) তৈরি করে এবং তার ভেতর একটি মিনি লিনাক্স ওএস ও লিনাক্স কার্নেল রান করায়।\n- এরপর ডকার ইঞ্জিন সেই ভার্চুয়াল লিনাক্স কার্নেলের সাহায্য নিয়ে কন্টেইনারগুলো তৈরি করে। এই পুরো প্রক্রিয়াটি এত দ্রুত ঘটে যে ব্যবহারকারী হিসেবে আমরা টেরই পাই না।",
-      "excerpt": "যদি আপনার সাইটে Architecture category আগে থেকেই থাকে, সেটিও ব্যবহার করতে পারেন। তবে এই পোস্টের জন্য DevOps & Cloud বেশি relevant।",
-      "category": "DevOps & Cloud",
-      "featured": false,
-      "seoTitle": "কন্টেইনার (Container) বনাম ভার্চুয়াল মেশিন (VM): আসল পার্থক্য কোথায়?",
-      "published": true,
-      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788289467/portfolio/media/ChatGPT_Image_Sep_2__2026__12_37_31_AM_1788289467422.png",
-      "publishedAt": "2026-09-01T19:03:51.796Z",
-      "seoDescription": "যদি আপনার সাইটে Architecture category আগে থেকেই থাকে, সেটিও ব্যবহার করতে পারেন। তবে এই পোস্টের জন্য DevOps & Cloud বেশি relevant।"
+      "id": "languages",
+      "title": "Core Languages & CS",
+      "sortOrder": 1,
+      "badgeColorClass": "text-[#B8860B] bg-[#B8860B]/10 border-[#B8860B]/25"
     },
     {
-      "id": "blog-1788287373623",
-      "slug": "docker--container",
-      "tags": [
-        "Docker",
-        "Containers",
-        "Linux",
-        "Namespaces",
-        "Cgroups",
-        "DevOps",
-        "Containerization"
-      ],
-      "title": "🐳 Docker-এর ভেতরের আসল রহস্য: Container কীভাবে কাজ করে?",
-      "author": "MD. Rakibul Hasan",
-      "content": "🚀 **কনটেইনার (Container) আসলে কী? সহজ ভাষায় নেমস্পেস এবং সিগ্রুপস (Cgroups) এর গল্প!**\n\nআমাদের মধ্যে অনেকেই ডকার (Docker) ব্যবহার করি, কিন্তু কনটেইনারের ভেতরের মূল মেকানিজম বা লিনাক্স আইসোলেশন (Linux Isolation) ঠিক কীভাবে কাজ করে, তা কি আমরা গভীরভাবে জানি? চলুন লিনাক্স কার্নেলের দুটি জাদুকরী ফিচার - নেমস্পেস (Namespaces) এবং সিগ্রুপস (Cgroups) এর মাধ্যমে অত্যন্ত সহজ ভাষায় কনটেইনারের আসল রহস্য বুঝে নেওয়া যাক।\n\n🐸 **কুয়ার ব্যাঙ এবং কনটেইনারের দর্শন:**\nসহজ কথায়, একটি কনটেইনার হলো একটি \"কুয়ার ব্যাঙ\" এর মতো। কুয়ার ভেতরে থাকা ব্যাঙটি যেমন মনে করে এই কুয়োটাই তার পুরো পৃথিবী এবং এর বাইরে আর কোনো কিছুর অস্তিত্ব নেই, কনটেইনারের ভেতরে থাকা প্রসেসগুলোর অনুভূতিও ঠিক তেমনই হয়! তারা বাইরের বা অন্য কোনো কনটেইনারের ফাইল, নেটওয়ার্ক বা প্রসেস দেখতে পারে না এবং তাদের মনে হয় তারাই একমাত্র এই কম্পিউটারে রান হচ্ছে।\n\nএই চমৎকার আলাদা জগৎ তৈরি করার পেছনে কাজ করে লিনাক্সের দুটি মূল ভিত্তি:\n\n১. 🌐 **নেমস্পেস (Namespaces) - \"আমি কী দেখব?\"**\nনেমস্পেস নির্ধারণ করে একটি নির্দিষ্ট প্রসেস তার সিস্টেমে কী কী দেখতে পাবে। এটি প্রসেস আইডি (PID), নেটওয়ার্ক, ফাইল সিস্টেম, হোস্টনেম ইত্যাদিকে সম্পূর্ণ আলাদা বা আইসোলেট করে ফেলে। যেমন: একই কম্পিউটারে Spotify এবং NodeJS রান করার জন্য যদি গো (Go) এর দুটি ভিন্ন ভার্সন (1.16 এবং 1.25) প্রয়োজন হয়, তবে নেমস্পেসের কারণে তারা আলাদা ফাইল সিস্টেমে নিজেদের নির্দিষ্ট ভার্সন দেখতে পাবে এবং কোনো রকম কনফ্লিক্ট বা ঝামেলা ছাড়াই চলতে পারবে।\n\n২. ⚙️ **সিগ্রুপস (Cgroups / Control Groups) - \"আমি কতটুকু ব্যবহার করব?\"**\nনেমস্পেস যদি ঠিক করে আপনি \"কী দেখতে পাবেন\", তবে সিগ্রুপস বা কন্ট্রোল গ্রুপস নির্ধারণ করে আপনি সেই জিনিসগুলোর কতটুকু ব্যবহার করতে পারবেন বা আপনার রিসোর্সের লিমিট কতটুকু। সিগ্রুপস ব্যবহার করে প্রতিটি কনটেইনারের জন্য র‍্যাম (RAM), সিপিইউ (CPU), হার্ডডিস্ক এবং নেটওয়ার্ক ব্যান্ডউইথের লিমিট সেট করা হয়। যেমন: একটি নির্দিষ্ট প্রসেসের জন্য র‍্যাম সর্বোচ্চ ৫০০ এমবি এবং সিপিইউ ১ কোর নির্ধারণ করে দেওয়া যায়।\n\n🧠 **কার্নেল শেয়ারিং ও কুয়ার ব্যাঙের আসল রূপ:**\nসবচেয়ে মজার বিষয় হলো, আলাদা আলাদা জগৎ বা কনটেইনার তৈরি হলেও তারা সবাই কিন্তু ব্যাকগ্রাউন্ডে হোস্ট মেশিনের একটিমাত্র শেয়ার্ড লিনাক্স কার্নেল (Shared Linux Kernel) ব্যবহার করে।  কার্নেলই সিদ্ধান্ত নেয় কোন কনটেইনারের প্রসেসটি তাকে রিকোয়েস্ট করছে এবং সেই অনুযায়ী রিসোর্স ও অ্যাক্সেস হ্যান্ডেল করে।\n\n📸 **কনটেইনার বনাম ইমেজ (Image):**\nচলমান বা অ্যাক্টিভ কনটেইনারটি হলো একটি জীবন্ত ভার্চুয়াল সিস্টেম, যেখানে প্রসেস রান হচ্ছে, সিপিইউ কাজ করছে এবং ফাইল তৈরি হচ্ছে। আর কনটেইনার ইমেজ (Image) হলো সেই চলমান কনটেইনারটির একটি নির্দিষ্ট সময়ের নিখুঁত স্থিরচিত্র বা স্ন্যাপশট! যেমন: লাফ দেওয়ার সময় তোলা একটি ছবি যেমন স্থির থাকে, তেমনি ইমেজও সম্পূর্ণ স্থির বা স্টপড থাকে। এই একটি স্থির ইমেজ থেকে পরবর্তীতে আপনি চাইলে হাজার হাজার হুবহু নতুন কনটেইনার তৈরি করতে পারবেন!",
-      "excerpt": "Docker ব্যবহার করলেও কি কখনো ভেবে দেখেছেন, একটি Container আসলে কীভাবে নিজেকে আলাদা একটি জগৎ হিসেবে তৈরি করে? 🐳 এই আর্টিকেলে সহজ ভাষায় জানুন Linux-এর Namespaces ও Cgroups কীভাবে Process Isolation এবং Resource Management করে, কীভাবে একাধিক Container একই Linux Kernel শেয়ার করে এবং Container ও Image-এর মধ্যে আসল পার্থক্য কোথায়।\n",
-      "category": "Docker & Containers",
-      "featured": true,
-      "seoTitle": "🐳 Docker-এর ভেতরের আসল রহস্য: Container কীভাবে কাজ করে?",
-      "published": true,
-      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788287073/portfolio/media/ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
-      "publishedAt": "2026-09-01T18:23:54.853Z",
-      "seoDescription": "Docker ব্যবহার করলেও কি কখনো ভেবে দেখেছেন, একটি Container আসলে কীভাবে নিজেকে আলাদা একটি জগৎ হিসেবে তৈরি করে? 🐳 এই আর্টিকেলে সহজ ভাষায় জানুন Linux-এর Namespaces ও Cgroups কীভাবে Process Isolation এবং Resource Management করে, কীভাবে একাধিক Container একই Linux Kernel শেয়ার করে এবং Container ও Image-এর মধ্যে আসল পার্থক্য কোথায়।\n"
-    }
-  ],
-  "media": [
-    {
-      "id": "media-1788289468275-llng",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788289467/portfolio/media/ChatGPT_Image_Sep_2__2026__12_37_31_AM_1788289467422.png",
-      "size": 1680950,
-      "filename": "ChatGPT_Image_Sep_2__2026__12_37_31_AM_1788289467422.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-09-01T19:04:28.275Z",
-      "originalName": "ChatGPT Image Sep 2, 2026, 12_37_31 AM.png"
+      "id": "frontend",
+      "title": "Frontend Architecture",
+      "sortOrder": 2,
+      "badgeColorClass": "text-[#2563EB] bg-[#2563EB]/10 border-[#2563EB]/25"
     },
     {
-      "id": "media-1788287074204-h7yh",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788287073/portfolio/media/ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
-      "size": 2114278,
-      "filename": "ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-09-01T18:24:34.204Z",
-      "originalName": "ChatGPT Image Sep 2, 2026, 12_23_49 AM.png"
+      "id": "backend",
+      "title": "Backend & Systems",
+      "sortOrder": 3,
+      "badgeColorClass": "text-[#16A34A] bg-[#16A34A]/10 border-[#16A34A]/25"
     },
     {
-      "id": "media-1788037091306-mif4",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788037090/portfolio/media/pouchai_banner_1788037087261.jpg",
-      "size": 693390,
-      "filename": "pouchai_banner_1788037087261.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T20:58:11.306Z",
-      "originalName": "pouchai_banner.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-jzmp",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998843/portfolio/hero/Hero_Section_Photo_Solid.png",
-      "size": 0,
-      "filename": "Hero_Section_Photo_Solid.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "Hero_Section_Photo_Solid.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-2jvg",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998844/portfolio/hero/Hero_Section_Photo_Transparent.png",
-      "size": 0,
-      "filename": "Hero_Section_Photo_Transparent.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "Hero_Section_Photo_Transparent.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-ys94",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998846/portfolio/hero/Hero_BG.png",
-      "size": 0,
-      "filename": "Hero_BG.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "Hero_BG.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-0ypr",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998847/portfolio/branding/favicon.png",
-      "size": 0,
-      "filename": "favicon.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "favicon.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-87jw",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998848/portfolio/certificates/aws-cloud-foundations.png",
-      "size": 0,
-      "filename": "aws-cloud-foundations.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "aws-cloud-foundations.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-1cr5",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998849/portfolio/certificates/cert_backend.jpg",
-      "size": 0,
-      "filename": "cert_backend.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_backend.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-m8as",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998850/portfolio/certificates/cert_dsa.jpg",
-      "size": 0,
-      "filename": "cert_dsa.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_dsa.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-kui8",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998851/portfolio/certificates/cert_fullstack.jpg",
-      "size": 0,
-      "filename": "cert_fullstack.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_fullstack.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-vtia",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998853/portfolio/certificates/cert_honor.jpg",
-      "size": 0,
-      "filename": "cert_honor.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_honor.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-ypxn",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998854/portfolio/certificates/cert_react.jpg",
-      "size": 0,
-      "filename": "cert_react.jpg",
-      "mimeType": "image/jpeg",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "cert_react.jpg"
-    },
-    {
-      "id": "media-cloud-1787998861124-xu9b",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998855/portfolio/certificates/coursera-oop-cpp.png",
-      "size": 0,
-      "filename": "coursera-oop-cpp.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "coursera-oop-cpp.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-rs4p",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998856/portfolio/certificates/hackerrank-sql-intermediate.png",
-      "size": 0,
-      "filename": "hackerrank-sql-intermediate.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "hackerrank-sql-intermediate.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-xs8o",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998857/portfolio/certificates/ibm-java-beginners.png",
-      "size": 0,
-      "filename": "ibm-java-beginners.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "ibm-java-beginners.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-km9b",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998858/portfolio/certificates/udemy-c-programming.png",
-      "size": 0,
-      "filename": "udemy-c-programming.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "udemy-c-programming.png"
-    },
-    {
-      "id": "media-cloud-1787998861124-qwnx",
-      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998859/portfolio/certificates/udemy-git-github.png",
-      "size": 0,
-      "filename": "udemy-git-github.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-29T10:21:01.124Z",
-      "originalName": "udemy-git-github.png"
-    },
-    {
-      "id": "med-1",
-      "url": "/Hero_Photo.png",
-      "size": 3126833,
-      "filename": "Hero_Photo.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-25T18:18:05.751Z",
-      "originalName": "Hero_Photo.png"
-    },
-    {
-      "id": "med-2",
-      "url": "/Hero_Section_Photo.png",
-      "size": 557763,
-      "filename": "Hero_Section_Photo.png",
-      "mimeType": "image/png",
-      "uploadedAt": "2026-08-25T18:18:05.751Z",
-      "originalName": "Hero_Section_Photo.png"
-    }
-  ],
-  "users": [
-    {
-      "id": "user-admin",
-      "name": "Rakibul Hasan",
-      "role": "admin",
-      "username": "admin",
-      "createdAt": "2026-08-25T18:18:05.751Z",
-      "passwordHash": "$2b$10$8hPAezOJ0ZJFS7chSShxFuMa/hMAsznwTOFctmDrZrAE0PZkEo93G"
+      "id": "database_ai",
+      "title": "Databases & AI Tooling",
+      "sortOrder": 4,
+      "badgeColorClass": "text-[#9333EA] bg-[#9333EA]/10 border-[#9333EA]/25"
     }
   ],
   "skills": [
@@ -850,74 +628,6 @@
       "yearsOfExperience": 2
     }
   ],
-  "profile": {
-    "name": "MD. Rakibul Hasan ",
-    "email": "rakibulhasanshuvo206@gmail.com",
-    "phone": "+880 1700 000000",
-    "tagline": "Building digital experiences. Craft. Code. Deploy. Impact.",
-    "location": "Dhaka, Bangladesh",
-    "timezone": "Asia/Dhaka",
-    "heroImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
-    "resumeUrl": "/Rakibul_Hasan_CV.pdf",
-    "shortIntro": "Full Stack Developer & Software Engineer focused on backend engineering, scalable web systems, and modern software architecture, with a growing interest in Linux and system design.\n",
-    "profileImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998840/portfolio/hero/Hero_Photo.png",
-    "signatureText": "Rakibul Hasan",
-    "philosophyQuote": "I don't just write code — I build solutions that solve real problems.",
-    "aboutDescription": "I'm Rakibul Hasan, a Full Stack Developer passionate about building scalable, efficient, and elegant web applications. I love turning ideas into real-world solutions that solve meaningful problems.",
-    "availabilityText": "AVAILABLE FOR ENGINEERING ENGAGEMENTS",
-    "professionalTitle": "Full Stack Developer & Systems Engineer",
-    "availabilityStatus": "available"
-  },
-  "socials": [
-    {
-      "id": "soc-github",
-      "href": "https://github.com/rakibul263",
-      "label": "GitHub",
-      "handle": "@rakibul263",
-      "enabled": true,
-      "iconKey": "github",
-      "sortOrder": 1
-    },
-    {
-      "id": "soc-linkedin",
-      "href": "https://linkedin.com/in/rakibul-shuvo",
-      "label": "LinkedIn",
-      "handle": "in/rakibul-shuvo",
-      "enabled": true,
-      "iconKey": "linkedin",
-      "sortOrder": 2
-    },
-    {
-      "id": "soc-instagram",
-      "href": "https://www.instagram.com/_rakibul_hasan_shuvo_/",
-      "label": "Instagram",
-      "handle": "@_rakibul_hasan_shuvo_",
-      "enabled": true,
-      "iconKey": "instagram",
-      "sortOrder": 3
-    },
-    {
-      "id": "soc-email",
-      "href": "mailto:rakibulhasanshuvo206@gmail.com",
-      "label": "Email Dispatch",
-      "handle": "rakibulhasanshuvo206",
-      "enabled": true,
-      "iconKey": "email",
-      "sortOrder": 4
-    }
-  ],
-  "messages": [
-    {
-      "id": "msg-1788034889527-uq3m6",
-      "name": "Raha",
-      "email": "raha@gmail.com",
-      "isRead": true,
-      "message": "Hlw Shuvo",
-      "subject": "Web Application",
-      "createdAt": "2026-08-29T20:21:29.527Z",
-      "isArchived": false
-    }
-  ],
   "projects": [
     {
       "id": "velora-wear",
@@ -1157,98 +867,31 @@
       "futureImprovements": "• Integrate online payment gateways such as Stripe, SSLCommerz, or bKash.\n• Introduce customer reviews and food ratings with photo attachments.\n• Real-time delivery driver tracking with GPS and live map updates.\n• Kitchen Order Ticket (KOT) automated printer integration."
     }
   ],
-  "sections": [
+  "experience": [
     {
-      "id": "sec-hero",
-      "name": "Hero Section",
-      "enabled": true,
-      "sectionId": "hero-top",
-      "sortOrder": 1
-    },
-    {
-      "id": "sec-pillars",
-      "name": "Core Pillars / Services",
-      "enabled": true,
-      "sectionId": "pillars",
-      "sortOrder": 2
-    },
-    {
-      "id": "sec-marquee",
-      "name": "Tech Skills Velocity Marquee",
-      "enabled": true,
-      "sectionId": "skills-marquee",
-      "sortOrder": 3
-    },
-    {
-      "id": "sec-github",
-      "name": "GitHub Live Telemetry",
-      "enabled": true,
-      "sectionId": "github-activity",
-      "sortOrder": 4
-    },
-    {
-      "id": "sec-projects",
-      "name": "Featured Projects Preview",
-      "enabled": true,
-      "sectionId": "projects-preview",
-      "sortOrder": 5
-    },
-    {
-      "id": "sec-footer",
-      "name": "Footer Transmission CTA",
-      "enabled": true,
-      "sectionId": "footer-cta",
-      "sortOrder": 6
-    }
-  ],
-  "services": [
-    {
-      "id": "develop",
-      "num": "01",
-      "code": "DEV",
-      "title": "DEVELOP",
-      "cardTilt": "-rotate-[0.8deg]",
-      "iconName": "Code",
+      "id": "exp-1",
+      "company": "Independent Software Consultant",
+      "location": "Remote",
+      "position": "Full Stack Engineer & Software Architect",
       "published": true,
       "sortOrder": 1,
-      "tapeAngle": "-rotate-1",
-      "description": "Building responsive and interactive web applications."
-    },
-    {
-      "id": "integrate",
-      "num": "02",
-      "code": "INT",
-      "title": "INTEGRATE",
-      "cardTilt": "rotate-[0.9deg]",
-      "iconName": "Share2",
-      "published": true,
-      "sortOrder": 2,
-      "tapeAngle": "rotate-2",
-      "description": "Integrating third-party services and building powerful APIs."
-    },
-    {
-      "id": "optimize",
-      "num": "03",
-      "code": "OPT",
-      "title": "OPTIMIZE",
-      "cardTilt": "-rotate-[0.7deg]",
-      "iconName": "Zap",
-      "published": true,
-      "sortOrder": 3,
-      "tapeAngle": "-rotate-2",
-      "description": "Writing clean, efficient and scalable code for performance."
-    },
-    {
-      "id": "deploy",
-      "num": "04",
-      "code": "DEP",
-      "title": "DEPLOY",
-      "cardTilt": "rotate-[1deg]",
-      "iconName": "Cloud",
-      "published": true,
-      "sortOrder": 4,
-      "tapeAngle": "rotate-1",
-      "description": "Deploying applications to the cloud with CI/CD pipelines."
+      "startDate": "2023-01",
+      "description": "Building production-grade web applications, microservices, and design systems for clients worldwide.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Tailwind CSS"
+      ],
+      "employmentType": "Freelance",
+      "currentlyWorking": true,
+      "responsibilities": [
+        "Architecting full-stack web applications using Next.js 15, TypeScript, Node.js, and PostgreSQL",
+        "Designing responsive frontend interfaces with sub-second page loads and 100% Lighthouse scores",
+        "Implementing secure REST APIs, role-based authorization, and real-time WebSocket communication"
+      ]
     }
   ],
   "education": [
@@ -1306,83 +949,6 @@
       "description": "Outstanding academic performance",
       "institution": "Komarpur Chowmatha High School, Gaibandha",
       "currentlyStudying": false
-    }
-  ],
-  "experience": [
-    {
-      "id": "exp-1",
-      "company": "Independent Software Consultant",
-      "location": "Remote",
-      "position": "Full Stack Engineer & Software Architect",
-      "published": true,
-      "sortOrder": 1,
-      "startDate": "2023-01",
-      "description": "Building production-grade web applications, microservices, and design systems for clients worldwide.",
-      "technologies": [
-        "Next.js",
-        "TypeScript",
-        "React",
-        "Node.js",
-        "PostgreSQL",
-        "Tailwind CSS"
-      ],
-      "employmentType": "Freelance",
-      "currentlyWorking": true,
-      "responsibilities": [
-        "Architecting full-stack web applications using Next.js 15, TypeScript, Node.js, and PostgreSQL",
-        "Designing responsive frontend interfaces with sub-second page loads and 100% Lighthouse scores",
-        "Implementing secure REST APIs, role-based authorization, and real-time WebSocket communication"
-      ]
-    }
-  ],
-  "navigation": [
-    {
-      "id": "nav-home",
-      "label": "01. HOME",
-      "enabled": true,
-      "sectionId": "home",
-      "sortOrder": 1
-    },
-    {
-      "id": "nav-about",
-      "label": "02. ABOUT",
-      "enabled": true,
-      "sectionId": "about",
-      "sortOrder": 2
-    },
-    {
-      "id": "nav-projects",
-      "label": "03. PROJECTS",
-      "enabled": true,
-      "sectionId": "projects",
-      "sortOrder": 3
-    },
-    {
-      "id": "nav-blogs",
-      "label": "04. ARTICLES",
-      "enabled": true,
-      "sectionId": "blogs",
-      "sortOrder": 4
-    },
-    {
-      "id": "nav-contact",
-      "label": "05. CONTACT",
-      "enabled": true,
-      "sectionId": "contact",
-      "sortOrder": 5
-    }
-  ],
-  "lastUpdated": "2026-09-01T19:06:54.378Z",
-  "testimonials": [
-    {
-      "id": "test-1",
-      "name": "Alex Vance",
-      "role": "CTO",
-      "text": "Rakibul delivered an exceptional SaaS platform with incredible performance and clean, maintainable architecture. Highly recommended.",
-      "rating": 5,
-      "company": "Nexus Labs",
-      "published": true,
-      "sortOrder": 1
     }
   ],
   "certifications": [
@@ -1614,30 +1180,541 @@
       "sortOrder": 8
     }
   ],
-  "skillCategories": [
+  "testimonials": [
     {
-      "id": "languages",
-      "title": "Core Languages & CS",
-      "sortOrder": 1,
-      "badgeColorClass": "text-[#B8860B] bg-[#B8860B]/10 border-[#B8860B]/25"
-    },
-    {
-      "id": "frontend",
-      "title": "Frontend Architecture",
-      "sortOrder": 2,
-      "badgeColorClass": "text-[#2563EB] bg-[#2563EB]/10 border-[#2563EB]/25"
-    },
-    {
-      "id": "backend",
-      "title": "Backend & Systems",
-      "sortOrder": 3,
-      "badgeColorClass": "text-[#16A34A] bg-[#16A34A]/10 border-[#16A34A]/25"
-    },
-    {
-      "id": "database_ai",
-      "title": "Databases & AI Tooling",
-      "sortOrder": 4,
-      "badgeColorClass": "text-[#9333EA] bg-[#9333EA]/10 border-[#9333EA]/25"
+      "id": "test-1",
+      "name": "Alex Vance",
+      "role": "CTO",
+      "text": "Rakibul delivered an exceptional SaaS platform with incredible performance and clean, maintainable architecture. Highly recommended.",
+      "rating": 5,
+      "company": "Nexus Labs",
+      "published": true,
+      "sortOrder": 1
     }
-  ]
+  ],
+  "services": [
+    {
+      "id": "develop",
+      "num": "01",
+      "code": "DEV",
+      "title": "DEVELOP",
+      "cardTilt": "-rotate-[0.8deg]",
+      "iconName": "Code",
+      "published": true,
+      "sortOrder": 1,
+      "tapeAngle": "-rotate-1",
+      "description": "Building responsive and interactive web applications."
+    },
+    {
+      "id": "integrate",
+      "num": "02",
+      "code": "INT",
+      "title": "INTEGRATE",
+      "cardTilt": "rotate-[0.9deg]",
+      "iconName": "Share2",
+      "published": true,
+      "sortOrder": 2,
+      "tapeAngle": "rotate-2",
+      "description": "Integrating third-party services and building powerful APIs."
+    },
+    {
+      "id": "optimize",
+      "num": "03",
+      "code": "OPT",
+      "title": "OPTIMIZE",
+      "cardTilt": "-rotate-[0.7deg]",
+      "iconName": "Zap",
+      "published": true,
+      "sortOrder": 3,
+      "tapeAngle": "-rotate-2",
+      "description": "Writing clean, efficient and scalable code for performance."
+    },
+    {
+      "id": "deploy",
+      "num": "04",
+      "code": "DEP",
+      "title": "DEPLOY",
+      "cardTilt": "rotate-[1deg]",
+      "iconName": "Cloud",
+      "published": true,
+      "sortOrder": 4,
+      "tapeAngle": "rotate-1",
+      "description": "Deploying applications to the cloud with CI/CD pipelines."
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog-1788555332826",
+      "slug": "is-linux-really-an-operating-system",
+      "tags": [
+        "DevOps",
+        "Linux",
+        "Docker",
+        "Distribution"
+      ],
+      "title": "লিনাক্স কি সত্যিই একটি অপারেটিং সিস্টেম? আসল সত্যিটা জেনে নিন",
+      "author": "MD. Rakibul Hasan",
+      "content": "# লিনাক্স কি সত্যিই একটি অপারেটিং সিস্টেম? 🤔\n\n\nআমরা প্রায় সবাই দৈনন্দিন কথাবার্তায় \"লিনাক্স\" শব্দটাকে সরাসরি একটি অপারেটিং সিস্টেমের নাম হিসেবে ব্যবহার করি। যেমন — \"আমি লিনাক্স ইউজ করি\" বললে আমরা বুঝি উবুন্টু, ফেডোরা বা এই জাতীয় কোনো সিস্টেমের কথা। কিন্তু টেকনিক্যালি ভাষায় বললে এই ধারণাটা পুরোপুরি সঠিক নয়। আসুন লাইনে লাইনে বিষয়টা বুঝি।\n\n---\n\n## লিনাক্স আসলে কী?\n\n**লিনাক্স একটি অপারেটিং সিস্টেম নয় — এটি একটি \"কার্নেল\" (Kernel)।**\n\nকার্নেল হলো একটি অপারেটিং সিস্টেমের সবচেয়ে গুরুত্বপূর্ণ ও কেন্দ্রীয় অংশ, যেটা কম্পিউটারের হার্ডওয়্যার (যেমন প্রসেসর, র‍্যাম, স্টোরেজ) এবং সফটওয়্যারের মধ্যে সেতুবন্ধনের কাজ করে। সহজ ভাষায় বললে, আপনি যখন কোনো প্রোগ্রাম চালান, প্রোগ্রামটি সরাসরি হার্ডওয়্যারের সাথে কথা বলে না — কার্নেল মাঝখানে থেকে সেই যোগাযোগ পরিচালনা করে। মেমরি ম্যানেজমেন্ট, প্রসেস শিডিউলিং, ডিভাইস ড্রাইভার পরিচালনা — এসব কাজই কার্নেলের দায়িত্ব।\n\n**লিনাক্স কার্নেলের ইতিহাস:**\n১৯৯১ সালে ফিনল্যান্ডের একজন কম্পিউটার সায়েন্সের ছাত্র **লিনাস টরভাল্ডস (Linus Torvalds)** এই কার্নেলটি তৈরি করেন। এটি সম্পূর্ণ ফ্রি এবং ওপেন সোর্স, অর্থাৎ যে কেউ এর সোর্স কোড দেখতে, পরিবর্তন করতে এবং নিজের প্রয়োজন অনুযায়ী ব্যবহার করতে পারে। এই ওপেন সোর্স স্বভাবের কারণেই আজ শত শত ডিস্ট্রিবিউশন তৈরি সম্ভব হয়েছে।\n\n---\n\n## তাহলে উবুন্টু, ডেবিয়ান, রেড হ্যাট — এগুলো কী?\n\nএই নামগুলো আসলে **লিনাক্স ডিস্ট্রিবিউশন (Linux Distribution)** বা সংক্ষেপে **\"ডিস্ট্রো\" (Distro)**। একটা ডিস্ট্রো হলো লিনাক্স কার্নেলের উপর ভিত্তি করে তৈরি একটি সম্পূর্ণ, ব্যবহারযোগ্য অপারেটিং সিস্টেম। শুধু কার্নেল দিয়ে আপনি কম্পিউটার চালাতে পারবেন না — এর সাথে আরও অনেক কিছু যোগ করতে হয়, যাতে সাধারণ ইউজার বা ডেভেলপার আসলে কাজ করতে পারে।\n\nএকটি পূর্ণাঙ্গ ডিস্ট্রিবিউশন তৈরি করতে লিনাক্স কার্নেলের সাথে যে গুরুত্বপূর্ণ উপাদানগুলো যুক্ত করতে হয়, তা নিচে বিস্তারিত ব্যাখ্যা করা হলো:\n\n### ১. জিএনইউ ইউটিলিটিজ (GNU Utilities)\n\nএগুলো হলো ছোট ছোট কমান্ড-লাইন টুলসের একটি সংগ্রহ, যেমন `ls`, `cp`, `mv`, `grep`, `bash` শেল ইত্যাদি। এগুলো ছাড়া কার্নেলের সাথে ইউজার কোনোভাবেই ইন্টারঅ্যাক্ট করতে পারবে না। এই কারণেই অনেকে লিনাক্সকে \"GNU/Linux\" নামেও ডাকেন, কারণ GNU প্রজেক্টের টুলস ছাড়া শুধু কার্নেল দিয়ে ব্যবহারযোগ্য সিস্টেম হয় না।\n\n### ২. প্যাকেজ ম্যানেজার (Package Manager)\n\nসফটওয়্যার ইনস্টল, আপডেট এবং আনইনস্টল করার জন্য প্রতিটি ডিস্ট্রোর নিজস্ব প্যাকেজ ম্যানেজার থাকে। যেমন:\n\n- **APT** — ডেবিয়ান/উবুন্টু ভিত্তিক সিস্টেমে\n- **YUM/DNF** — রেড হ্যাট/ফেডোরা ভিত্তিক সিস্টেমে\n- **APK** — অ্যালপাইন লিনাক্সে\n- **Pacman** — আর্চ লিনাক্সে\n\nএই টুলগুলো সফটওয়্যারের ডিপেন্ডেন্সি ম্যানেজ করে, ফলে আপনাকে ম্যানুয়ালি সব লাইব্রেরি খুঁজে ইনস্টল করতে হয় না।\n\n### ৩. ইনিট সিস্টেম (Init System)\n\nকম্পিউটার বুট হওয়ার সময় সবচেয়ে প্রথম যে প্রসেসটি চালু হয় এবং বাকি সব সার্ভিস ও প্রসেস শুরু করার দায়িত্ব নেয়, সেটাই ইনিট সিস্টেম। আধুনিক বেশিরভাগ ডিস্ট্রোতে **systemd** ব্যবহৃত হয়, তবে আগে **SysVinit** বা **Upstart**-এর মতো সিস্টেমও ব্যবহৃত হতো।\n\n### ৪. ডেস্কটপ এনভায়রনমেন্ট (Desktop Environment)\n\nএটি হলো গ্রাফিক্যাল ইউজার ইন্টারফেস (GUI) — উইন্ডো, আইকন, টাস্কবার, ফাইল ম্যানেজার ইত্যাদি যা দিয়ে সাধারণ ইউজার মাউস-কিবোর্ড দিয়ে সহজে কাজ করতে পারে। যেমন GNOME, KDE Plasma, XFCE ইত্যাদি। তবে সার্ভার ডিস্ট্রো (যেমন সার্ভারের জন্য ব্যবহৃত Alpine বা Ubuntu Server) সাধারণত কোনো ডেস্কটপ এনভায়রনমেন্ট ছাড়াই কমান্ড-লাইন ভিত্তিক হয়।\n\n### ৫. অন্যান্য প্রয়োজনীয় কনফিগারেশন ও টুলস\n\nএর মধ্যে থাকে নেটওয়ার্ক কনফিগারেশন, সিকিউরিটি টুলস, লাইব্রেরি (যেমন glibc), ফাইল সিস্টেম সাপোর্ট এবং ডিস্ট্রো-স্পেসিফিক কাস্টমাইজেশন — যা মিলিয়ে একটি সম্পূর্ণ, স্থিতিশীল অপারেটিং সিস্টেম তৈরি হয়।\n\n---\n\n## বেইজ vs ডিরাইভড ডিস্ট্রিবিউশন\n\nলিনাক্স ডিস্ট্রোগুলোর মধ্যে একটা পারিবারিক সম্পর্ক আছে — কিছু ডিস্ট্রো **বেইজ (Base)** হিসেবে কাজ করে, আর কিছু সেই বেইজের উপর ভিত্তি করে তৈরি **ডিরাইভড (Derived)** সিস্টেম।\n\n- **ডেবিয়ান (Debian)** একটি অত্যন্ত স্টেবল ও পুরনো বেইজ সিস্টেম, যেটা নিজে একেবারে গোড়া থেকে তৈরি (independently built)।\n- এই ডেবিয়ানকে ভিত্তি করেই তৈরি হয়েছে **উবুন্টু (Ubuntu)** — যেটা ডেবিয়ানের প্যাকেজ সিস্টেম ও কাঠামো ব্যবহার করে কিন্তু নিজস্ব কাস্টমাইজেশন, আপডেট সাইকেল ও ইউজার-ফ্রেন্ডলি ফিচার যোগ করেছে।\n- আবার উবুন্টুকে বেইজ ধরে তৈরি হয়েছে **লিনাক্স মিন্ট (Linux Mint)** এবং **পপ ওএস (Pop!_OS)**এর মতো ডিরাইভড ডিস্ট্রো, যেগুলো উবুন্টুর উপর নিজস্ব থিম, ডেস্কটপ এনভায়রনমেন্ট বা টুলস যোগ করে ভিন্ন অভিজ্ঞতা দেয়।\n\nএই স্তরবিন্যাস (hierarchy) বোঝাটা জরুরি, কারণ এতে বোঝা যায় কেন বিভিন্ন ডিস্ট্রোর কমান্ড ও প্যাকেজ ম্যানেজার প্রায় একই রকম আচরণ করে — কারণ তারা একই পরিবারের সদস্য।\n\n---\n\n## ডকার (Docker) ও ডেভঅপস (DevOps)-এর সাথে লিনাক্সের সম্পর্ক\n\nডকার ইঞ্জিন মূলত **লিনাক্স কার্নেলের নিজস্ব ফিচারের উপর নির্ভর করে চলে** — বিশেষত `namespaces` এবং `cgroups` নামের কার্নেল ফিচার ব্যবহার করে কন্টেইনার আইসোলেশন তৈরি হয়। এই কারণেই কন্টেইনার টেকনোলজির মূল ভিত্তিই লিনাক্স।\n\nমজার বিষয় হলো, যদি আপনার হোস্ট অপারেটিং সিস্টেম **উইন্ডোজ** বা **ম্যাক ওএস** হয়, তাহলেও ডকার সরাসরি চলতে পারে না — কারণ এই OS-গুলোর নিজস্ব কার্নেল লিনাক্স নয়। তাই ব্যাকগ্রাউন্ডে একটি হালকা **ভার্চুয়াল মেশিন (VM)** তৈরি করা হয়, যার ভেতরে একটি লিনাক্স কার্নেল রান করানো হয়, এবং সেই ভার্চুয়াল লিনাক্স কার্নেলের উপরই আসলে ডকার ইঞ্জিন কাজ করে।\n\nএই কারণেই যারা DevOps শিখতে চান, ডকারফাইল লিখতে চান বা ডকার কম্পোজ ব্যবহার করতে চান, তাদের জন্য **লিনাক্স আর্কিটেকচার সম্পর্কে গভীর ধারণা থাকাটা অত্যন্ত গুরুত্বপূর্ণ**। কন্টেইনার, ইমেজ, ভলিউম, নেটওয়ার্কিং — এসব কনসেপ্টের পেছনের মেকানিজম বুঝতে হলে লিনাক্সের বেসিক জ্ঞান ছাড়া গতি নেই।\n\n---\n\n## সংক্ষেপে সারমর্ম\n\n| বিষয় | ব্যাখ্যা |\n| --- | --- |\n| লিনাক্স | একটি কার্নেল, সম্পূর্ণ OS নয় |\n| স্রষ্টা | লিনাস টরভাল্ডস (১৯৯১) |\n| ডিস্ট্রো | কার্নেল + GNU টুলস + প্যাকেজ ম্যানেজার + ইনিট সিস্টেম + ডেস্কটপ এনভায়রনমেন্ট |\n| বেইজ সিস্টেম | ডেবিয়ান, রেড হ্যাট, আর্চ ইত্যাদি |\n| ডিরাইভড সিস্টেম | উবুন্টু (ডেবিয়ান থেকে), লিনাক্স মিন্ট (উবুন্টু থেকে) |\n| ডকারের সম্পর্ক | লিনাক্স কার্নেলের namespaces ও cgroups ফিচারের উপর নির্ভরশীল |",
+      "excerpt": "আমরা প্রায় সবাই লিনাক্সকে সরাসরি একটি অপারেটিং সিস্টেম মনে করি, কিন্তু টেকনিক্যালি এটি আসলে একটি কার্নেল। এই আর্টিকেলে জানুন লিনাক্স কার্নেল, ডিস্ট্রিবিউশন (উবুন্টু, ডেবিয়ান, রেড হ্যাট), বেইজ ও ডিরাইভড সিস্টেমের সম্পর্ক এবং ডকার-DevOps এর সাথে লিনাক্সের গভীর সংযোগ সম্পর্কে বিস্তারিত।",
+      "category": "DevOps",
+      "featured": false,
+      "seoTitle": "লিনাক্স কি সত্যিই একটি অপারেটিং সিস্টেম? আসল সত্যিটা জেনে নিন",
+      "published": true,
+      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788555303/portfolio/media/ChatGPT_Image_Sep_5__2026__02_37_18_AM_1788555303212.png",
+      "publishedAt": "2026-09-04T20:53:12.720Z",
+      "seoDescription": "আমরা প্রায় সবাই লিনাক্সকে সরাসরি একটি অপারেটিং সিস্টেম মনে করি, কিন্তু টেকনিক্যালি এটি আসলে একটি কার্নেল। এই আর্টিকেলে জানুন লিনাক্স কার্নেল, ডিস্ট্রিবিউশন (উবুন্টু, ডেবিয়ান, রেড হ্যাট), বেইজ ও ডিরাইভড সিস্টেমের সম্পর্ক এবং ডকার-DevOps এর সাথে লিনাক্সের গভীর সংযোগ সম্পর্কে বিস্তারিত।"
+    },
+    {
+      "id": "blog-1788459169781",
+      "slug": "docker-tool-docker-ecosystem-mechanism",
+      "tags": [
+        "Docker",
+        "DevOps",
+        "Containerization",
+        "Docker Ecosystem",
+        "Docker Engine",
+        "Containerd",
+        "Runc"
+      ],
+      "title": "Docker কি শুধুই একটি Tool? জানুন Docker Ecosystem ও এর ভিতরের পুরো Mechanism",
+      "author": "MD. Rakibul Hasan",
+      "content": "# 🚀 ডকার (Docker) কি শুধুই একটি সাধারণ টুলস বা সফটওয়্যার?\n\nঅনেকেই মনে করেন ডকার হলো একটি সাধারণ অ্যাপ্লিকেশন বা সফটওয়্যার। কিন্তু সত্যি বলতে, এটি মোটেও কোনো একক টুলস বা সফটওয়্যার নয়! ডকার হলো একটি সম্পূর্ণ **প্ল্যাটফর্ম** বা **ইকোসিস্টেম (Ecosystem)**।\n\nতাহলে ডকারের ক্ষেত্রে \"ইকোসিস্টেম\" বলতে আসলে কী বোঝায়?\n\nযেমন বনের একটি খাদ্য শৃঙ্খল বা ইকোসিস্টেমে বিভিন্ন উপাদান (যেমন: কেঁচো ➔ হাঁস ➔ সাপ ➔ বেজি ➔ ঈগল) একে অপরের সাথে যুক্ত হয়ে একটি সুন্দর চেইন বা শৃঙ্খল তৈরি করে, ঠিক তেমনি ডকারের ক্ষেত্রেও একাধিক উপাদান মিলে একটি চমৎকার টেকনোলজিক্যাল চেইন তৈরি করে। আর টেকনোলজির ভাষায় সব উপাদান একসাথে মিলে যখন কাজ করে, তখন আমরা একে একটি **প্ল্যাটফর্ম** বলি।\n\nআসুন এই চমৎকার ডকার ইকোসিস্টেমের ভেতরের মূল ডটগুলো কানেক্ট (Connect the Dots) করি:\n\n১. **ডকার ক্লায়েন্ট (Docker Client / CLI):** এটি ডকার ইকোসিস্টেমের একটি গুরুত্বপূর্ণ অংশ, যেখানে আমরা আমাদের কমান্ডগুলো লিখি (যেমন: **`docker run hello-world`**)। \n\n২. **ডকার ইঞ্জিন (Docker Engine / Daemon):** এর ভেতরে থাকে **`dockerd`** নামের একটি ব্যাকগ্রাউন্ড সার্ভিস, যা সর্বক্ষণ সচল থাকে এবং ক্লায়েন্টের রিকোয়েস্টগুলো রিসিভ ও হ্যান্ডেল করে। \n\n৩. **ডকার ডেস্কটপ (Docker Desktop):** আপনি যদি ম্যাক বা উইন্ডোজ অপারেটিং সিস্টেম ব্যবহার করেন, তবে এটি একটি ভার্চুয়াল মেশিন (VM) তৈরি করে একটি লিনাক্স কার্নেল প্রদান করে, যার ওপর ডকার ইঞ্জিন কাজ করতে পারে। \n\n৪. **ডকার ইমেজ (Docker Image):** এটি মূলত একটি রানিং কন্টেইনারের স্ন্যাপশট বা স্ক্রিনশট, যা থেকে পরবর্তীতে আবার নতুন কন্টেইনার তৈরি করা যায়। \n\n৫. **ডকার হাব (Docker Hub):** এটি হলো ডকার ইমেজের একটি বিশাল গ্লোবাল ডাটাবেজ বা ওয়েবসাইট, যেখানে সব ধরণের সফটওয়্যারের ইমেজ (যেমন: Ubuntu, Redis, Go, Python, PostgreSQL) সংরক্ষিত থাকে। \n\n৬. **ডকার কম্পোজ (Docker Compose):** মাল্টি-কন্টেইনার অ্যাপ্লিকেশন রান করার জন্য এটি ব্যবহৃত হয় (যা নিয়ে সামনে বিস্তারিত আলোচনা করা হবে)।\n\n---\n\n⚙️ **`docker run hello-world` কমান্ড দিলে ব্যাকগ্রাউন্ড চেইনে ঠিক কী ঘটে?**\n\nযখন আমরা এই কমান্ডটি রান করি, তখন ডকার ইকোসিস্টেমের চেইনটি যেভাবে কাজ করে:\n\n1. **রিকোয়েস্ট পাঠানো:** ডকার সিএলআই (Client) থেকে রিকোয়েস্টটি যায় ব্যাকগ্রাউন্ড সার্ভিস **Docker Daemon (dockerd)**এর কাছে।\n2. **কন্টেইনার ডি (containerd)-কে নির্দেশ:** dockerd নির্দেশ দেয় হাই-লেভেল কন্টেইনার রানটাইম **containerd** কে। containerd প্রথমে চেক করে দেখে যে হ্যালো-ওয়ার্ল্ড ইমেজটি লোকাল কম্পিউটারে ক্যাশ করা আছে কিনা।\n3. **হাব থেকে ইমেজ পুল (Pull):** যদি লোকাল ক্যাশে ইমেজটি না থাকে (যেমন প্রথমবার রান করার সময়), তবে containerd সরাসরি **Docker Hub** থেকে ইমেজটি ডাউনলোড (pull) করে নিজের কাছে স্টোর বা ক্যাশ করে নেয়।\n4. **কার্নেল রিসোর্স অ্যালোকেশন ও রানসি (runc):** ইমেজ প্রস্তুত হলে containerd বলে লো-লেভেল কন্টেইনার রানটাইম **runc** কে কাজ শুরু করতে। runc তখন সরাসরি লিনাক্স কার্নেলের কাছে গিয়ে দুটি গুরুত্বপূর্ণ কাজ করে:\n    - **Namespace (নেমস্পেস):** ব্যবহার করে একটি সম্পূর্ণ আলাদা এবং আইসোলেটেড ওয়ার্ল্ড (কন্টেইনার) তৈরি করে।\n    - **Control Groups (cgroups):** দিয়ে কন্টেইনারের জন্য হার্ডডিস্ক, সিপিইউ (CPU), এবং র‍্যাম (RAM)-এর সর্বোচ্চ ব্যবহার সীমাবদ্ধ বা লিমিট করে দেয়।\n5. **আউটপুট প্রদর্শন:** কার্নেল একটি আলাদা পৃথিবী বা কন্টেইনার তৈরি করে প্রসেসটি রান করে। সেই হ্যালো-ওয়ার্ল্ড প্রসেসটির রেসপন্স আবার এই চেইনের মাধ্যমে ফিরে আসে ডকার ক্লায়েন্টে এবং আমাদের স্ক্রিনে ভেসে ওঠে \"Hello from Docker!\"।\n\nদ্বিতীয়বার যখন আপনি একই কমান্ড রান করবেন, তখন কিন্তু containerd আর ডকার হাবে যাবে না। লোকাল ক্যাশ থেকে সরাসরি রানসিকে বলে নতুন কন্টেইনার তৈরি করে ফেলবে!",
+      "excerpt": "Docker শুধু একটি সাধারণ সফটওয়্যার বা টুল নয়—এটি একটি সম্পূর্ণ Container Ecosystem। এই আর্টিকেলে Docker Client, Docker Engine, Docker Desktop, Docker Image, Docker Hub এবং Docker Compose কীভাবে একসাথে কাজ করে তা সহজভাবে ব্যাখ্যা করা হয়েছে। পাশাপাশি docker run hello-world কমান্ড চালানোর পর Docker CLI থেকে dockerd, containerd, runc এবং Linux Kernel পর্যন্ত ব্যাকগ্রাউন্ডে কী ঘটে, Namespace ও cgroups কীভাবে Container তৈরি ও isolate করে—সেই পুরো process-টি Connect the Dots পদ্ধতিতে তুলে ধরা হয়েছে।",
+      "category": "DevOps",
+      "featured": false,
+      "seoTitle": "Docker কি শুধুই একটি Tool? জানুন Docker Ecosystem ও এর ভিতরের পুরো Mechanism",
+      "published": true,
+      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788459130/portfolio/media/ChatGPT_Image_Sep_3__2026__04_44_06_PM_1788459130590.png",
+      "publishedAt": "2026-09-03T18:10:46.891Z",
+      "seoDescription": "Docker শুধু একটি সাধারণ সফটওয়্যার বা টুল নয়—এটি একটি সম্পূর্ণ Container Ecosystem। এই আর্টিকেলে Docker Client, Docker Engine, Docker Desktop, Docker Image, Docker Hub এবং Docker Compose কীভাবে একসাথে কাজ করে তা সহজভাবে ব্যাখ্যা করা হয়েছে। পাশাপাশি docker run hello-world কমান্ড চালানোর পর Docker CLI থেকে dockerd, containerd, runc এবং Linux Kernel পর্যন্ত ব্যাকগ্রাউন্ডে কী ঘটে, Namespace ও cgroups কীভাবে Container তৈরি ও isolate করে—সেই পুরো process-টি Connect the Dots পদ্ধতিতে তুলে ধরা হয়েছে।"
+    },
+    {
+      "id": "blog-1788375549417",
+      "slug": "docker-engine-how-it-works",
+      "tags": [
+        "DockerEngine",
+        "Docker",
+        "DevOps",
+        "Containerization",
+        "SoftwareEngineering",
+        "Linux"
+      ],
+      "title": "ডকার ইঞ্জিন (Docker Engine) পর্দার আড়ালে কীভাবে কাজ করে?",
+      "author": "MD. Rakibul Hasan",
+      "content": "🐳 **ডকার ইঞ্জিন (Docker Engine) পর্দার আড়ালে কীভাবে কাজ করে?**\n\nআমরা যারা সফটওয়্যার ডেভেলপমেন্ট বা ডেভঅপ্স (DevOps) নিয়ে কাজ করি, তারা প্রায় প্রতিদিনই কন্টেইনার রান করার জন্য ডকার ব্যবহার করি। টার্মিনালে **`docker run`** লিখে এন্টার চাপলেই চোখের পলকে কন্টেইনার রেডি হয়ে যায়! কিন্তু কখনো কি ভেবে দেখেছেন, এই কমান্ড দেওয়ার পর ডকার ইঞ্জিনের ভেতরে ঠিক কী ঘটে?\n\nচলুন একদম সহজ বাংলায় ডকার ইঞ্জিনের আর্কিটেকচার এবং এর পেছনের ম্যাজিকাল মেকানিজমটি গভীরভাবে বুঝে নেওয়া যাক! 🚀\n\n**⚙️ ডকার সিএলআই (CLI) এবং ডকার ইঞ্জিন কিন্তু আলাদা!**\n\nঅনেকেরই ধারণা ডকার একটি একক সফটওয়্যার। কিন্তু বাস্তবে, আপনার টার্মিনাল বা কমান্ড লাইনে থাকা **Docker CLI** এবং ব্যাকগ্রাউন্ডে চলা **Docker Engine** দুটি সম্পূর্ণ আলাদা অংশ। আপনি যখন টার্মিনালে কোনো কমান্ড লেখেন, তখন Docker CLI একটি **API Request** তৈরি করে ডকার ইঞ্জিনের কাছে পাঠায়। অর্থাৎ, এদের মধ্যকার যোগাযোগটি ঘটে সম্পূর্ণ এপিআই (API)-এর মাধ্যমে।\n\n**🧩 ডকার ইঞ্জিনের প্রধান ৩টি স্তম্ভ**\n\nডকার ইঞ্জিন মূলত ৩টি মূল কম্পোনেন্টের সমন্বয়ে একটি টিম হিসেবে কাজ করে:\n\n1. **Docker Daemon (dockerd) – ব্যাকগ্রাউন্ডের অভিভাবক (Guardian) 🛡️**\n    - এটি একটি ব্যাকগ্রাউন্ড সার্ভিস যা কম্পিউটারে সাইলেন্টলি রান হতে থাকে এবং ব্যবহারকারীর রিকোয়েস্ট শোনার জন্য অপেক্ষা করে।\n    - এটিকে ডকারের \"গার্ডিয়ান\" বা অভিভাবক বলা যায়, কারণ এটি পুরো ডকার সিস্টেমের কমান্ড গ্রহণ ও সমন্বয়ের কাজটি অত্যন্ত নিখুঁতভাবে পরিচালনা করে।\n2. **containerd – হাই-লেভেল রানটাইম (High-level Container Runtime) 📦**\n    - এটি কন্টেইনারের জীবনচক্র বা লাইফ সাইকেল (Lifecycle) এবং ইমেজ ম্যানেজমেন্টের দায়িত্বে থাকে।\n    - ইমেজ ডাউনলোড (Pull) করা, কন্টেইনারের স্টোরেজ ম্যানেজ করা এবং কন্টেইনার কখন স্টার্ট বা স্টপ হবে—তার তদারকি করাই এর কাজ।\n3. **runC – লো-লেভেল রানটাইম (Low-level Container Runtime) 🛠️**\n    - এটি অত্যন্ত গুরুত্বপূর্ণ এবং ডকারের একদম ভেতরের অংশ, যা সরাসরি **লিনাক্স কার্নেল (Linux Kernel)**এর সাথে কথা বলে।\n    - লিনাক্স কার্নেলের দুটি জাদুকরী ফিচার—**Namespaces** (কন্টেইনারের সিকিউরিটি ও আইসোলেশন বা আলাদা পরিবেশ তৈরির জন্য) এবং **Control Groups (cgroups)** (র‍্যাম, সিপিইউ বা নেটওয়ার্কের রিসোর্স লিমিট সেট করার জন্য) ব্যবহার করে কন্টেইনার তৈরি করার মূল কাজটি করে এই **`runC`**।\n\n**🔄 `docker run hello-world` দিলে পর্দার আড়ালে কী ঘটে?**\n\nচলুন পুরো চেইন অফ কমান্ড বা রিকোয়েস্টের ফ্লো-টি একবার দেখে নিই:\n\n1. 💻 **কমান্ড ইনপুট:** আপনি যখন **`docker run hello-world`** কমান্ড দেন, তখন **Docker CLI** এটিকে একটি REST API রিকোয়েস্টে রূপান্তর করে ব্যাকগ্রাউন্ডে থাকা **Docker Daemon (dockerd)**এর কাছে পাঠায়।\n2. 📨 **অর্ডার পাস:** ডকার ডিমন রিকোয়েস্টটি পেয়ে নিজে কন্টেইনার তৈরি করতে যায় না। সে দায়িত্বটি হস্তান্তর করে হাই-লেভেল রানটাইম **containerd**এর কাছে।\n3. 🔎 **লাইফ সাইকেল ম্যানেজমেন্ট:** **`containerd`** কন্টেইনারের প্রয়োজনীয় ইমেজ ও স্টোরেজ রেডি করে কন্টেইনার চালু করার জন্য লো-লেভেল রানটাইম **runC**কে নির্দেশ দেয়।\n4. 🏗️ **কার্নেলে কন্টেইনার তৈরি:** **`runC`** সরাসরি অপারেটিং সিস্টেম কার্নেলের লিনাক্স **Namespaces** এবং **Control Groups** ব্যবহার করে একটি সুরক্ষিত ও আলাদা পরিবেশ (কন্টেইনার) তৈরি করে কন্টেইনারটি রান করায়।\n5. 📢 **আউটপুট প্রদর্শন:** কন্টেইনারটি সাকসেসফুলি রান করার পর স্ক্রিনে যে আউটপুট ভেসে ওঠে, তা এই পুরো চেইনের উল্টো পথ ধরে আপনার টার্মিনালে এসে পৌঁছায়।",
+      "excerpt": "টার্মিনালে শুধু docker run লিখলেই কীভাবে একটি কন্টেইনার তৈরি ও রান হয়ে যায়? এই লেখায় Docker CLI, Docker Daemon (dockerd), containerd এবং runC-এর পুরো আর্কিটেকচার ও তাদের পারস্পরিক যোগাযোগ একদম সহজ বাংলায় ব্যাখ্যা করা হয়েছে। পাশাপাশি Linux Kernel-এর Namespaces ও cgroups কীভাবে কন্টেইনার তৈরি ও আইসোলেশন নিশ্চিত করে, সেটিও ধাপে ধাপে তুলে ধরা হয়েছে।",
+      "category": "DevOps",
+      "featured": false,
+      "seoTitle": "ডকার ইঞ্জিন (Docker Engine) পর্দার আড়ালে কীভাবে কাজ করে?",
+      "published": true,
+      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788375516/portfolio/media/ChatGPT_Image_Sep_3__2026__12_55_28_AM_1788375515883.png",
+      "publishedAt": "2026-09-02T18:56:24.580Z",
+      "seoDescription": "টার্মিনালে শুধু docker run লিখলেই কীভাবে একটি কন্টেইনার তৈরি ও রান হয়ে যায়? এই লেখায় Docker CLI, Docker Daemon (dockerd), containerd এবং runC-এর পুরো আর্কিটেকচার ও তাদের পারস্পরিক যোগাযোগ একদম সহজ বাংলায় ব্যাখ্যা করা হয়েছে। পাশাপাশি Linux Kernel-এর Namespaces ও cgroups কীভাবে কন্টেইনার তৈরি ও আইসোলেশন নিশ্চিত করে, সেটিও ধাপে ধাপে তুলে ধরা হয়েছে।"
+    },
+    {
+      "id": "blog-1788289614378",
+      "slug": "container-vm",
+      "tags": [
+        "Container vs Virtual Machine",
+        "Docker Container",
+        "Virtual Machine vs Container",
+        "Docker Engine",
+        "Linux Namespaces",
+        "Linux cgroups",
+        "Containerization",
+        "Virtualization",
+        "DevOps"
+      ],
+      "title": "কন্টেইনার (Container) বনাম ভার্চুয়াল মেশিন (VM): আসল পার্থক্য কোথায়?",
+      "author": "MD. Rakibul Hasan",
+      "content": "**কন্টেইনার (Container) বনাম ভার্চুয়াল মেশিন (VM): আপনি কি এদের পেছনের আসল পার্থক্য জানেন?**\n\nDevOps এবং সফটওয়্যার ডেভেলপমেন্ট জগতে পা দিলেই যে দুটি শব্দ আমাদের সামনে সবচেয়ে বেশি আসে, তা হলো ভার্চুয়াল মেশিন (VM) এবং কন্টেইনার। কিন্তু এদের কাজের পদ্ধতি এবং আর্কিটেকচারাল পার্থক্য কি আমাদের কাছে পুরোপুরি পরিষ্কার? চলুন একদম সহজ ভাষায় প্রযুক্তিগত বিষয়টি বুঝে নেওয়া যাক:\n\n**১. ভার্চুয়াল মেশিন (VM) কীভাবে কাজ করে?**\n\n- ফিজিক্যাল কম্পিউটারের হার্ডওয়্যার (CPU, RAM, Storage) ভার্চুয়ালাইজ করে লজিক্যালি আলাদা আলাদা মেশিন তৈরি করতে একটি হাইপারভাইজর (Hypervisor) ব্যবহার করা হয়।\n- প্রতিটি ভার্চুয়াল মেশিনের নিজস্ব আলাদা অপারেটিং সিস্টেম (Guest OS) এবং নিজস্ব আলাদা কার্নেল (Kernel) থাকে।\n- এরা হোস্ট অপারেটিং সিস্টেমের কার্নেলকে কোনোভাবেই শেয়ার বা রিইউজ করে না।\n\n**২. কন্টেইনার (Container) কীভাবে ভিন্ন?**\n\n- কন্টেইনারের নিজস্ব কোনো আলাদা কার্নেল বা গেস্ট অপারেটিং সিস্টেম থাকে না।\n- এটি সরাসরি হোস্ট মেশিনের অপারেটিং সিস্টেমের **কার্নেলকে শেয়ার করে** কাজ করে।\n\n**৩. ডকার ইঞ্জিন (Docker Engine) এবং এর ম্যাজিক:**\n\n- ডকারের সবচেয়ে গুরুত্বপূর্ণ অংশ হলো **ডকার ইঞ্জিন**।\n- এটি মূলত লিনাক্স কার্নেলের দুটি অসাধারণ ফিচার নেম স্পেস (Namespaces) এবং কন্ট্রোল গ্রুপ (cgroups) ব্যবহার করে সম্পূর্ণ আলাদা জগত বা আইসোলেশন তৈরি করে।\n- **নেম স্পেস (Namespaces):** কন্টেইনারের ভেতর এমন একটি পরিবেশ তৈরি করে, যাতে কন্টেইনারের মনে হয় তার নিজস্ব প্রসেস, স্টোরেজ ও নেটওয়ার্ক রয়েছে।\n- **কন্ট্রোল গ্রুপ (cgroups):** এটি নির্ধারণ বা লিমিট করে দেয় যে একটি কন্টেইনার হোস্টের কতটুকু র‍্যাম, সিপিইউ বা মেমোরি ব্যবহার করতে পারবে।\n\n**৪. অপারেটিং সিস্টেম ভেদে ডকারের কাজ করার পদ্ধতি:**\n\n- **লিনাক্স (Linux Host):** আপনার কম্পিউটারে লিনাক্স ওএস থাকলে ডকার ইঞ্জিন সরাসরি এর কার্নেল, নেম স্পেস এবং সি গ্রুপ ব্যবহার করে কন্টেইনার তৈরি করে। ফলে এখানে অতিরিক্ত কোনো ভার্চুয়াল মেশিনের প্রয়োজন হয় না।\n- **উইন্ডোজ বা ম্যাক (Windows/macOS Host):** যেহেতু উইন্ডোজ বা ম্যাক ওএস-এ নেটিভভাবে লিনাক্সের মতো নেম স্পেস বা সি গ্রুপ থাকে না, তাই ডকার সেখানে সরাসরি কাজ করতে পারে না।\n- এই সমস্যার সমাধানের জন্য সেখানে ডকার ডেস্কটপ (Docker Desktop) ইনস্টল করতে হয়, যা ব্যাকগ্রাউন্ডে অত্যন্ত দ্রুত একটি লাইটওয়েট ভার্চুয়াল মেশিন (VM) তৈরি করে এবং তার ভেতর একটি মিনি লিনাক্স ওএস ও লিনাক্স কার্নেল রান করায়।\n- এরপর ডকার ইঞ্জিন সেই ভার্চুয়াল লিনাক্স কার্নেলের সাহায্য নিয়ে কন্টেইনারগুলো তৈরি করে। এই পুরো প্রক্রিয়াটি এত দ্রুত ঘটে যে ব্যবহারকারী হিসেবে আমরা টেরই পাই না।",
+      "excerpt": "যদি আপনার সাইটে Architecture category আগে থেকেই থাকে, সেটিও ব্যবহার করতে পারেন। তবে এই পোস্টের জন্য DevOps & Cloud বেশি relevant।",
+      "category": "DevOps & Cloud",
+      "featured": false,
+      "seoTitle": "কন্টেইনার (Container) বনাম ভার্চুয়াল মেশিন (VM): আসল পার্থক্য কোথায়?",
+      "published": true,
+      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788289467/portfolio/media/ChatGPT_Image_Sep_2__2026__12_37_31_AM_1788289467422.png",
+      "publishedAt": "2026-09-01T19:03:51.796Z",
+      "seoDescription": "যদি আপনার সাইটে Architecture category আগে থেকেই থাকে, সেটিও ব্যবহার করতে পারেন। তবে এই পোস্টের জন্য DevOps & Cloud বেশি relevant।"
+    },
+    {
+      "id": "blog-1788287373623",
+      "slug": "docker--container",
+      "tags": [
+        "Docker",
+        "Containers",
+        "Linux",
+        "Namespaces",
+        "Cgroups",
+        "DevOps",
+        "Containerization"
+      ],
+      "title": "🐳 Docker-এর ভেতরের আসল রহস্য: Container কীভাবে কাজ করে?",
+      "author": "MD. Rakibul Hasan",
+      "content": "🚀 **কনটেইনার (Container) আসলে কী? সহজ ভাষায় নেমস্পেস এবং সিগ্রুপস (Cgroups) এর গল্প!**\n\nআমাদের মধ্যে অনেকেই ডকার (Docker) ব্যবহার করি, কিন্তু কনটেইনারের ভেতরের মূল মেকানিজম বা লিনাক্স আইসোলেশন (Linux Isolation) ঠিক কীভাবে কাজ করে, তা কি আমরা গভীরভাবে জানি? চলুন লিনাক্স কার্নেলের দুটি জাদুকরী ফিচার - নেমস্পেস (Namespaces) এবং সিগ্রুপস (Cgroups) এর মাধ্যমে অত্যন্ত সহজ ভাষায় কনটেইনারের আসল রহস্য বুঝে নেওয়া যাক।\n\n🐸 **কুয়ার ব্যাঙ এবং কনটেইনারের দর্শন:**\nসহজ কথায়, একটি কনটেইনার হলো একটি \"কুয়ার ব্যাঙ\" এর মতো। কুয়ার ভেতরে থাকা ব্যাঙটি যেমন মনে করে এই কুয়োটাই তার পুরো পৃথিবী এবং এর বাইরে আর কোনো কিছুর অস্তিত্ব নেই, কনটেইনারের ভেতরে থাকা প্রসেসগুলোর অনুভূতিও ঠিক তেমনই হয়! তারা বাইরের বা অন্য কোনো কনটেইনারের ফাইল, নেটওয়ার্ক বা প্রসেস দেখতে পারে না এবং তাদের মনে হয় তারাই একমাত্র এই কম্পিউটারে রান হচ্ছে।\n\nএই চমৎকার আলাদা জগৎ তৈরি করার পেছনে কাজ করে লিনাক্সের দুটি মূল ভিত্তি:\n\n১. 🌐 **নেমস্পেস (Namespaces) - \"আমি কী দেখব?\"**\nনেমস্পেস নির্ধারণ করে একটি নির্দিষ্ট প্রসেস তার সিস্টেমে কী কী দেখতে পাবে। এটি প্রসেস আইডি (PID), নেটওয়ার্ক, ফাইল সিস্টেম, হোস্টনেম ইত্যাদিকে সম্পূর্ণ আলাদা বা আইসোলেট করে ফেলে। যেমন: একই কম্পিউটারে Spotify এবং NodeJS রান করার জন্য যদি গো (Go) এর দুটি ভিন্ন ভার্সন (1.16 এবং 1.25) প্রয়োজন হয়, তবে নেমস্পেসের কারণে তারা আলাদা ফাইল সিস্টেমে নিজেদের নির্দিষ্ট ভার্সন দেখতে পাবে এবং কোনো রকম কনফ্লিক্ট বা ঝামেলা ছাড়াই চলতে পারবে।\n\n২. ⚙️ **সিগ্রুপস (Cgroups / Control Groups) - \"আমি কতটুকু ব্যবহার করব?\"**\nনেমস্পেস যদি ঠিক করে আপনি \"কী দেখতে পাবেন\", তবে সিগ্রুপস বা কন্ট্রোল গ্রুপস নির্ধারণ করে আপনি সেই জিনিসগুলোর কতটুকু ব্যবহার করতে পারবেন বা আপনার রিসোর্সের লিমিট কতটুকু। সিগ্রুপস ব্যবহার করে প্রতিটি কনটেইনারের জন্য র‍্যাম (RAM), সিপিইউ (CPU), হার্ডডিস্ক এবং নেটওয়ার্ক ব্যান্ডউইথের লিমিট সেট করা হয়। যেমন: একটি নির্দিষ্ট প্রসেসের জন্য র‍্যাম সর্বোচ্চ ৫০০ এমবি এবং সিপিইউ ১ কোর নির্ধারণ করে দেওয়া যায়।\n\n🧠 **কার্নেল শেয়ারিং ও কুয়ার ব্যাঙের আসল রূপ:**\nসবচেয়ে মজার বিষয় হলো, আলাদা আলাদা জগৎ বা কনটেইনার তৈরি হলেও তারা সবাই কিন্তু ব্যাকগ্রাউন্ডে হোস্ট মেশিনের একটিমাত্র শেয়ার্ড লিনাক্স কার্নেল (Shared Linux Kernel) ব্যবহার করে।  কার্নেলই সিদ্ধান্ত নেয় কোন কনটেইনারের প্রসেসটি তাকে রিকোয়েস্ট করছে এবং সেই অনুযায়ী রিসোর্স ও অ্যাক্সেস হ্যান্ডেল করে।\n\n📸 **কনটেইনার বনাম ইমেজ (Image):**\nচলমান বা অ্যাক্টিভ কনটেইনারটি হলো একটি জীবন্ত ভার্চুয়াল সিস্টেম, যেখানে প্রসেস রান হচ্ছে, সিপিইউ কাজ করছে এবং ফাইল তৈরি হচ্ছে। আর কনটেইনার ইমেজ (Image) হলো সেই চলমান কনটেইনারটির একটি নির্দিষ্ট সময়ের নিখুঁত স্থিরচিত্র বা স্ন্যাপশট! যেমন: লাফ দেওয়ার সময় তোলা একটি ছবি যেমন স্থির থাকে, তেমনি ইমেজও সম্পূর্ণ স্থির বা স্টপড থাকে। এই একটি স্থির ইমেজ থেকে পরবর্তীতে আপনি চাইলে হাজার হাজার হুবহু নতুন কনটেইনার তৈরি করতে পারবেন!",
+      "excerpt": "Docker ব্যবহার করলেও কি কখনো ভেবে দেখেছেন, একটি Container আসলে কীভাবে নিজেকে আলাদা একটি জগৎ হিসেবে তৈরি করে? 🐳 এই আর্টিকেলে সহজ ভাষায় জানুন Linux-এর Namespaces ও Cgroups কীভাবে Process Isolation এবং Resource Management করে, কীভাবে একাধিক Container একই Linux Kernel শেয়ার করে এবং Container ও Image-এর মধ্যে আসল পার্থক্য কোথায়।\n",
+      "category": "Docker & Containers",
+      "featured": true,
+      "seoTitle": "🐳 Docker-এর ভেতরের আসল রহস্য: Container কীভাবে কাজ করে?",
+      "published": true,
+      "coverImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788287073/portfolio/media/ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
+      "publishedAt": "2026-09-01T18:23:54.853Z",
+      "seoDescription": "Docker ব্যবহার করলেও কি কখনো ভেবে দেখেছেন, একটি Container আসলে কীভাবে নিজেকে আলাদা একটি জগৎ হিসেবে তৈরি করে? 🐳 এই আর্টিকেলে সহজ ভাষায় জানুন Linux-এর Namespaces ও Cgroups কীভাবে Process Isolation এবং Resource Management করে, কীভাবে একাধিক Container একই Linux Kernel শেয়ার করে এবং Container ও Image-এর মধ্যে আসল পার্থক্য কোথায়।\n"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1788034889527-uq3m6",
+      "name": "Raha",
+      "email": "raha@gmail.com",
+      "isRead": true,
+      "message": "Hlw Shuvo",
+      "subject": "Web Application",
+      "createdAt": "2026-08-29T20:21:29.527Z",
+      "isArchived": false
+    }
+  ],
+  "socials": [
+    {
+      "id": "soc-github",
+      "href": "https://github.com/rakibul263",
+      "label": "GitHub",
+      "handle": "@rakibul263",
+      "enabled": true,
+      "iconKey": "github",
+      "sortOrder": 1
+    },
+    {
+      "id": "soc-linkedin",
+      "href": "https://linkedin.com/in/rakibul-shuvo",
+      "label": "LinkedIn",
+      "handle": "in/rakibul-shuvo",
+      "enabled": true,
+      "iconKey": "linkedin",
+      "sortOrder": 2
+    },
+    {
+      "id": "soc-instagram",
+      "href": "https://www.instagram.com/_rakibul_hasan_shuvo_/",
+      "label": "Instagram",
+      "handle": "@_rakibul_hasan_shuvo_",
+      "enabled": true,
+      "iconKey": "instagram",
+      "sortOrder": 3
+    },
+    {
+      "id": "soc-email",
+      "href": "mailto:rakibulhasanshuvo206@gmail.com",
+      "label": "Email Dispatch",
+      "handle": "rakibulhasanshuvo206",
+      "enabled": true,
+      "iconKey": "email",
+      "sortOrder": 4
+    }
+  ],
+  "navigation": [
+    {
+      "id": "nav-home",
+      "label": "01. HOME",
+      "enabled": true,
+      "sectionId": "home",
+      "sortOrder": 1
+    },
+    {
+      "id": "nav-about",
+      "label": "02. ABOUT",
+      "enabled": true,
+      "sectionId": "about",
+      "sortOrder": 2
+    },
+    {
+      "id": "nav-projects",
+      "label": "03. PROJECTS",
+      "enabled": true,
+      "sectionId": "projects",
+      "sortOrder": 3
+    },
+    {
+      "id": "nav-blogs",
+      "label": "04. ARTICLES",
+      "enabled": true,
+      "sectionId": "blogs",
+      "sortOrder": 4
+    },
+    {
+      "id": "nav-contact",
+      "label": "05. CONTACT",
+      "enabled": true,
+      "sectionId": "contact",
+      "sortOrder": 5
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-hero",
+      "name": "Hero Section",
+      "enabled": true,
+      "sectionId": "hero-top",
+      "sortOrder": 1
+    },
+    {
+      "id": "sec-pillars",
+      "name": "Core Pillars / Services",
+      "enabled": true,
+      "sectionId": "pillars",
+      "sortOrder": 2
+    },
+    {
+      "id": "sec-marquee",
+      "name": "Tech Skills Velocity Marquee",
+      "enabled": true,
+      "sectionId": "skills-marquee",
+      "sortOrder": 3
+    },
+    {
+      "id": "sec-github",
+      "name": "GitHub Live Telemetry",
+      "enabled": true,
+      "sectionId": "github-activity",
+      "sortOrder": 4
+    },
+    {
+      "id": "sec-projects",
+      "name": "Featured Projects Preview",
+      "enabled": true,
+      "sectionId": "projects-preview",
+      "sortOrder": 5
+    },
+    {
+      "id": "sec-footer",
+      "name": "Footer Transmission CTA",
+      "enabled": true,
+      "sectionId": "footer-cta",
+      "sortOrder": 6
+    }
+  ],
+  "seo": {
+    "siteTitle": "Rakibul Shuvo — Full Stack Developer & Systems Engineer",
+    "metaDescription": "Building digital experiences. Craft. Code. Deploy. Impact. Portfolio of Rakibul Shuvo, Full Stack Developer specializing in scalable web applications, Next.js, TypeScript, Node.js, and PostgreSQL.",
+    "keywords": [
+      "Rakibul Shuvo",
+      "Rakibul Hasan",
+      "Full Stack Developer",
+      "Next.js Developer",
+      "TypeScript",
+      "React",
+      "Portfolio",
+      "Software Engineer",
+      "Backend Developer"
+    ],
+    "author": "Rakibul Shuvo",
+    "ogTitle": "Rakibul Shuvo — Full Stack Developer",
+    "ogDescription": "Architecting high-scale digital experiences, modern SaaS platforms, and distributed systems.",
+    "ogImage": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998842/portfolio/hero/Hero_Section_Photo.png",
+    "twitterCard": "summary_large_image",
+    "canonicalUrl": "https://rakibul-shuvo.dev",
+    "faviconUrl": "/favicon.ico"
+  },
+  "media": [
+    {
+      "id": "media-1788459131533-w0tj",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788459130/portfolio/media/ChatGPT_Image_Sep_3__2026__04_44_06_PM_1788459130590.png",
+      "size": 1874579,
+      "filename": "ChatGPT_Image_Sep_3__2026__04_44_06_PM_1788459130590.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-09-03T18:12:11.533Z",
+      "originalName": "ChatGPT Image Sep 3, 2026, 04_44_06 PM.png"
+    },
+    {
+      "id": "media-1788289468275-llng",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788289467/portfolio/media/ChatGPT_Image_Sep_2__2026__12_37_31_AM_1788289467422.png",
+      "size": 1680950,
+      "filename": "ChatGPT_Image_Sep_2__2026__12_37_31_AM_1788289467422.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-09-01T19:04:28.275Z",
+      "originalName": "ChatGPT Image Sep 2, 2026, 12_37_31 AM.png"
+    },
+    {
+      "id": "media-1788287074204-h7yh",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788287073/portfolio/media/ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
+      "size": 2114278,
+      "filename": "ChatGPT_Image_Sep_2__2026__12_23_49_AM_1788287068210.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-09-01T18:24:34.204Z",
+      "originalName": "ChatGPT Image Sep 2, 2026, 12_23_49 AM.png"
+    },
+    {
+      "id": "media-1788037091306-mif4",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1788037090/portfolio/media/pouchai_banner_1788037087261.jpg",
+      "size": 693390,
+      "filename": "pouchai_banner_1788037087261.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T20:58:11.306Z",
+      "originalName": "pouchai_banner.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-jzmp",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998843/portfolio/hero/Hero_Section_Photo_Solid.png",
+      "size": 0,
+      "filename": "Hero_Section_Photo_Solid.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "Hero_Section_Photo_Solid.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-2jvg",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998844/portfolio/hero/Hero_Section_Photo_Transparent.png",
+      "size": 0,
+      "filename": "Hero_Section_Photo_Transparent.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "Hero_Section_Photo_Transparent.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-ys94",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998846/portfolio/hero/Hero_BG.png",
+      "size": 0,
+      "filename": "Hero_BG.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "Hero_BG.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-0ypr",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998847/portfolio/branding/favicon.png",
+      "size": 0,
+      "filename": "favicon.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "favicon.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-87jw",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998848/portfolio/certificates/aws-cloud-foundations.png",
+      "size": 0,
+      "filename": "aws-cloud-foundations.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "aws-cloud-foundations.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-1cr5",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998849/portfolio/certificates/cert_backend.jpg",
+      "size": 0,
+      "filename": "cert_backend.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_backend.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-m8as",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998850/portfolio/certificates/cert_dsa.jpg",
+      "size": 0,
+      "filename": "cert_dsa.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_dsa.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-kui8",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998851/portfolio/certificates/cert_fullstack.jpg",
+      "size": 0,
+      "filename": "cert_fullstack.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_fullstack.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-vtia",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998853/portfolio/certificates/cert_honor.jpg",
+      "size": 0,
+      "filename": "cert_honor.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_honor.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-ypxn",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998854/portfolio/certificates/cert_react.jpg",
+      "size": 0,
+      "filename": "cert_react.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "cert_react.jpg"
+    },
+    {
+      "id": "media-cloud-1787998861124-xu9b",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998855/portfolio/certificates/coursera-oop-cpp.png",
+      "size": 0,
+      "filename": "coursera-oop-cpp.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "coursera-oop-cpp.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-rs4p",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998856/portfolio/certificates/hackerrank-sql-intermediate.png",
+      "size": 0,
+      "filename": "hackerrank-sql-intermediate.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "hackerrank-sql-intermediate.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-xs8o",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998857/portfolio/certificates/ibm-java-beginners.png",
+      "size": 0,
+      "filename": "ibm-java-beginners.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "ibm-java-beginners.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-km9b",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998858/portfolio/certificates/udemy-c-programming.png",
+      "size": 0,
+      "filename": "udemy-c-programming.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "udemy-c-programming.png"
+    },
+    {
+      "id": "media-cloud-1787998861124-qwnx",
+      "url": "https://res.cloudinary.com/dsqtnka3y/image/upload/v1787998859/portfolio/certificates/udemy-git-github.png",
+      "size": 0,
+      "filename": "udemy-git-github.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-29T10:21:01.124Z",
+      "originalName": "udemy-git-github.png"
+    },
+    {
+      "id": "med-1",
+      "url": "/Hero_Photo.png",
+      "size": 3126833,
+      "filename": "Hero_Photo.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-25T18:18:05.751Z",
+      "originalName": "Hero_Photo.png"
+    },
+    {
+      "id": "med-2",
+      "url": "/Hero_Section_Photo.png",
+      "size": 557763,
+      "filename": "Hero_Section_Photo.png",
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-25T18:18:05.751Z",
+      "originalName": "Hero_Section_Photo.png"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Rakibul Hasan",
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-08-25T18:18:05.751Z",
+      "passwordHash": "$2b$10$8hPAezOJ0ZJFS7chSShxFuMa/hMAsznwTOFctmDrZrAE0PZkEo93G"
+    }
+  ],
+  "lastUpdated": "2026-09-04T20:55:33.712Z"
 }
