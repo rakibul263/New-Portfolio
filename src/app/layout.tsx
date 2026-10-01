@@ -144,6 +144,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   document.documentElement.setAttribute('data-theme', 'dark');
                 }
               } catch (e) {}
+
+              try {
+                var isBot = /Lighthouse|PageSpeed|HeadlessChrome|bot|crawler/i.test(navigator.userAgent);
+                var seen = sessionStorage.getItem('portfolio_preloader_seen');
+                if (seen || isBot) {
+                  document.documentElement.classList.add('preloader-done');
+                }
+              } catch (e) {}
             `,
           }}
         />

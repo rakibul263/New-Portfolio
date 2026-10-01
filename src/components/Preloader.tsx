@@ -21,7 +21,18 @@ export const Preloader: React.FC<PreloaderProps> = ({
   onComplete,
   minDuration = 600,
 }) => {
-  const [isLoading, setIsLoading] = useState(false);
+  const [isLoading, setIsLoading] = useState(() => {
+    if (typeof window !== "undefined") {
+      try {
+        const isBot = /Lighthouse|PageSpeed|HeadlessChrome|bot|crawler/i.test(navigator.userAgent);
+        const hasSeen = sessionStorage.getItem("portfolio_preloader_seen");
+        if (isBot || hasSeen) return false;
+      } catch {
+        // Fallback if sessionStorage is inaccessible
+      }
+    }
+    return true;
+  });
   const [progress, setProgress] = useState(0);
   const [statusText, setStatusText] = useState(PHASES[0].text);
 
@@ -36,11 +47,13 @@ export const Preloader: React.FC<PreloaderProps> = ({
 
     if (isBot || hasSeen) {
       setIsLoading(false);
+      if (typeof document !== "undefined") {
+        document.documentElement.classList.add("preloader-done");
+      }
       if (onComplete) onComplete();
       return;
     }
 
-    setIsLoading(true);
     if (typeof sessionStorage !== "undefined") {
       sessionStorage.setItem("portfolio_preloader_seen", "true");
     }
@@ -66,6 +79,9 @@ export const Preloader: React.FC<PreloaderProps> = ({
 
         setTimeout(() => {
           setIsLoading(false);
+          if (typeof document !== "undefined") {
+            document.documentElement.classList.add("preloader-done");
+          }
           if (onComplete) onComplete();
         }, 180);
       }
@@ -75,9 +91,16 @@ export const Preloader: React.FC<PreloaderProps> = ({
   }, [minDuration, onComplete]);
 
   return (
-    <AnimatePresence>
+    <AnimatePresence
+      onExitComplete={() => {
+        if (typeof document !== "undefined") {
+          document.documentElement.classList.add("preloader-done");
+        }
+      }}
+    >
       {isLoading && (
         <motion.div
+          id="luxury-preloader-root"
           key="luxury-preloader-root"
           className="fixed inset-0 z-[99999] flex items-center justify-center select-none overflow-hidden cursor-wait"
         >

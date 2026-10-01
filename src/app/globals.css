@@ -115,3 +115,9 @@ html.dark ::selection {
   background-color: #D4AF37;
   color: #0C0C0D;
 }
+
+/* Instantly suppress preloader markup when preloader-done class is set */
+html.preloader-done #luxury-preloader-root {
+  display: none !important;
+}
+
