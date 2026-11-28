@@ -40,8 +40,8 @@ export default function AdminDashboardPage() {
   const fetchDashboardData = async () => {
     try {
       const [statsRes, contentRes] = await Promise.all([
-        fetch("/api/admin/stats"),
-        fetch("/api/content"),
+        fetch("/api/admin/stats", { cache: "no-store" }),
+        fetch("/api/content", { cache: "no-store" }),
       ]);
 
       if (statsRes.ok) {

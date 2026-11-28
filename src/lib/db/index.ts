@@ -95,7 +95,7 @@ function mergeWithDefaults(saved: Partial<CMSDatabase>): CMSDatabase {
     testimonials: saved.testimonials || INITIAL_CMS_DATA.testimonials,
     services: saved.services || INITIAL_CMS_DATA.services,
     blogs: mergedBlogs,
-    messages: saved.messages || INITIAL_CMS_DATA.messages,
+    messages: Array.isArray(saved.messages) ? saved.messages : INITIAL_CMS_DATA.messages,
     socials: saved.socials || INITIAL_CMS_DATA.socials,
     navigation: mergedNav,
     sections: saved.sections || INITIAL_CMS_DATA.sections,

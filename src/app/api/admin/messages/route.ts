@@ -1,13 +1,28 @@
 import { NextRequest, NextResponse } from "next/server";
 import { authenticateAdminRequest } from "@/lib/auth/session";
-import { getDb, updateDb } from "@/lib/db";
+import {
+  NO_STORE_HEADERS,
+  deleteMessageAsync,
+  getMessagesAsync,
+  updateMessagesStateAsync,
+} from "@/lib/messages";
+
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
 
 export async function GET(req: NextRequest) {
   const auth = await authenticateAdminRequest(req);
   if (!auth.authorized) return auth.response!;
 
-  const db = getDb();
-  return NextResponse.json({ messages: db.messages });
+  try {
+    const { messages } = await getMessagesAsync();
+    return NextResponse.json({ messages }, { headers: NO_STORE_HEADERS });
+  } catch (error: any) {
+    return NextResponse.json(
+      { error: error.message || "Failed to fetch messages" },
+      { status: 500, headers: NO_STORE_HEADERS }
+    );
+  }
 }
 
 export async function PUT(req: NextRequest) {
@@ -19,31 +34,31 @@ export async function PUT(req: NextRequest) {
     const { id, isRead, isArchived, markAllRead } = body;
 
     if (markAllRead) {
-      const updated = updateDb("messages", (current) =>
-        current.map((msg) => ({ ...msg, isRead: true }))
+      const updated = await updateMessagesStateAsync({ markAllRead: true });
+      return NextResponse.json(
+        { success: true, messages: updated },
+        { headers: NO_STORE_HEADERS }
       );
-      return NextResponse.json({ success: true, messages: updated });
     }
 
     if (!id) {
-      return NextResponse.json({ error: "Message ID is required." }, { status: 400 });
+      return NextResponse.json(
+        { error: "Message ID is required." },
+        { status: 400, headers: NO_STORE_HEADERS }
+      );
     }
 
-    const updated = updateDb("messages", (current) =>
-      current.map((msg) =>
-        msg.id === id
-          ? {
-              ...msg,
-              isRead: isRead !== undefined ? isRead : msg.isRead,
-              isArchived: isArchived !== undefined ? isArchived : msg.isArchived,
-            }
-          : msg
-      )
-    );
+    const updated = await updateMessagesStateAsync({ id, isRead, isArchived });
 
-    return NextResponse.json({ success: true, messages: updated });
+    return NextResponse.json(
+      { success: true, messages: updated },
+      { headers: NO_STORE_HEADERS }
+    );
   } catch (error: any) {
-    return NextResponse.json({ error: error.message || "Failed to update message" }, { status: 500 });
+    return NextResponse.json(
+      { error: error.message || "Failed to update message" },
+      { status: 500, headers: NO_STORE_HEADERS }
+    );
   }
 }
 
@@ -56,13 +71,22 @@ export async function DELETE(req: NextRequest) {
     const id = searchParams.get("id");
 
     if (!id) {
-      return NextResponse.json({ error: "Message ID is required." }, { status: 400 });
+      return NextResponse.json(
+        { error: "Message ID is required." },
+        { status: 400, headers: NO_STORE_HEADERS }
+      );
     }
 
-    const updated = updateDb("messages", (current) => current.filter((m) => m.id !== id));
+    const updated = await deleteMessageAsync(id);
 
-    return NextResponse.json({ success: true, messages: updated });
+    return NextResponse.json(
+      { success: true, messages: updated },
+      { headers: NO_STORE_HEADERS }
+    );
   } catch (error: any) {
-    return NextResponse.json({ error: error.message || "Failed to delete message" }, { status: 500 });
+    return NextResponse.json(
+      { error: error.message || "Failed to delete message" },
+      { status: 500, headers: NO_STORE_HEADERS }
+    );
   }
 }

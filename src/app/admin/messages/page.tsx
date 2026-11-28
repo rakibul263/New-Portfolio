@@ -21,7 +21,7 @@ export default function MessagesAdminPage() {
 
   const fetchMessages = async () => {
     try {
-      const res = await fetch("/api/admin/messages");
+      const res = await fetch("/api/admin/messages", { cache: "no-store" });
       if (res.ok) {
         const data = await res.json();
         setMessages(data.messages || []);
@@ -35,6 +35,13 @@ export default function MessagesAdminPage() {
 
   useEffect(() => {
     fetchMessages();
+    const handleVisibility = () => {
+      if (document.visibilityState === "visible") {
+        fetchMessages();
+      }
+    };
+    document.addEventListener("visibilitychange", handleVisibility);
+    return () => document.removeEventListener("visibilitychange", handleVisibility);
   }, []);
 
   const handleToggleRead = async (message: ContactMessage) => {

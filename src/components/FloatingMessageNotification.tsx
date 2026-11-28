@@ -48,6 +48,7 @@ export const FloatingMessageNotification: React.FC = () => {
   const [latestToast, setLatestToast] = useState<ContactMessage | null>(null);
   const [expandedMessageId, setExpandedMessageId] = useState<string | null>(null);
   const prevCountRef = useRef<number>(0);
+  const hasInitializedRef = useRef<boolean>(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
   const fetchNotificationStats = async () => {
@@ -59,13 +60,14 @@ export const FloatingMessageNotification: React.FC = () => {
       const unread: number = data.unreadCount || 0;
 
       // Check if a new unread message arrived to trigger toast
-      if (recent.length > 0 && unread > prevCountRef.current && prevCountRef.current !== 0) {
+      if (hasInitializedRef.current && recent.length > 0 && unread > prevCountRef.current) {
         const newest = recent[0];
         if (!newest.isRead) {
           setLatestToast(newest);
         }
       }
 
+      hasInitializedRef.current = true;
       prevCountRef.current = unread;
       setMessages(recent);
       setUnreadCount(unread);
@@ -111,6 +113,7 @@ export const FloatingMessageNotification: React.FC = () => {
 
     return () => {
       clearInterval(interval);
+      document.removeEventListener("visibilitychange", handleVisibility);
       window.removeEventListener("new-message-received", handleNewMessage);
       document.removeEventListener("mousedown", handleClickOutside);
     };
